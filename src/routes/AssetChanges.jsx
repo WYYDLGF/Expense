@@ -483,31 +483,36 @@ export const AssetChanges = () => {
                       <div className="w-9 h-9 rounded-xl flex items-center justify-center shrink-0 bg-brand-50 dark:bg-brand-500/15 text-brand-600 dark:text-brand-300">
                         <ArrowLeftRight className="w-4 h-4" />
                       </div>
-                      <div className="flex-1 min-w-0 grid grid-cols-1 sm:grid-cols-[56px_minmax(0,1fr)_auto] sm:items-center gap-1 sm:gap-3">
+                      <div className="flex-1 min-w-0 grid grid-cols-1 sm:grid-cols-[56px_minmax(0,1fr)_184px_auto] lg:grid-cols-[56px_minmax(0,1fr)_208px_190px] sm:items-center gap-1.5 sm:gap-3">
                         <span className="hidden sm:inline-flex justify-center text-[11px] font-medium px-1.5 py-0.5 rounded-md bg-brand-50 dark:bg-brand-500/15 text-brand-700 dark:text-brand-200 whitespace-nowrap">
                           {TYPE_LABEL.transfer}
                         </span>
                         <div className="min-w-0">
-                          <div className="flex items-center gap-1.5 flex-wrap">
+                          <div className="flex items-center gap-1.5">
                             <span className="sm:hidden text-[10px] font-medium px-1.5 py-px rounded bg-brand-50 dark:bg-brand-500/15 text-brand-700 dark:text-brand-200 shrink-0">
                               {TYPE_LABEL.transfer}
                             </span>
                             <span className="text-sm font-medium text-stone-800 dark:text-slate-100 truncate">
                               {fromAcc?.name || '已删除账户'} → {toAcc?.name || '已删除账户'}
                             </span>
-                            {(r.outPools || []).filter((p) => pools?.find((pl) => pl.id === p.poolId)).map((p) => (
-                              <span
-                                key={p.poolId}
-                                className="text-[10px] font-medium text-brand-700 dark:text-brand-200 bg-brand-50 dark:bg-brand-500/15 px-1.5 py-0.5 rounded-md whitespace-nowrap"
-                              >
-                                {pools?.find((pl) => pl.id === p.poolId)?.name} {maskAmount(formatCurrencyValue(Math.abs(Number(p.amount) || 0), fromCur), hidden)}
-                              </span>
-                            ))}
                           </div>
                           <div className="flex items-center gap-2 mt-0.5 text-xs text-stone-400 dark:text-slate-500">
                             <span className="tabular-nums shrink-0">{r.date}</span>
                             {r.note && <span className="truncate">· {r.note}</span>}
                           </div>
+                        </div>
+                        <div className="space-y-1 min-w-0">
+                          {(r.outPools || []).filter((p) => pools?.find((pl) => pl.id === p.poolId)).map((p) => (
+                            <div
+                              key={p.poolId}
+                              className="flex items-center justify-between gap-2 text-[11px] font-medium text-brand-700 dark:text-brand-200 bg-brand-50/85 dark:bg-brand-500/15 px-2 py-0.5 rounded-md"
+                            >
+                              <span className="truncate">{pools?.find((pl) => pl.id === p.poolId)?.name}</span>
+                              <span className="tabular-nums shrink-0">
+                                {maskAmount(formatCurrencyValue(Math.abs(Number(p.amount) || 0), fromCur), hidden)}
+                              </span>
+                            </div>
+                          ))}
                         </div>
                         <span className="font-semibold tabular-nums shrink-0 text-sm sm:text-right whitespace-nowrap">
                           <span className="text-expense">
@@ -546,14 +551,14 @@ export const AssetChanges = () => {
                     >
                       {up ? <ArrowUpRight className="w-4 h-4" /> : <ArrowDownRight className="w-4 h-4" />}
                     </div>
-                    <div className="flex-1 min-w-0 grid grid-cols-1 sm:grid-cols-[56px_minmax(0,1fr)_auto] sm:items-center gap-1 sm:gap-3">
+                    <div className="flex-1 min-w-0 grid grid-cols-1 sm:grid-cols-[56px_minmax(0,1fr)_184px_auto] lg:grid-cols-[56px_minmax(0,1fr)_208px_190px] sm:items-center gap-1.5 sm:gap-3">
                       <span className={`hidden sm:inline-flex justify-center text-[11px] font-medium px-1.5 py-0.5 rounded-md whitespace-nowrap ${
                         up ? 'bg-income-soft dark:bg-emerald-500/15 text-income' : 'bg-expense-soft dark:bg-rose-500/15 text-expense'
                       }`}>
                         {TYPE_LABEL[r.type] || r.type}
                       </span>
                       <div className="min-w-0">
-                        <div className="flex items-center gap-1.5 flex-wrap">
+                        <div className="flex items-center gap-1.5">
                           <span className={`sm:hidden text-[10px] font-medium px-1.5 py-px rounded shrink-0 ${
                             up ? 'bg-income-soft dark:bg-emerald-500/15 text-income' : 'bg-expense-soft dark:bg-rose-500/15 text-expense'
                           }`}>
@@ -562,19 +567,24 @@ export const AssetChanges = () => {
                           <span className="text-sm font-medium text-stone-800 dark:text-slate-100 truncate">
                             {acc?.name || '已删除账户'}
                           </span>
-                          {(r.pools || []).filter((p) => poolById.has(p.poolId)).map((p) => (
-                            <span
-                              key={p.poolId}
-                              className="text-[10px] font-medium text-brand-700 dark:text-brand-200 bg-brand-50 dark:bg-brand-500/15 px-1.5 py-0.5 rounded-md whitespace-nowrap"
-                            >
-                              {poolById.get(p.poolId)?.name} {maskAmount(formatCurrencyValue(Math.abs(Number(p.amount) || 0), curDef), hidden)}
-                            </span>
-                          ))}
                         </div>
                         <div className="flex items-center gap-2 mt-0.5 text-xs text-stone-400 dark:text-slate-500">
                           <span className="tabular-nums shrink-0">{r.date || r.month}</span>
                           {r.note && <span className="truncate">· {r.note}</span>}
                         </div>
+                      </div>
+                      <div className="space-y-1 min-w-0">
+                        {(r.pools || []).filter((p) => poolById.has(p.poolId)).map((p) => (
+                          <div
+                            key={p.poolId}
+                            className="flex items-center justify-between gap-2 text-[11px] font-medium text-brand-700 dark:text-brand-200 bg-brand-50/85 dark:bg-brand-500/15 px-2 py-0.5 rounded-md"
+                          >
+                            <span className="truncate">{poolById.get(p.poolId)?.name}</span>
+                            <span className="tabular-nums shrink-0">
+                              {maskAmount(formatCurrencyValue(Math.abs(Number(p.amount) || 0), curDef), hidden)}
+                            </span>
+                          </div>
+                        ))}
                       </div>
                       <span className={`font-semibold tabular-nums shrink-0 text-sm sm:text-right whitespace-nowrap ${up ? 'text-income' : 'text-expense'}`}>
                         {up ? '+' : ''}{maskAmount(formatCurrencyValue(Number(r.amount), curDef), hidden)}
