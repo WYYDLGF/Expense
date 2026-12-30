@@ -483,36 +483,41 @@ export const AssetChanges = () => {
                       <div className="w-9 h-9 rounded-xl flex items-center justify-center shrink-0 bg-brand-50 dark:bg-brand-500/15 text-brand-600 dark:text-brand-300">
                         <ArrowLeftRight className="w-4 h-4" />
                       </div>
-                      <div className="flex-1 min-w-0">
-                        <div className="flex flex-wrap items-baseline justify-between gap-2">
-                          <span className="font-medium truncate text-sm text-stone-800 dark:text-slate-100">
-                            {TYPE_LABEL.transfer}
-                            <span className="ml-2 text-xs font-normal text-stone-400 dark:text-slate-500">
+                      <div className="flex-1 min-w-0 grid grid-cols-1 sm:grid-cols-[56px_minmax(0,1fr)_auto] sm:items-center gap-1 sm:gap-3">
+                        <span className="hidden sm:inline-flex justify-center text-[11px] font-medium px-1.5 py-0.5 rounded-md bg-brand-50 dark:bg-brand-500/15 text-brand-700 dark:text-brand-200 whitespace-nowrap">
+                          {TYPE_LABEL.transfer}
+                        </span>
+                        <div className="min-w-0">
+                          <div className="flex items-center gap-1.5 flex-wrap">
+                            <span className="sm:hidden text-[10px] font-medium px-1.5 py-px rounded bg-brand-50 dark:bg-brand-500/15 text-brand-700 dark:text-brand-200 shrink-0">
+                              {TYPE_LABEL.transfer}
+                            </span>
+                            <span className="text-sm font-medium text-stone-800 dark:text-slate-100 truncate">
                               {fromAcc?.name || '已删除账户'} → {toAcc?.name || '已删除账户'}
                             </span>
                             {(r.outPools || []).filter((p) => pools?.find((pl) => pl.id === p.poolId)).map((p) => (
                               <span
                                 key={p.poolId}
-                                className="ml-1.5 text-[10px] font-medium text-brand-700 dark:text-brand-200 bg-brand-50 dark:bg-brand-500/15 px-1.5 py-0.5 rounded-md"
+                                className="text-[10px] font-medium text-brand-700 dark:text-brand-200 bg-brand-50 dark:bg-brand-500/15 px-1.5 py-0.5 rounded-md whitespace-nowrap"
                               >
                                 {pools?.find((pl) => pl.id === p.poolId)?.name} {maskAmount(formatCurrencyValue(Math.abs(Number(p.amount) || 0), fromCur), hidden)}
                               </span>
                             ))}
-                          </span>
-                          <span className="font-semibold tabular-nums shrink-0 text-sm">
-                            <span className="text-expense">
-                              −{maskAmount(formatCurrencyValue(Math.abs(r.outAmount), fromCur), hidden)}
-                            </span>
-                            <span className="text-stone-300 dark:text-slate-600 mx-1">→</span>
-                            <span className="text-income">
-                              +{maskAmount(formatCurrencyValue(Math.abs(r.inAmount), toCur), hidden)}
-                            </span>
-                          </span>
+                          </div>
+                          <div className="flex items-center gap-2 mt-0.5 text-xs text-stone-400 dark:text-slate-500">
+                            <span className="tabular-nums shrink-0">{r.date}</span>
+                            {r.note && <span className="truncate">· {r.note}</span>}
+                          </div>
                         </div>
-                        <div className="flex items-center gap-2 mt-0.5 text-xs text-stone-400 dark:text-slate-500">
-                          <span className="tabular-nums">{r.date}</span>
-                          {r.note && <span className="truncate">· {r.note}</span>}
-                        </div>
+                        <span className="font-semibold tabular-nums shrink-0 text-sm sm:text-right whitespace-nowrap">
+                          <span className="text-expense">
+                            −{maskAmount(formatCurrencyValue(Math.abs(r.outAmount), fromCur), hidden)}
+                          </span>
+                          <span className="text-stone-300 dark:text-slate-600 mx-1">→</span>
+                          <span className="text-income">
+                            +{maskAmount(formatCurrencyValue(Math.abs(r.inAmount), toCur), hidden)}
+                          </span>
+                        </span>
                       </div>
                       <div className="flex items-center gap-1 shrink-0">
                         <button onClick={() => navigate(`/assets?editTransfer=${r.id}`)} className="p-1.5 rounded-lg text-stone-400 hover:text-stone-700 hover:bg-stone-100 dark:hover:bg-slate-700 transition" aria-label="编辑转账">
@@ -541,28 +546,39 @@ export const AssetChanges = () => {
                     >
                       {up ? <ArrowUpRight className="w-4 h-4" /> : <ArrowDownRight className="w-4 h-4" />}
                     </div>
-                    <div className="flex-1 min-w-0">
-                      <div className="flex flex-wrap items-baseline justify-between gap-2">
-                        <span className="font-medium truncate text-sm text-stone-800 dark:text-slate-100">
-                          {TYPE_LABEL[r.type] || r.type}
-                          <span className="ml-2 text-xs font-normal text-stone-400 dark:text-slate-500">{acc?.name || '已删除账户'}</span>
+                    <div className="flex-1 min-w-0 grid grid-cols-1 sm:grid-cols-[56px_minmax(0,1fr)_auto] sm:items-center gap-1 sm:gap-3">
+                      <span className={`hidden sm:inline-flex justify-center text-[11px] font-medium px-1.5 py-0.5 rounded-md whitespace-nowrap ${
+                        up ? 'bg-income-soft dark:bg-emerald-500/15 text-income' : 'bg-expense-soft dark:bg-rose-500/15 text-expense'
+                      }`}>
+                        {TYPE_LABEL[r.type] || r.type}
+                      </span>
+                      <div className="min-w-0">
+                        <div className="flex items-center gap-1.5 flex-wrap">
+                          <span className={`sm:hidden text-[10px] font-medium px-1.5 py-px rounded shrink-0 ${
+                            up ? 'bg-income-soft dark:bg-emerald-500/15 text-income' : 'bg-expense-soft dark:bg-rose-500/15 text-expense'
+                          }`}>
+                            {TYPE_LABEL[r.type] || r.type}
+                          </span>
+                          <span className="text-sm font-medium text-stone-800 dark:text-slate-100 truncate">
+                            {acc?.name || '已删除账户'}
+                          </span>
                           {(r.pools || []).filter((p) => poolById.has(p.poolId)).map((p) => (
                             <span
                               key={p.poolId}
-                              className="ml-1.5 text-[10px] font-medium text-brand-700 dark:text-brand-200 bg-brand-50 dark:bg-brand-500/15 px-1.5 py-0.5 rounded-md"
+                              className="text-[10px] font-medium text-brand-700 dark:text-brand-200 bg-brand-50 dark:bg-brand-500/15 px-1.5 py-0.5 rounded-md whitespace-nowrap"
                             >
                               {poolById.get(p.poolId)?.name} {maskAmount(formatCurrencyValue(Math.abs(Number(p.amount) || 0), curDef), hidden)}
                             </span>
                           ))}
-                        </span>
-                        <span className={`font-semibold tabular-nums shrink-0 text-sm ${up ? 'text-income' : 'text-expense'}`}>
-                          {up ? '+' : ''}{maskAmount(formatCurrencyValue(Number(r.amount), curDef), hidden)}
-                        </span>
+                        </div>
+                        <div className="flex items-center gap-2 mt-0.5 text-xs text-stone-400 dark:text-slate-500">
+                          <span className="tabular-nums shrink-0">{r.date || r.month}</span>
+                          {r.note && <span className="truncate">· {r.note}</span>}
+                        </div>
                       </div>
-                      <div className="flex items-center gap-2 mt-0.5 text-xs text-stone-400 dark:text-slate-500">
-                        <span className="tabular-nums">{r.date || r.month}</span>
-                        {r.note && <span className="truncate">· {r.note}</span>}
-                      </div>
+                      <span className={`font-semibold tabular-nums shrink-0 text-sm sm:text-right whitespace-nowrap ${up ? 'text-income' : 'text-expense'}`}>
+                        {up ? '+' : ''}{maskAmount(formatCurrencyValue(Number(r.amount), curDef), hidden)}
+                      </span>
                     </div>
                     <div className="flex items-center gap-1 shrink-0">
                       <button onClick={() => startEdit(r)} className="p-1.5 rounded-lg text-stone-400 hover:text-stone-700 hover:bg-stone-100 dark:hover:bg-slate-700 transition" aria-label="编辑">

@@ -306,17 +306,19 @@ export default function Budget() {
                     key={r.key}
                     type="button"
                     onClick={() => setOpenKey(r.key)}
-                    className="w-full py-2 flex items-center justify-between gap-2 text-left hover:bg-stone-50/80 dark:hover:bg-slate-800/40 px-1 rounded-lg transition"
+                    className="w-full py-2 grid grid-cols-[minmax(0,1fr)_42px_auto_48px] items-center gap-2 text-left hover:bg-stone-50/80 dark:hover:bg-slate-800/40 px-1 rounded-lg transition"
                   >
-                    <span className="inline-flex items-center gap-1.5 min-w-0">
-                      <span className="text-xs font-medium text-stone-700 dark:text-slate-200 truncate">{r.name}</span>
-                      {r.overFullYear && (
-                        <span className="text-[9px] px-1 py-px rounded bg-[#faf0ee] text-[#b35447] shrink-0">超全年</span>
-                      )}
+                    <span className="text-xs font-medium text-stone-700 dark:text-slate-200 truncate">{r.name}</span>
+                    <span className="flex justify-center">
+                      {r.overFullYear ? (
+                        <span className="text-[9px] font-medium px-1 py-px rounded bg-[#faf0ee] text-[#b35447] dark:bg-[#c96a5d]/20 dark:text-[#eab7b0] whitespace-nowrap">超全年</span>
+                      ) : null}
                     </span>
-                    <span className="flex items-center gap-2 shrink-0 tabular-nums text-xs">
-                      <span className="font-semibold text-[#b35447] dark:text-[#eab7b0]">+{maskAmount(formatMoney(r.overAmount), hidden)}</span>
-                      <span className="text-[10px] px-1.5 py-0.5 rounded-full bg-[#faf0ee] text-[#b35447] dark:bg-[#c96a5d]/20 dark:text-[#eab7b0]">
+                    <span className="text-right font-semibold tabular-nums text-xs text-[#b35447] dark:text-[#eab7b0] whitespace-nowrap">
+                      +{maskAmount(formatMoney(r.overAmount), hidden)}
+                    </span>
+                    <span className="flex justify-end">
+                      <span className="w-full text-center text-[10px] px-1 py-0.5 rounded-full bg-[#faf0ee] text-[#b35447] dark:bg-[#c96a5d]/20 dark:text-[#eab7b0] tabular-nums whitespace-nowrap">
                         +{r.overRatio.toFixed(0)}%
                       </span>
                     </span>

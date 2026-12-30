@@ -186,23 +186,25 @@ const NetChangeDivergingList = ({ data, hidden, expandable = false }) => {
                 onClick={() => hasDetail && setExpanded((prev) => ({ ...prev, [item.name]: !prev[item.name] }))}
                 className={`flex flex-col sm:flex-row sm:items-center gap-1.5 sm:gap-3 ${hasDetail ? 'cursor-pointer group' : ''}`}
               >
-                {/* 左侧：名称 + 归属 + 笔数 */}
-                <div className="flex items-center justify-between sm:w-44 lg:w-52 shrink-0 gap-2 min-w-0">
-                  <div className="flex items-center gap-1.5 min-w-0">
-                    <span className="text-xs sm:text-sm font-medium text-stone-800 dark:text-slate-100 truncate">
+                {/* 左侧：名称 + 固定归属列 + 展开箭头 */}
+                <div className="flex items-center justify-between sm:w-48 lg:w-56 shrink-0 gap-2 min-w-0">
+                  <div className="flex-1 min-w-0 flex items-center gap-1.5">
+                    <span className="text-xs sm:text-sm font-medium text-stone-800 dark:text-slate-100 truncate flex-1 min-w-0">
                       {item.name}
                     </span>
-                    {item.ownerId && item.ownerId !== 'unassigned' && (
-                      <span className={`shrink-0 text-[10px] font-semibold px-1.5 py-px rounded-md leading-4 ${OWNER_TINTS[item.ownerId] || 'bg-slate-100 text-slate-500'}`}>
-                        {USER_LABEL(item.ownerId)}
-                      </span>
-                    )}
                     {hasDetail && (
                       <span className="text-stone-400 group-hover:text-stone-600 dark:group-hover:text-slate-200 shrink-0">
                         {isOpen ? <ChevronUp className="w-3.5 h-3.5" /> : <ChevronDown className="w-3.5 h-3.5" />}
                       </span>
                     )}
                   </div>
+                  <span className="w-10 shrink-0 flex justify-center">
+                    {item.ownerId && item.ownerId !== 'unassigned' ? (
+                      <span className={`text-[10px] font-semibold px-1.5 py-px rounded-md leading-4 whitespace-nowrap ${OWNER_TINTS[item.ownerId] || 'bg-slate-100 text-slate-500'}`}>
+                        {USER_LABEL(item.ownerId)}
+                      </span>
+                    ) : null}
+                  </span>
                   {/* 手机端右上角直接显示金额 */}
                   <span
                     className="sm:hidden text-xs font-semibold tabular-nums shrink-0"
