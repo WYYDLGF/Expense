@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>记账数据迁移（写入端 5175）</title>
+<style>
+  body { font-family: -apple-system, sans-serif; max-width: 640px; margin: 40px auto; padding: 0 16px; color: #0f172a; }
+  button { margin: 8px 0; padding: 10px 16px; border: 0; border-radius: 8px; background: #059669; color: #fff; font-size: 15px; cursor: pointer; }
+  textarea { width: 100%; height: 200px; font-size: 12px; }
+  pre { background: #f1f5f9; padding: 12px; border-radius: 8px; font-size: 12px; }
+</style>
+</head>
+<body>
+<h2>记账数据迁移 · 写入端（localhost:5175）</h2>
+<p id="status">等待数据…</p>
+<textarea id="box" placeholder="如果没有自动写入，请粘贴数据后点下面的按钮"></textarea>
+<button id="write">写入 localStorage</button>
+<pre id="log"></pre>
+
+<script>
+const FALLBACK_SETTINGS = {"theme":"system","currency":"¥","language":"zh-CN","totalBudget":26450}
+
+const FIELD = {
+  'expense-app:transactions': 'transactions',
+  'expense-app:categories': 'categories',
+  'expense-app:budgets': 'budgets',
+}
+const VERSION = {
+  'expense-app:transactions': 1,
+  'expense-app:categories': 2,
+  'expense-app:budgets': 1,
+  'expense-app:settings': 1,
+}
+
+function toPersistable(key, raw) {
+  const parsed = JSON.parse(raw)
+  if (parsed && typeof parsed === 'object' && 'state' in parsed) {
+    return { state: parsed.state, version: VERSION[key] }
+  }
+  if (key === 'expense-app:settings') {
+    return { state: parsed, version: 1 }
+  }
+  return { state: { [FIELD[key]]: parsed }, version: VERSION[key] }
+}
+
+function apply(map) {
+  const log = []
+  for (const [k, v] of Object.entries(map)) {
+    if (k === 'expense-app:version') continue
+    const persistable = toPersistable(k, v)
+    localStorage.setItem(k, JSON.stringify(persistable))
+    const state = persistable.state
+    const count = Array.isArray(state) ? `（${state.length} 条）` : ''
+    log.push(`${k}${count} v${persistable.version} ✓`)
+  }
+  if (!('expense-app:settings' in map)) {
+    localStorage.setItem('expense-app:settings', JSON.stringify({ state: FALLBACK_SETTINGS, version: 1 }))
+    log.push('expense-app:settings（缺省恢复）✓')
+  }
+  localStorage.setItem('expense-app:version', '1')
+  log.push('expense-app:version ✓')
+  document.getElementById('log').textContent = log.join('\n')
+  document.getElementById('status').textContent =
+    `已写入 ${log.length} 项（Zustand persist 格式）。现在打开记账 App：http://localhost:5175/ 即可看到数据。`
+}
+
+window.addEventListener('message', (e) => {
+  if (e.origin !== 'http://localhost:5174') return
+  if (e.data === '__migrate_ready__') return
+  try {
+    apply(JSON.parse(e.data))
+  } catch (err) {
+    document.getElementById('status').textContent = '接收失败：' + err.message
+  }
+})
+
+if (window.opener) {
+  try { window.opener.postMessage('__migrate_ready__', 'http://localhost:5174') } catch (e) {}
+}
+
+document.getElementById('write').onclick = () => {
+  try {
+    const map = JSON.parse(document.getElementById('box').value.trim())
+    apply(map)
+  } catch (e) {
+    alert('解析失败：' + e.message)
+  }
+}
+</script>
+</body>
+</html>

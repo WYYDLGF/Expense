@@ -1,0 +1,191 @@
+{
+  "version": 1,
+  "exportedAt": "2026-10-08T08:42:57.911Z",
+  "transactions": [],
+  "categories": [],
+  "budgets": {},
+  "settings": {},
+  "assets": [],
+  "snapshots": [],
+  "pools": [
+    {
+      "id": "pool_1",
+      "name": "日常消费金",
+      "description": "日常吃喝、交通、水电等日常开销的准备金",
+      "currency": "CNY",
+      "targetAmount": 0,
+      "ownerMode": "family",
+      "archived": false,
+      "sortOrder": 0,
+      "createdAt": 1791448977911,
+      "updatedAt": 1791448977911
+    },
+    {
+      "id": "pool_2",
+      "name": "家庭安全金",
+      "description": "应对失业、医疗等意外情况的应急资金",
+      "currency": "CNY",
+      "targetAmount": 0,
+      "ownerMode": "family",
+      "archived": false,
+      "sortOrder": 1,
+      "createdAt": 1791448977911,
+      "updatedAt": 1791448977911
+    },
+    {
+      "id": "pool_3",
+      "name": "三年目标金",
+      "description": "三年内计划使用的大额资金目标",
+      "currency": "CNY",
+      "targetAmount": 0,
+      "ownerMode": "family",
+      "archived": false,
+      "sortOrder": 2,
+      "createdAt": 1791448977911,
+      "updatedAt": 1791448977911
+    },
+    {
+      "id": "pool_4",
+      "name": "长期财富",
+      "description": "长期持有、用于增值的财富",
+      "currency": "CNY",
+      "targetAmount": 0,
+      "ownerMode": "family",
+      "archived": false,
+      "sortOrder": 3,
+      "createdAt": 1791448977911,
+      "updatedAt": 1791448977911
+    },
+    {
+      "id": "pool_5",
+      "name": "旅游基金",
+      "description": "旅游专项资金",
+      "currency": "CNY",
+      "targetAmount": 0,
+      "ownerMode": "family",
+      "archived": false,
+      "sortOrder": 4,
+      "createdAt": 1791448977911,
+      "updatedAt": 1791448977911
+    }
+  ],
+  "allocations": [],
+  "currencies": [
+    {
+      "id": "CNY",
+      "code": "CNY",
+      "name": "人民币",
+      "symbol": "¥",
+      "decimals": 2,
+      "rateToCny": 1,
+      "archived": false,
+      "sortOrder": 0,
+      "createdAt": 1791448977911,
+      "updatedAt": 1791448977911
+    },
+    {
+      "id": "HKD",
+      "code": "HKD",
+      "name": "港币",
+      "symbol": "HK$",
+      "decimals": 2,
+      "rateToCny": 0.92,
+      "archived": false,
+      "sortOrder": 1,
+      "createdAt": 1791448977911,
+      "updatedAt": 1791448977911
+    },
+    {
+      "id": "USD",
+      "code": "USD",
+      "name": "美元",
+      "symbol": "$",
+      "decimals": 2,
+      "rateToCny": 7.1,
+      "archived": false,
+      "sortOrder": 2,
+      "createdAt": 1791448977911,
+      "updatedAt": 1791448977911
+    },
+    {
+      "id": "EUR",
+      "code": "EUR",
+      "name": "欧元",
+      "symbol": "€",
+      "decimals": 2,
+      "rateToCny": 7.7,
+      "archived": false,
+      "sortOrder": 3,
+      "createdAt": 1791448977911,
+      "updatedAt": 1791448977911
+    },
+    {
+      "id": "JPY",
+      "code": "JPY",
+      "name": "日元",
+      "symbol": "¥",
+      "decimals": 0,
+      "rateToCny": 0.048,
+      "archived": false,
+      "sortOrder": 4,
+      "createdAt": 1791448977911,
+      "updatedAt": 1791448977911
+    }
+  ],
+  "assetAccountTypes": [
+    {
+      "id": "payment",
+      "name": "支付账户",
+      "description": "支付宝、微信等",
+      "archived": false,
+      "sortOrder": 0,
+      "createdAt": 1791448977911,
+      "updatedAt": 1791448977911
+    },
+    {
+      "id": "cash",
+      "name": "现金",
+      "description": "纸币、硬币",
+      "archived": false,
+      "sortOrder": 1,
+      "createdAt": 1791448977911,
+      "updatedAt": 1791448977911
+    },
+    {
+      "id": "bank",
+      "name": "银行账户",
+      "description": "银行卡、储蓄账户等",
+      "archived": false,
+      "sortOrder": 2,
+      "createdAt": 1791448977911,
+      "updatedAt": 1791448977911
+    },
+    {
+      "id": "credit",
+      "name": "信用账户",
+      "description": "信用卡、花呗等",
+      "archived": false,
+      "sortOrder": 3,
+      "createdAt": 1791448977911,
+      "updatedAt": 1791448977911
+    },
+    {
+      "id": "investment",
+      "name": "投资账户",
+      "description": "股票、基金等",
+      "archived": false,
+      "sortOrder": 4,
+      "createdAt": 1791448977911,
+      "updatedAt": 1791448977911
+    },
+    {
+      "id": "other",
+      "name": "其他",
+      "description": "公积金、数字钱包等",
+      "archived": false,
+      "sortOrder": 5,
+      "createdAt": 1791448977911,
+      "updatedAt": 1791448977911
+    }
+  ]
+}

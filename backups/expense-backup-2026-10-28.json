@@ -1,0 +1,4106 @@
+{
+  "version": 1,
+  "exportedAt": "2026-10-28T11:14:53.553Z",
+  "transactions": [
+    {
+      "id": "4q054t0kZs0Q",
+      "type": "expense",
+      "amount": 26.9,
+      "categoryId": "cat_skincare",
+      "month": "2026-09",
+      "note": "",
+      "createdAt": 1790772121620,
+      "updatedAt": 1790772121620
+    },
+    {
+      "id": "8kumHiHBE4lK",
+      "type": "expense",
+      "amount": 46.57,
+      "categoryId": "cat_telecom",
+      "month": "2026-09",
+      "note": "",
+      "createdAt": 1790772107903,
+      "updatedAt": 1790772107903
+    },
+    {
+      "id": "M7wQqJi1uEtB",
+      "type": "expense",
+      "amount": 72,
+      "categoryId": "cat_other_exp",
+      "month": "2026-09",
+      "note": "",
+      "createdAt": 1790772099089,
+      "updatedAt": 1790772099089
+    },
+    {
+      "id": "9-KuO2fVJrbe",
+      "type": "expense",
+      "amount": 400,
+      "categoryId": "cat_redpacket",
+      "month": "2026-09",
+      "note": "",
+      "createdAt": 1790771953920,
+      "updatedAt": 1790771953920
+    },
+    {
+      "id": "0i1jRQWCIS2P",
+      "type": "expense",
+      "amount": 420.54,
+      "categoryId": "cat_transit",
+      "month": "2026-09",
+      "note": "",
+      "createdAt": 1790771944039,
+      "updatedAt": 1790771944039
+    },
+    {
+      "id": "HPGl74bc_bkS",
+      "type": "expense",
+      "amount": 1052.18,
+      "categoryId": "cat_gift",
+      "month": "2026-09",
+      "note": "",
+      "createdAt": 1790771900657,
+      "updatedAt": 1790772082172
+    },
+    {
+      "id": "3D_N5aTVTKt3",
+      "type": "expense",
+      "amount": 758.35,
+      "categoryId": "cat_octopus",
+      "month": "2026-09",
+      "note": "",
+      "createdAt": 1790771875954,
+      "updatedAt": 1790771875954
+    },
+    {
+      "id": "Hgp9v4giNGL0",
+      "type": "expense",
+      "amount": 3152.34,
+      "categoryId": "cat_meals",
+      "month": "2026-09",
+      "note": "",
+      "createdAt": 1790771860671,
+      "updatedAt": 1790771860671
+    },
+    {
+      "id": "gUBDy-aHFlA6",
+      "type": "expense",
+      "amount": 3331.65,
+      "categoryId": "cat_electronics",
+      "month": "2026-09",
+      "note": "",
+      "createdAt": 1790771848738,
+      "updatedAt": 1790771988937
+    },
+    {
+      "id": "m2Rhw08bMsGI",
+      "type": "expense",
+      "amount": 11.3,
+      "categoryId": "cat_fun",
+      "month": "2026-09",
+      "note": "",
+      "createdAt": 1790741206239,
+      "updatedAt": 1790741206239
+    },
+    {
+      "id": "PM6IH3W5JyAh",
+      "type": "expense",
+      "amount": 13.4,
+      "categoryId": "cat_skincare",
+      "month": "2026-09",
+      "note": "",
+      "createdAt": 1790741195005,
+      "updatedAt": 1790741195005
+    },
+    {
+      "id": "QZ84oA1_C21E",
+      "type": "expense",
+      "amount": 20.03,
+      "categoryId": "cat_electronics",
+      "month": "2026-09",
+      "note": "",
+      "createdAt": 1790741181772,
+      "updatedAt": 1790741181772
+    },
+    {
+      "id": "AFQpw9LeI6XN",
+      "type": "expense",
+      "amount": 35,
+      "categoryId": "cat_snack",
+      "month": "2026-09",
+      "note": "",
+      "createdAt": 1790741172874,
+      "updatedAt": 1790741172874
+    },
+    {
+      "id": "ehMA_ns87K46",
+      "type": "expense",
+      "amount": 36.13,
+      "categoryId": "cat_daily",
+      "month": "2026-09",
+      "note": "",
+      "createdAt": 1790741165340,
+      "updatedAt": 1790741165340
+    },
+    {
+      "id": "7UDzB-2JAFqO",
+      "type": "expense",
+      "amount": 54.98,
+      "categoryId": "cat_telecom",
+      "month": "2026-09",
+      "note": "",
+      "createdAt": 1790741156339,
+      "updatedAt": 1790741156339
+    },
+    {
+      "id": "s7tpexF1W0Z8",
+      "type": "expense",
+      "amount": 115,
+      "categoryId": "cat_transit",
+      "month": "2026-09",
+      "note": "",
+      "createdAt": 1790741147206,
+      "updatedAt": 1790741147206
+    },
+    {
+      "id": "n8bXL28iX9e0",
+      "type": "expense",
+      "amount": 118,
+      "categoryId": "cat_study",
+      "month": "2026-09",
+      "note": "",
+      "createdAt": 1790741138306,
+      "updatedAt": 1790741138306
+    },
+    {
+      "id": "BmQWExNPqiXP",
+      "type": "expense",
+      "amount": 439.53,
+      "categoryId": "cat_meals",
+      "month": "2026-09",
+      "note": "",
+      "createdAt": 1790741130039,
+      "updatedAt": 1790741130039
+    },
+    {
+      "id": "wTp6haAX-US3",
+      "type": "expense",
+      "amount": 629.9,
+      "categoryId": "cat_gift",
+      "month": "2026-09",
+      "note": "",
+      "createdAt": 1790741116906,
+      "updatedAt": 1790741116906
+    },
+    {
+      "id": "12VkiupMI06l",
+      "type": "expense",
+      "amount": 1103.3,
+      "categoryId": "cat_clothing",
+      "month": "2026-09",
+      "note": "",
+      "createdAt": 1790741101692,
+      "updatedAt": 1790741101692
+    },
+    {
+      "id": "xx5UbeYM-lEy",
+      "type": "expense",
+      "amount": 4300,
+      "categoryId": "cat_rent",
+      "month": "2026-09",
+      "note": "",
+      "createdAt": 1790740861790,
+      "updatedAt": 1790740861790
+    },
+    {
+      "id": "bVEWL5UElWJO",
+      "type": "income",
+      "amount": 161.9,
+      "categoryId": "cat_interest",
+      "month": "2026-09",
+      "note": "退税",
+      "createdAt": 1790737697334,
+      "updatedAt": 1790737697334
+    },
+    {
+      "id": "RVsEFaZYK5rJ",
+      "type": "income",
+      "amount": 12384.1,
+      "categoryId": "cat_rll_salary",
+      "month": "2026-09",
+      "note": "",
+      "createdAt": 1790737667603,
+      "updatedAt": 1790737667603
+    },
+    {
+      "id": "kVHhu6Mf4tz8",
+      "type": "expense",
+      "amount": 2841.17,
+      "categoryId": "cat_travel",
+      "month": "2026-09",
+      "note": "",
+      "createdAt": 1790674757591,
+      "updatedAt": 1790674757591
+    },
+    {
+      "id": "hjBt1Al1ei_H",
+      "type": "expense",
+      "amount": 163.68,
+      "categoryId": "cat_property",
+      "month": "2026-09",
+      "note": "",
+      "createdAt": 1790674698741,
+      "updatedAt": 1790674698741
+    },
+    {
+      "id": "5GnZqZAQ6e_d",
+      "type": "expense",
+      "amount": 216.55,
+      "categoryId": "cat_utility",
+      "month": "2026-09",
+      "note": "",
+      "createdAt": 1790674686325,
+      "updatedAt": 1790674686325
+    },
+    {
+      "id": "YqJ6FiWqTnZI",
+      "type": "expense",
+      "amount": 1700,
+      "categoryId": "cat_furniture",
+      "month": "2026-09",
+      "note": "",
+      "createdAt": 1790674671291,
+      "updatedAt": 1790674671291
+    },
+    {
+      "id": "3lhxaIUF0dr1",
+      "type": "expense",
+      "amount": 5981.37,
+      "categoryId": "cat_rent",
+      "month": "2026-09",
+      "note": "",
+      "createdAt": 1790674657475,
+      "updatedAt": 1790674657475
+    },
+    {
+      "id": "bhjtI9gdN5RZ",
+      "type": "income",
+      "amount": 1920,
+      "categoryId": "cat_fund",
+      "month": "2026-09",
+      "note": "",
+      "createdAt": 1790674639493,
+      "updatedAt": 1790674639493
+    },
+    {
+      "id": "ms2dRBTZty72",
+      "type": "expense",
+      "amount": 110.33,
+      "categoryId": "W8-X2-0muxsm",
+      "month": "2026-09",
+      "note": "",
+      "createdAt": 1790674613941,
+      "updatedAt": 1790674613941
+    },
+    {
+      "id": "R3G7wVvi5jvC",
+      "type": "expense",
+      "amount": 116.19,
+      "categoryId": "cat_other_exp",
+      "month": "2026-09",
+      "note": "平帐",
+      "createdAt": 1790674547873,
+      "updatedAt": 1790674547873
+    },
+    {
+      "id": "uBmCbviuXULM",
+      "type": "income",
+      "amount": 249.01,
+      "categoryId": "cat_interest",
+      "month": "2026-09",
+      "note": "",
+      "createdAt": 1790674515291,
+      "updatedAt": 1790674515291
+    },
+    {
+      "id": "kpi2Z-wufsj4",
+      "type": "income",
+      "amount": 956.88,
+      "categoryId": "cat_interest",
+      "month": "2026-09",
+      "note": "保险",
+      "createdAt": 1790674443559,
+      "updatedAt": 1790674443559
+    },
+    {
+      "id": "EPdrhqiMrMOz",
+      "type": "income",
+      "amount": 1782.34,
+      "categoryId": "cat_interest",
+      "month": "2026-09",
+      "note": "",
+      "createdAt": 1790674429973,
+      "updatedAt": 1790674492273
+    },
+    {
+      "id": "NZiBzDKg4_yc",
+      "type": "income",
+      "amount": 7312.1,
+      "categoryId": "cat_fund",
+      "month": "2026-09",
+      "note": "",
+      "createdAt": 1790674414956,
+      "updatedAt": 1790674414956
+    },
+    {
+      "id": "-1Zx7cpcoHdm",
+      "type": "income",
+      "amount": 43037.01,
+      "categoryId": "cat_wyy_salary",
+      "month": "2026-09",
+      "note": "",
+      "createdAt": 1790674391424,
+      "updatedAt": 1790674391424
+    },
+    {
+      "id": "WTPYWtuGYYMn",
+      "type": "expense",
+      "amount": 20,
+      "categoryId": "cat_meals",
+      "month": "2026-08",
+      "note": "",
+      "createdAt": 1788490112562,
+      "updatedAt": 1788490112562
+    },
+    {
+      "id": "ZSdhmATIuQdR",
+      "type": "expense",
+      "amount": 513.38,
+      "categoryId": "cat_other_exp",
+      "month": "2026-08",
+      "note": "签证",
+      "createdAt": 1788229948014,
+      "updatedAt": 1788229948014
+    },
+    {
+      "id": "JHSyl9QCX_vI",
+      "type": "expense",
+      "amount": 50,
+      "categoryId": "cat_telecom",
+      "month": "2026-08",
+      "note": "",
+      "createdAt": 1788092732135,
+      "updatedAt": 1788092732135
+    },
+    {
+      "id": "BbO2e3075SF1",
+      "type": "expense",
+      "amount": 67.54,
+      "categoryId": "cat_electronics",
+      "month": "2026-08",
+      "note": "",
+      "createdAt": 1788092725384,
+      "updatedAt": 1788092725384
+    },
+    {
+      "id": "uPHJ0fVH6fUx",
+      "type": "expense",
+      "amount": 86.9,
+      "categoryId": "cat_snack",
+      "month": "2026-08",
+      "note": "",
+      "createdAt": 1788092649001,
+      "updatedAt": 1788092649001
+    },
+    {
+      "id": "SbhvPnWNmDB-",
+      "type": "expense",
+      "amount": 162.83,
+      "categoryId": "cat_transit",
+      "month": "2026-08",
+      "note": "",
+      "createdAt": 1788092635487,
+      "updatedAt": 1788092635487
+    },
+    {
+      "id": "_R85UOP0RoG0",
+      "type": "expense",
+      "amount": 212,
+      "categoryId": "cat_gift",
+      "month": "2026-08",
+      "note": "",
+      "createdAt": 1788092612551,
+      "updatedAt": 1788092612551
+    },
+    {
+      "id": "TCbv7a66_IDW",
+      "type": "expense",
+      "amount": 350,
+      "categoryId": "cat_daily",
+      "month": "2026-08",
+      "note": "",
+      "createdAt": 1788092602537,
+      "updatedAt": 1788092602537
+    },
+    {
+      "id": "-1FLZLzyHWNg",
+      "type": "expense",
+      "amount": 366.7,
+      "categoryId": "cat_meals",
+      "month": "2026-08",
+      "note": "",
+      "createdAt": 1788092592035,
+      "updatedAt": 1788092592035
+    },
+    {
+      "id": "qep_N-viFH4i",
+      "type": "expense",
+      "amount": 1091.45,
+      "categoryId": "cat_clothing",
+      "month": "2026-08",
+      "note": "",
+      "createdAt": 1788092584034,
+      "updatedAt": 1788092584034
+    },
+    {
+      "id": "mBgXgEv66m4K",
+      "type": "expense",
+      "amount": 6.67,
+      "categoryId": "cat_sports",
+      "month": "2026-08",
+      "note": "",
+      "createdAt": 1788092540201,
+      "updatedAt": 1788092540201
+    },
+    {
+      "id": "IdtBSoAAOeMj",
+      "type": "expense",
+      "amount": 29,
+      "categoryId": "cat_other_exp",
+      "month": "2026-08",
+      "note": "理发",
+      "createdAt": 1788092525735,
+      "updatedAt": 1788092525735
+    },
+    {
+      "id": "uDsvEaW4EWCg",
+      "type": "expense",
+      "amount": 33,
+      "categoryId": "GGvKpcb7p-J6",
+      "month": "2026-08",
+      "note": "",
+      "createdAt": 1788092513785,
+      "updatedAt": 1788092513785
+    },
+    {
+      "id": "Y4QreSu6SeoV",
+      "type": "expense",
+      "amount": 46.83,
+      "categoryId": "cat_telecom",
+      "month": "2026-08",
+      "note": "",
+      "createdAt": 1788092473885,
+      "updatedAt": 1788092473885
+    },
+    {
+      "id": "vabVasSDyY8d",
+      "type": "expense",
+      "amount": 71,
+      "categoryId": "cat_fun",
+      "month": "2026-08",
+      "note": "",
+      "createdAt": 1788092460554,
+      "updatedAt": 1788092460554
+    },
+    {
+      "id": "7JL_MtIXSNNa",
+      "type": "expense",
+      "amount": 102.87,
+      "categoryId": "cat_health",
+      "month": "2026-08",
+      "note": "",
+      "createdAt": 1788092422851,
+      "updatedAt": 1788092422851
+    },
+    {
+      "id": "gJoF5TpQ2Uj3",
+      "type": "expense",
+      "amount": 295.5,
+      "categoryId": "cat_utility",
+      "month": "2026-08",
+      "note": "",
+      "createdAt": 1788092384702,
+      "updatedAt": 1788092384702
+    },
+    {
+      "id": "BeX6IPbA1eo4",
+      "type": "expense",
+      "amount": 429.83,
+      "categoryId": "cat_octopus",
+      "month": "2026-08",
+      "note": "",
+      "createdAt": 1788092367101,
+      "updatedAt": 1788229793446
+    },
+    {
+      "id": "7_U1x2RqN86R",
+      "type": "expense",
+      "amount": 359.94,
+      "categoryId": "cat_transit",
+      "month": "2026-08",
+      "note": "",
+      "createdAt": 1788092349201,
+      "updatedAt": 1788092349201
+    },
+    {
+      "id": "rVVKUWKNX_pQ",
+      "type": "expense",
+      "amount": 473.86,
+      "categoryId": "cat_meals",
+      "month": "2026-08",
+      "note": "",
+      "createdAt": 1788092326668,
+      "updatedAt": 1788092326668
+    },
+    {
+      "id": "lvw87UOi08cE",
+      "type": "expense",
+      "amount": 508.3,
+      "categoryId": "cat_clothing",
+      "month": "2026-08",
+      "note": "",
+      "createdAt": 1788092298134,
+      "updatedAt": 1788092298134
+    },
+    {
+      "id": "HgMGc_vp9Fik",
+      "type": "expense",
+      "amount": 1285.8,
+      "categoryId": "cat_gift",
+      "month": "2026-08",
+      "note": "",
+      "createdAt": 1788092274768,
+      "updatedAt": 1788092274768
+    },
+    {
+      "id": "hgDq5vcmn4CV",
+      "type": "expense",
+      "amount": 41.44,
+      "categoryId": "cat_furniture",
+      "month": "2026-08",
+      "note": "",
+      "createdAt": 1788092260352,
+      "updatedAt": 1788092260352
+    },
+    {
+      "id": "WavCVrozDml0",
+      "type": "expense",
+      "amount": 3499.69,
+      "categoryId": "cat_meals",
+      "month": "2026-08",
+      "note": "",
+      "createdAt": 1788092210118,
+      "updatedAt": 1788092210118
+    },
+    {
+      "id": "eO3qKS9qbA8U",
+      "type": "income",
+      "amount": 260,
+      "categoryId": "cat_interest",
+      "month": "2026-08",
+      "note": "机票差价",
+      "createdAt": 1787910927104,
+      "updatedAt": 1787910927104
+    },
+    {
+      "id": "Ivw3yRq1LAUP",
+      "type": "expense",
+      "amount": 233,
+      "categoryId": "cat_travel",
+      "month": "2026-08",
+      "note": "租车",
+      "createdAt": 1787910909873,
+      "updatedAt": 1787910909873
+    },
+    {
+      "id": "sPx7OBujTs0E",
+      "type": "expense",
+      "amount": 1300,
+      "categoryId": "cat_transit",
+      "month": "2026-08",
+      "note": "",
+      "createdAt": 1787910688587,
+      "updatedAt": 1787910688587
+    },
+    {
+      "id": "05KreHZ2qkZx",
+      "type": "income",
+      "amount": 1920,
+      "categoryId": "cat_fund",
+      "month": "2026-08",
+      "note": "",
+      "createdAt": 1787910661401,
+      "updatedAt": 1787910661401
+    },
+    {
+      "id": "eae4BgfNDIyo",
+      "type": "expense",
+      "amount": 163.68,
+      "categoryId": "cat_property",
+      "month": "2026-08",
+      "note": "",
+      "createdAt": 1787910648901,
+      "updatedAt": 1787910648901
+    },
+    {
+      "id": "rkPi8024UA_f",
+      "type": "expense",
+      "amount": 184.35,
+      "categoryId": "cat_utility",
+      "month": "2026-08",
+      "note": "",
+      "createdAt": 1787910635134,
+      "updatedAt": 1787910635134
+    },
+    {
+      "id": "la-YOUQ-nOag",
+      "type": "expense",
+      "amount": 10315.3,
+      "categoryId": "cat_rent",
+      "month": "2026-08",
+      "note": "",
+      "createdAt": 1787910624950,
+      "updatedAt": 1787910624950
+    },
+    {
+      "id": "Wkq2ij7xlIN8",
+      "type": "income",
+      "amount": 1000,
+      "categoryId": "cat_rent_income",
+      "month": "2026-08",
+      "note": "",
+      "createdAt": 1787910588836,
+      "updatedAt": 1787910588836
+    },
+    {
+      "id": "vVzMimogNenF",
+      "type": "income",
+      "amount": 2325.03,
+      "categoryId": "cat_interest",
+      "month": "2026-08",
+      "note": "",
+      "createdAt": 1787910538733,
+      "updatedAt": 1787910538733
+    },
+    {
+      "id": "jjzceG3ORJav",
+      "type": "income",
+      "amount": 490.97,
+      "categoryId": "cat_interest",
+      "month": "2026-08",
+      "note": "",
+      "createdAt": 1787910467099,
+      "updatedAt": 1787910467099
+    },
+    {
+      "id": "32mPyWqmkeNl",
+      "type": "income",
+      "amount": 2736.27,
+      "categoryId": "cat_fund",
+      "month": "2026-08",
+      "note": "",
+      "createdAt": 1787910427000,
+      "updatedAt": 1787910514466
+    },
+    {
+      "id": "cvc9MdlDtjaE",
+      "type": "income",
+      "amount": 12239.1,
+      "categoryId": "cat_rll_salary",
+      "month": "2026-08",
+      "note": "",
+      "createdAt": 1787910381300,
+      "updatedAt": 1787910381300
+    },
+    {
+      "id": "um_KocB4WKoJ",
+      "type": "income",
+      "amount": 43189,
+      "categoryId": "cat_wyy_salary",
+      "month": "2026-08",
+      "note": "",
+      "createdAt": 1787910367684,
+      "updatedAt": 1787910367684
+    },
+    {
+      "id": "pxzlRzF6J6tO",
+      "type": "expense",
+      "amount": 184.66,
+      "categoryId": "cat_other_exp",
+      "month": "2026-08",
+      "note": "平帐",
+      "createdAt": 1787910308983,
+      "updatedAt": 1787910308983
+    },
+    {
+      "id": "gZ8JszssFp7k",
+      "type": "expense",
+      "amount": 115.8,
+      "categoryId": "cat_health",
+      "month": "2026-08",
+      "note": "",
+      "createdAt": 1787910125978,
+      "updatedAt": 1787910125978
+    },
+    {
+      "id": "OuZP7WMfLPgh",
+      "type": "expense",
+      "amount": 61.57,
+      "categoryId": "cat_electronics",
+      "month": "2026-06",
+      "note": "",
+      "createdAt": 1785552857559,
+      "updatedAt": 1785552857559
+    },
+    {
+      "id": "Wvnk3z0MuIgi",
+      "type": "expense",
+      "amount": 137,
+      "categoryId": "cat_meals",
+      "month": "2026-06",
+      "note": "",
+      "createdAt": 1785552833042,
+      "updatedAt": 1785552833042
+    },
+    {
+      "id": "BxyXGUsxGTFM",
+      "type": "expense",
+      "amount": 28.9,
+      "categoryId": "cat_other_exp",
+      "month": "2026-07",
+      "note": "理发",
+      "createdAt": 1785552770943,
+      "updatedAt": 1785552770943
+    },
+    {
+      "id": "FsRpVqKprgWb",
+      "type": "expense",
+      "amount": 100,
+      "categoryId": "cat_other_exp",
+      "month": "2026-07",
+      "note": "",
+      "createdAt": 1785552735643,
+      "updatedAt": 1785552735643
+    },
+    {
+      "id": "K0RKeoXvhSlq",
+      "type": "expense",
+      "amount": 202.42,
+      "categoryId": "cat_transit",
+      "month": "2026-07",
+      "note": "",
+      "createdAt": 1785552720843,
+      "updatedAt": 1785552720843
+    },
+    {
+      "id": "qJYzg-3Zipzg",
+      "type": "expense",
+      "amount": 204,
+      "categoryId": "cat_fun",
+      "month": "2026-07",
+      "note": "",
+      "createdAt": 1785552699379,
+      "updatedAt": 1785552704143
+    },
+    {
+      "id": "_mFrpf4VoNDt",
+      "type": "expense",
+      "amount": 1211.85,
+      "categoryId": "cat_octopus",
+      "month": "2026-07",
+      "note": "",
+      "createdAt": 1785552674094,
+      "updatedAt": 1785552674094
+    },
+    {
+      "id": "Wy9bCEN0OakJ",
+      "type": "expense",
+      "amount": 1503.54,
+      "categoryId": "cat_gift",
+      "month": "2026-07",
+      "note": "",
+      "createdAt": 1785552644396,
+      "updatedAt": 1785552649610
+    },
+    {
+      "id": "9VmLNig_fRAX",
+      "type": "expense",
+      "amount": 2762.22,
+      "categoryId": "cat_meals",
+      "month": "2026-07",
+      "note": "",
+      "createdAt": 1785552508544,
+      "updatedAt": 1785552520930
+    },
+    {
+      "id": "5zdY_KjWQNr6",
+      "type": "expense",
+      "amount": 3.76,
+      "categoryId": "cat_electronics",
+      "month": "2026-07",
+      "note": "",
+      "createdAt": 1785490172152,
+      "updatedAt": 1785490172152
+    },
+    {
+      "id": "Q74D71P_DrMJ",
+      "type": "expense",
+      "amount": 50,
+      "categoryId": "cat_telecom",
+      "month": "2026-07",
+      "note": "",
+      "createdAt": 1785490161002,
+      "updatedAt": 1785490161002
+    },
+    {
+      "id": "9XK6uhP1Ch6j",
+      "type": "expense",
+      "amount": 57.5,
+      "categoryId": "cat_snack",
+      "month": "2026-07",
+      "note": "",
+      "createdAt": 1785490151852,
+      "updatedAt": 1785490151852
+    },
+    {
+      "id": "Z6Mu91lFKgya",
+      "type": "expense",
+      "amount": 135.03,
+      "categoryId": "cat_transit",
+      "month": "2026-07",
+      "note": "",
+      "createdAt": 1785490142119,
+      "updatedAt": 1785490142119
+    },
+    {
+      "id": "BghE65Ms5gaM",
+      "type": "expense",
+      "amount": 146.8,
+      "categoryId": "cat_fun",
+      "month": "2026-07",
+      "note": "",
+      "createdAt": 1785490127952,
+      "updatedAt": 1785490127952
+    },
+    {
+      "id": "Gj2E9jW3iq-p",
+      "type": "expense",
+      "amount": 500,
+      "categoryId": "cat_redpacket",
+      "month": "2026-07",
+      "note": "",
+      "createdAt": 1785490115385,
+      "updatedAt": 1785490115385
+    },
+    {
+      "id": "OdOrwioE174F",
+      "type": "expense",
+      "amount": 594.1,
+      "categoryId": "cat_clothing",
+      "month": "2026-07",
+      "note": "",
+      "createdAt": 1785490103669,
+      "updatedAt": 1785490103669
+    },
+    {
+      "id": "84rVD5fHFq3v",
+      "type": "expense",
+      "amount": 940,
+      "categoryId": "cat_meals",
+      "month": "2026-07",
+      "note": "",
+      "createdAt": 1785490092602,
+      "updatedAt": 1785490092602
+    },
+    {
+      "id": "Mx1q5ELr2NM9",
+      "type": "expense",
+      "amount": 1373.4,
+      "categoryId": "cat_skincare",
+      "month": "2026-07",
+      "note": "倩碧",
+      "createdAt": 1785490082135,
+      "updatedAt": 1785490082135
+    },
+    {
+      "id": "xyc5k-wc0-kr",
+      "type": "expense",
+      "amount": 78.7,
+      "categoryId": "cat_telecom",
+      "month": "2026-07",
+      "note": "",
+      "createdAt": 1785490060721,
+      "updatedAt": 1785552753693
+    },
+    {
+      "id": "JvRGh-fHL1It",
+      "type": "expense",
+      "amount": 2532,
+      "categoryId": "cat_travel",
+      "month": "2026-07",
+      "note": "国庆机票",
+      "createdAt": 1785489772483,
+      "updatedAt": 1785490000085
+    },
+    {
+      "id": "SiaiTirMa8zD",
+      "type": "income",
+      "amount": 1956.08,
+      "categoryId": "cat_fund",
+      "month": "2026-07",
+      "note": "",
+      "createdAt": 1785489644020,
+      "updatedAt": 1785489644020
+    },
+    {
+      "id": "2yJqfUMrTzEM",
+      "type": "income",
+      "amount": 2640,
+      "categoryId": "cat_rent_income",
+      "month": "2026-07",
+      "note": "",
+      "createdAt": 1785489627823,
+      "updatedAt": 1785489627823
+    },
+    {
+      "id": "Z3pVxuxJK6HQ",
+      "type": "expense",
+      "amount": 51,
+      "categoryId": "cat_furniture",
+      "month": "2026-07",
+      "note": "空调清洁",
+      "createdAt": 1785489614490,
+      "updatedAt": 1785489614490
+    },
+    {
+      "id": "_ToF4zZPBmYn",
+      "type": "expense",
+      "amount": 163.68,
+      "categoryId": "cat_property",
+      "month": "2026-07",
+      "note": "",
+      "createdAt": 1785489595254,
+      "updatedAt": 1785489595254
+    },
+    {
+      "id": "afJjM05f31dk",
+      "type": "expense",
+      "amount": 653.82,
+      "categoryId": "cat_furniture",
+      "month": "2026-07",
+      "note": "",
+      "createdAt": 1785489581171,
+      "updatedAt": 1785552960208
+    },
+    {
+      "id": "xJpg9UDD78bH",
+      "type": "expense",
+      "amount": 499.11,
+      "categoryId": "cat_utility",
+      "month": "2026-07",
+      "note": "",
+      "createdAt": 1785489562587,
+      "updatedAt": 1785552918145
+    },
+    {
+      "id": "nBdCPk0t8HKT",
+      "type": "expense",
+      "amount": 6051.7,
+      "categoryId": "cat_rent",
+      "month": "2026-07",
+      "note": "",
+      "createdAt": 1785489550474,
+      "updatedAt": 1785489550474
+    },
+    {
+      "id": "jegv_bWDV0dT",
+      "type": "expense",
+      "amount": 4300,
+      "categoryId": "cat_rent",
+      "month": "2026-07",
+      "note": "",
+      "createdAt": 1785489540721,
+      "updatedAt": 1785489540721
+    },
+    {
+      "id": "qc5PyXbrWS0T",
+      "type": "expense",
+      "amount": 15.9,
+      "categoryId": "cat_snack",
+      "month": "2026-07",
+      "note": "",
+      "createdAt": 1785489526105,
+      "updatedAt": 1785489526105
+    },
+    {
+      "id": "zNAHu4dwvzmv",
+      "type": "income",
+      "amount": 2136.22,
+      "categoryId": "cat_interest",
+      "month": "2026-07",
+      "note": "",
+      "createdAt": 1785489493508,
+      "updatedAt": 1785489493508
+    },
+    {
+      "id": "bC6sAlEWZpS3",
+      "type": "income",
+      "amount": 2500,
+      "categoryId": "cat_interest",
+      "month": "2026-07",
+      "note": "乒乓球报销",
+      "createdAt": 1785489476122,
+      "updatedAt": 1785489476122
+    },
+    {
+      "id": "v0OTYCOexiAW",
+      "type": "income",
+      "amount": 4000,
+      "categoryId": "cat_rent_income",
+      "month": "2026-07",
+      "note": "住房补贴",
+      "createdAt": 1785489454639,
+      "updatedAt": 1785489454639
+    },
+    {
+      "id": "c-dToAojoBir",
+      "type": "income",
+      "amount": 12268.54,
+      "categoryId": "cat_rll_salary",
+      "month": "2026-07",
+      "note": "",
+      "createdAt": 1785489438539,
+      "updatedAt": 1785489438539
+    },
+    {
+      "id": "0EfuAfA7N1Kz",
+      "type": "income",
+      "amount": 43408.76,
+      "categoryId": "cat_wyy_salary",
+      "month": "2026-07",
+      "note": "",
+      "createdAt": 1785489423006,
+      "updatedAt": 1785489423006
+    },
+    {
+      "id": "GkJoeffXy9Y3",
+      "type": "expense",
+      "amount": 103.96,
+      "categoryId": "cat_health",
+      "month": "2026-07",
+      "note": "",
+      "createdAt": 1785489371123,
+      "updatedAt": 1785489371123
+    },
+    {
+      "id": "2xy7cbYxbAIc",
+      "type": "income",
+      "amount": 13782,
+      "categoryId": "cat_rent_income",
+      "month": "2026-06",
+      "note": "退押金",
+      "createdAt": 1782874065352,
+      "updatedAt": 1782874065352
+    },
+    {
+      "id": "f4r8SI_PsLE-",
+      "type": "income",
+      "amount": 2245.04,
+      "categoryId": "cat_interest",
+      "month": "2026-06",
+      "note": "",
+      "createdAt": 1782873875440,
+      "updatedAt": 1782873875440
+    },
+    {
+      "id": "DVk2rK1AWNYu",
+      "type": "income",
+      "amount": 3400,
+      "categoryId": "cat_rent_income",
+      "month": "2026-06",
+      "note": "",
+      "createdAt": 1782873862291,
+      "updatedAt": 1782873862291
+    },
+    {
+      "id": "_MpRiy8O7H80",
+      "type": "income",
+      "amount": 1800,
+      "categoryId": "cat_fund",
+      "month": "2026-06",
+      "note": "",
+      "createdAt": 1782873836841,
+      "updatedAt": 1782873836841
+    },
+    {
+      "id": "Nny8rNYPPMIU",
+      "type": "income",
+      "amount": 2783.71,
+      "categoryId": "cat_fund",
+      "month": "2026-06",
+      "note": "",
+      "createdAt": 1782873826774,
+      "updatedAt": 1782873826774
+    },
+    {
+      "id": "KmR8gMeu0GDk",
+      "type": "income",
+      "amount": 12643.8,
+      "categoryId": "cat_rll_salary",
+      "month": "2026-06",
+      "note": "",
+      "createdAt": 1782873787059,
+      "updatedAt": 1782873792825
+    },
+    {
+      "id": "4w2ru49adaVC",
+      "type": "income",
+      "amount": 43593,
+      "categoryId": "cat_wyy_salary",
+      "month": "2026-06",
+      "note": "",
+      "createdAt": 1782873769126,
+      "updatedAt": 1782873769126
+    },
+    {
+      "id": "hMoAk9necMce",
+      "type": "expense",
+      "amount": 4300,
+      "categoryId": "cat_rent",
+      "month": "2026-06",
+      "note": "阮琳琳房租",
+      "createdAt": 1782873652418,
+      "updatedAt": 1782873676461
+    },
+    {
+      "id": "6zh2eUJwbn8p",
+      "type": "expense",
+      "amount": 77,
+      "categoryId": "cat_furniture",
+      "month": "2026-06",
+      "note": "坐垫",
+      "createdAt": 1782624023990,
+      "updatedAt": 1782624023990
+    },
+    {
+      "id": "kNueTS0ILGX0",
+      "type": "expense",
+      "amount": 219,
+      "categoryId": "cat_furniture",
+      "month": "2026-06",
+      "note": "床垫",
+      "createdAt": 1782624011988,
+      "updatedAt": 1782624011988
+    },
+    {
+      "id": "Lo3ivcTkDEiG",
+      "type": "expense",
+      "amount": 571.86,
+      "categoryId": "cat_utility",
+      "month": "2026-06",
+      "note": "电费押金",
+      "createdAt": 1782623985721,
+      "updatedAt": 1782623985721
+    },
+    {
+      "id": "TArG91_KwgcD",
+      "type": "expense",
+      "amount": 7.57,
+      "categoryId": "cat_study",
+      "month": "2026-06",
+      "note": "",
+      "createdAt": 1782623880389,
+      "updatedAt": 1782623880389
+    },
+    {
+      "id": "DFWOxR76_i0P",
+      "type": "expense",
+      "amount": 31.33,
+      "categoryId": "cat_electronics",
+      "month": "2026-06",
+      "note": "",
+      "createdAt": 1782623858389,
+      "updatedAt": 1782623858389
+    },
+    {
+      "id": "OKcm8lmR5DpI",
+      "type": "expense",
+      "amount": 43.27,
+      "categoryId": "cat_other_exp",
+      "month": "2026-06",
+      "note": "",
+      "createdAt": 1782623848272,
+      "updatedAt": 1782623848272
+    },
+    {
+      "id": "pNUr39KjOo9K",
+      "type": "expense",
+      "amount": 87.03,
+      "categoryId": "cat_skincare",
+      "month": "2026-06",
+      "note": "",
+      "createdAt": 1782623836491,
+      "updatedAt": 1782623836491
+    },
+    {
+      "id": "0lSooe9i71Gs",
+      "type": "expense",
+      "amount": 190.21,
+      "categoryId": "cat_transit",
+      "month": "2026-06",
+      "note": "",
+      "createdAt": 1782623819755,
+      "updatedAt": 1782623819755
+    },
+    {
+      "id": "5GTdKVrMtUUb",
+      "type": "expense",
+      "amount": 417.75,
+      "categoryId": "cat_snack",
+      "month": "2026-06",
+      "note": "",
+      "createdAt": 1782623809406,
+      "updatedAt": 1782623809406
+    },
+    {
+      "id": "3hM8nyhQm1Pi",
+      "type": "expense",
+      "amount": 603.14,
+      "categoryId": "cat_daily",
+      "month": "2026-06",
+      "note": "",
+      "createdAt": 1782623797459,
+      "updatedAt": 1782873495702
+    },
+    {
+      "id": "cr-6tbt8IyJV",
+      "type": "expense",
+      "amount": 688,
+      "categoryId": "cat_redpacket",
+      "month": "2026-06",
+      "note": "",
+      "createdAt": 1782623782360,
+      "updatedAt": 1782623782360
+    },
+    {
+      "id": "4uF2taGaa6fB",
+      "type": "expense",
+      "amount": 853.37,
+      "categoryId": "cat_meals",
+      "month": "2026-06",
+      "note": "",
+      "createdAt": 1782623768706,
+      "updatedAt": 1782873437817
+    },
+    {
+      "id": "Kp0jhSwdXwwt",
+      "type": "expense",
+      "amount": 1356.56,
+      "categoryId": "cat_gift",
+      "month": "2026-06",
+      "note": "琛栒、端午",
+      "createdAt": 1782623756309,
+      "updatedAt": 1782873466116
+    },
+    {
+      "id": "bEjkh8MXUqPu",
+      "type": "expense",
+      "amount": 2334.41,
+      "categoryId": "cat_clothing",
+      "month": "2026-06",
+      "note": "安踏樊振东",
+      "createdAt": 1782623733926,
+      "updatedAt": 1782623733926
+    },
+    {
+      "id": "CX2tuixYKciT",
+      "type": "expense",
+      "amount": 19,
+      "categoryId": "cat_skincare",
+      "month": "2026-06",
+      "note": "理发",
+      "createdAt": 1782623709543,
+      "updatedAt": 1782623709543
+    },
+    {
+      "id": "kJwPQn-FZfZn",
+      "type": "expense",
+      "amount": 100,
+      "categoryId": "cat_fun",
+      "month": "2026-06",
+      "note": "看电影",
+      "createdAt": 1782623691174,
+      "updatedAt": 1782623691174
+    },
+    {
+      "id": "6m7Ivzto7ilW",
+      "type": "expense",
+      "amount": 151.67,
+      "categoryId": "cat_skincare",
+      "month": "2026-06",
+      "note": "谭木匠",
+      "createdAt": 1782623677227,
+      "updatedAt": 1782623677227
+    },
+    {
+      "id": "1DK9paFVoV9S",
+      "type": "expense",
+      "amount": 431.85,
+      "categoryId": "cat_other_exp",
+      "month": "2026-06",
+      "note": "换现金",
+      "createdAt": 1782623658024,
+      "updatedAt": 1782623658024
+    },
+    {
+      "id": "EBROwxpbpoVe",
+      "type": "expense",
+      "amount": 561,
+      "categoryId": "cat_sports",
+      "month": "2026-06",
+      "note": "",
+      "createdAt": 1782623593711,
+      "updatedAt": 1782623593711
+    },
+    {
+      "id": "9CR9huOVWQpO",
+      "type": "expense",
+      "amount": 657,
+      "categoryId": "cat_gift",
+      "month": "2026-06",
+      "note": "",
+      "createdAt": 1782623556192,
+      "updatedAt": 1782623556192
+    },
+    {
+      "id": "zbfW7c5Yje0P",
+      "type": "expense",
+      "amount": 700,
+      "categoryId": "cat_redpacket",
+      "month": "2026-06",
+      "note": "",
+      "createdAt": 1782623546110,
+      "updatedAt": 1782623546110
+    },
+    {
+      "id": "CdPZBP62YMFn",
+      "type": "expense",
+      "amount": 1126.44,
+      "categoryId": "cat_octopus",
+      "month": "2026-06",
+      "note": "",
+      "createdAt": 1782623534145,
+      "updatedAt": 1782623534145
+    },
+    {
+      "id": "W0Dcw0pfEibT",
+      "type": "expense",
+      "amount": 1510.75,
+      "categoryId": "cat_transit",
+      "month": "2026-06",
+      "note": "计次票",
+      "createdAt": 1782623511309,
+      "updatedAt": 1782623511309
+    },
+    {
+      "id": "rdEbv9X83-J2",
+      "type": "expense",
+      "amount": 1633.52,
+      "categoryId": "cat_meals",
+      "month": "2026-06",
+      "note": "",
+      "createdAt": 1782623478944,
+      "updatedAt": 1782623478944
+    },
+    {
+      "id": "DJHmURSCkShS",
+      "type": "expense",
+      "amount": 15034.85,
+      "categoryId": "cat_travel",
+      "month": "2026-06",
+      "note": "国庆中秋机票，江门旅游，普吉岛酒店",
+      "createdAt": 1782623351198,
+      "updatedAt": 1782873401284
+    },
+    {
+      "id": "Tbr3Svss-B1o",
+      "type": "expense",
+      "amount": 67.1,
+      "categoryId": "cat_furniture",
+      "month": "2026-06",
+      "note": "",
+      "createdAt": 1782622999819,
+      "updatedAt": 1782622999819
+    },
+    {
+      "id": "4f7l7Cr9Fnr1",
+      "type": "expense",
+      "amount": 163.68,
+      "categoryId": "cat_property",
+      "month": "2026-06",
+      "note": "",
+      "createdAt": 1782622967032,
+      "updatedAt": 1782622967032
+    },
+    {
+      "id": "wmrGB1YSznHp",
+      "type": "expense",
+      "amount": 1058.71,
+      "categoryId": "cat_utility",
+      "month": "2026-06",
+      "note": "香港电费押金",
+      "createdAt": 1782622951583,
+      "updatedAt": 1782873592049
+    },
+    {
+      "id": "yxkGhM7RKQxh",
+      "type": "expense",
+      "amount": 6050.65,
+      "categoryId": "cat_rent",
+      "month": "2026-06",
+      "note": "卫昱阳房租",
+      "createdAt": 1782622929270,
+      "updatedAt": 1782622929270
+    },
+    {
+      "id": "AAcQqpG0OX2W",
+      "type": "income",
+      "amount": 3400,
+      "categoryId": "cat_rent_income",
+      "month": "2026-02",
+      "note": "",
+      "createdAt": 1780971376416,
+      "updatedAt": 1780971376416
+    },
+    {
+      "id": "uzlW6bhzifmc",
+      "type": "expense",
+      "amount": 6800,
+      "categoryId": "cat_rent",
+      "month": "2026-02",
+      "note": "",
+      "createdAt": 1780970498274,
+      "updatedAt": 1780970498274
+    },
+    {
+      "id": "bXtyzvNSgVnP",
+      "type": "income",
+      "amount": 35153.07,
+      "categoryId": "cat_wyy_salary",
+      "month": "2026-02",
+      "note": "",
+      "createdAt": 1780970470954,
+      "updatedAt": 1780970470954
+    },
+    {
+      "id": "eclLuG88ihx6",
+      "type": "income",
+      "amount": 14367.7,
+      "categoryId": "cat_rll_salary",
+      "month": "2026-02",
+      "note": "",
+      "createdAt": 1780970470955,
+      "updatedAt": 1780970470955
+    },
+    {
+      "id": "WBD_0kCKn_Z9",
+      "type": "income",
+      "amount": 49167.18,
+      "categoryId": "cat_interest",
+      "month": "2026-02",
+      "note": "",
+      "createdAt": 1780970470956,
+      "updatedAt": 1780971360182
+    },
+    {
+      "id": "IYSM-TafM8ge",
+      "type": "income",
+      "amount": 5613.65,
+      "categoryId": "cat_fund",
+      "month": "2026-02",
+      "note": "",
+      "createdAt": 1780970470957,
+      "updatedAt": 1780970470957
+    },
+    {
+      "id": "EJq-Wlbh40dQ",
+      "type": "expense",
+      "amount": 2214.9,
+      "categoryId": "cat_travel",
+      "month": "2026-02",
+      "note": "阿布扎比+德甲酒店",
+      "createdAt": 1780970470958,
+      "updatedAt": 1780970470958
+    },
+    {
+      "id": "5sIbBEx7pNKu",
+      "type": "expense",
+      "amount": 3521.11,
+      "categoryId": "cat_meals",
+      "month": "2026-02",
+      "note": "同学聚会",
+      "createdAt": 1780970470959,
+      "updatedAt": 1780970470959
+    },
+    {
+      "id": "mK5_G69Yd0w7",
+      "type": "expense",
+      "amount": 2013.15,
+      "categoryId": "cat_gift",
+      "month": "2026-02",
+      "note": "",
+      "createdAt": 1780970470960,
+      "updatedAt": 1780970470960
+    },
+    {
+      "id": "SzxCz1oTkrwO",
+      "type": "expense",
+      "amount": 1550,
+      "categoryId": "cat_redpacket",
+      "month": "2026-02",
+      "note": "",
+      "createdAt": 1780970470961,
+      "updatedAt": 1780970470961
+    },
+    {
+      "id": "ul6fyTH_mip-",
+      "type": "expense",
+      "amount": 1525.3,
+      "categoryId": "cat_fun",
+      "month": "2026-02",
+      "note": "哆啦A梦+格洛米+宝可梦",
+      "createdAt": 1780970470962,
+      "updatedAt": 1780970470962
+    },
+    {
+      "id": "cSAorT0iHHUn",
+      "type": "expense",
+      "amount": 1127,
+      "categoryId": "cat_sports",
+      "month": "2026-02",
+      "note": "跑步机",
+      "createdAt": 1780970470963,
+      "updatedAt": 1780970470963
+    },
+    {
+      "id": "S8Gs_T0-j7jR",
+      "type": "expense",
+      "amount": 696.01,
+      "categoryId": "cat_transit",
+      "month": "2026-02",
+      "note": "",
+      "createdAt": 1780970470964,
+      "updatedAt": 1780970470964
+    },
+    {
+      "id": "gIuL6NvpAXgH",
+      "type": "expense",
+      "amount": 540.2,
+      "categoryId": "cat_health",
+      "month": "2026-02",
+      "note": "爷爷床头",
+      "createdAt": 1780970470965,
+      "updatedAt": 1780970470965
+    },
+    {
+      "id": "9mlDnvwQTMM9",
+      "type": "expense",
+      "amount": 444.52,
+      "categoryId": "cat_octopus",
+      "month": "2026-02",
+      "note": "",
+      "createdAt": 1780970470966,
+      "updatedAt": 1780970470966
+    },
+    {
+      "id": "NPE7RUmjOFLu",
+      "type": "expense",
+      "amount": 426.7,
+      "categoryId": "cat_utility",
+      "month": "2026-02",
+      "note": "",
+      "createdAt": 1780970470967,
+      "updatedAt": 1780970470967
+    },
+    {
+      "id": "wcn7eZPqckrk",
+      "type": "expense",
+      "amount": 379.3,
+      "categoryId": "cat_skincare",
+      "month": "2026-02",
+      "note": "适乐肤",
+      "createdAt": 1780970470968,
+      "updatedAt": 1780970470968
+    },
+    {
+      "id": "AVVJ_PtJ74rg",
+      "type": "expense",
+      "amount": 237.29,
+      "categoryId": "cat_daily",
+      "month": "2026-02",
+      "note": "康如洗发水",
+      "createdAt": 1780970470969,
+      "updatedAt": 1780970470969
+    },
+    {
+      "id": "r5at4yCXwoDm",
+      "type": "expense",
+      "amount": 187.38,
+      "categoryId": "cat_other_exp",
+      "month": "2026-02",
+      "note": "党费",
+      "createdAt": 1780970470970,
+      "updatedAt": 1780970470970
+    },
+    {
+      "id": "amZtn66xYa6d",
+      "type": "expense",
+      "amount": 144.25,
+      "categoryId": "cat_telecom",
+      "month": "2026-02",
+      "note": "",
+      "createdAt": 1780970470971,
+      "updatedAt": 1780970470971
+    },
+    {
+      "id": "KJQQzo5_v8hK",
+      "type": "expense",
+      "amount": 139,
+      "categoryId": "cat_clothing",
+      "month": "2026-02",
+      "note": "",
+      "createdAt": 1780970470972,
+      "updatedAt": 1780970470972
+    },
+    {
+      "id": "gWU7lJOQDrmr",
+      "type": "expense",
+      "amount": 121.34,
+      "categoryId": "cat_snack",
+      "month": "2026-02",
+      "note": "",
+      "createdAt": 1780970470973,
+      "updatedAt": 1780970470973
+    },
+    {
+      "id": "O-xc_MjD0Guz",
+      "type": "expense",
+      "amount": 88,
+      "categoryId": "cat_electronics",
+      "month": "2026-02",
+      "note": "",
+      "createdAt": 1780970470974,
+      "updatedAt": 1780970470974
+    },
+    {
+      "id": "Bd-Yr0DLe_Jh",
+      "type": "expense",
+      "amount": 56.16,
+      "categoryId": "cat_study",
+      "month": "2026-02",
+      "note": "",
+      "createdAt": 1780970470975,
+      "updatedAt": 1780970470975
+    },
+    {
+      "id": "5yPL_aFF9PYZ",
+      "type": "income",
+      "amount": 422000,
+      "categoryId": "cat_wyy_salary",
+      "month": "2026-01",
+      "note": "年终奖",
+      "createdAt": 1780970470976,
+      "updatedAt": 1780970470976
+    },
+    {
+      "id": "oPboslaLMawU",
+      "type": "income",
+      "amount": 5232,
+      "categoryId": "cat_rll_salary",
+      "month": "2026-01",
+      "note": "",
+      "createdAt": 1780970470977,
+      "updatedAt": 1780970470977
+    },
+    {
+      "id": "mbqPdH7rIuNN",
+      "type": "income",
+      "amount": 1047.68,
+      "categoryId": "cat_interest",
+      "month": "2026-01",
+      "note": "",
+      "createdAt": 1780970470978,
+      "updatedAt": 1780970470978
+    },
+    {
+      "id": "XOZj-2Bxm6Gw",
+      "type": "income",
+      "amount": 4300,
+      "categoryId": "cat_fund",
+      "month": "2026-01",
+      "note": "",
+      "createdAt": 1780970470979,
+      "updatedAt": 1780970470979
+    },
+    {
+      "id": "PFss0_hgoDsV",
+      "type": "income",
+      "amount": 3400,
+      "categoryId": "cat_rent_income",
+      "month": "2026-01",
+      "note": "",
+      "createdAt": 1780970470980,
+      "updatedAt": 1780970470980
+    },
+    {
+      "id": "zi4EyH55uVUA",
+      "type": "expense",
+      "amount": 6800,
+      "categoryId": "cat_rent",
+      "month": "2026-01",
+      "note": "",
+      "createdAt": 1780970470981,
+      "updatedAt": 1780970470981
+    },
+    {
+      "id": "hCtb4bF3KGtJ",
+      "type": "expense",
+      "amount": 4059.45,
+      "categoryId": "cat_travel",
+      "month": "2026-01",
+      "note": "回家机票",
+      "createdAt": 1780970470982,
+      "updatedAt": 1780970470982
+    },
+    {
+      "id": "MUUySjMTFqMg",
+      "type": "expense",
+      "amount": 3558,
+      "categoryId": "cat_meals",
+      "month": "2026-01",
+      "note": "",
+      "createdAt": 1780970470983,
+      "updatedAt": 1780970470983
+    },
+    {
+      "id": "Ra8PAaE8muBo",
+      "type": "expense",
+      "amount": 3146,
+      "categoryId": "cat_transit",
+      "month": "2026-01",
+      "note": "2月季次票",
+      "createdAt": 1780970470984,
+      "updatedAt": 1780970470984
+    },
+    {
+      "id": "di28TTzjcLVV",
+      "type": "expense",
+      "amount": 3010,
+      "categoryId": "cat_clothing",
+      "month": "2026-01",
+      "note": "樊振东系列",
+      "createdAt": 1780970470985,
+      "updatedAt": 1780970470985
+    },
+    {
+      "id": "tENnUjqlaHVQ",
+      "type": "expense",
+      "amount": 2060,
+      "categoryId": "cat_sports",
+      "month": "2026-01",
+      "note": "发球机",
+      "createdAt": 1780970470986,
+      "updatedAt": 1780970470986
+    },
+    {
+      "id": "vajaixUoAz6O",
+      "type": "expense",
+      "amount": 700,
+      "categoryId": "cat_gift",
+      "month": "2026-01",
+      "note": "小熊曲奇",
+      "createdAt": 1780970470987,
+      "updatedAt": 1780970470987
+    },
+    {
+      "id": "YILhw1znOxw-",
+      "type": "expense",
+      "amount": 450,
+      "categoryId": "cat_octopus",
+      "month": "2026-01",
+      "note": "",
+      "createdAt": 1780970470988,
+      "updatedAt": 1780970470988
+    },
+    {
+      "id": "mZ7kLBFvNyay",
+      "type": "expense",
+      "amount": 401,
+      "categoryId": "cat_utility",
+      "month": "2026-01",
+      "note": "",
+      "createdAt": 1780970470989,
+      "updatedAt": 1780970470989
+    },
+    {
+      "id": "izPaF5G9gnIX",
+      "type": "expense",
+      "amount": 344,
+      "categoryId": "cat_fun",
+      "month": "2026-01",
+      "note": "",
+      "createdAt": 1780970470990,
+      "updatedAt": 1780970470990
+    },
+    {
+      "id": "qtyi0uCX5aAm",
+      "type": "expense",
+      "amount": 300,
+      "categoryId": "cat_telecom",
+      "month": "2026-01",
+      "note": "",
+      "createdAt": 1780970470991,
+      "updatedAt": 1780970470991
+    },
+    {
+      "id": "UlpKBIh6NyJu",
+      "type": "expense",
+      "amount": 137,
+      "categoryId": "cat_electronics",
+      "month": "2026-01",
+      "note": "",
+      "createdAt": 1780970470992,
+      "updatedAt": 1780970470992
+    },
+    {
+      "id": "VNgvas8My8TI",
+      "type": "expense",
+      "amount": 73,
+      "categoryId": "cat_study",
+      "month": "2026-01",
+      "note": "",
+      "createdAt": 1780970470993,
+      "updatedAt": 1780970470993
+    },
+    {
+      "id": "2HTczK1l-cJe",
+      "type": "expense",
+      "amount": 52.75,
+      "categoryId": "cat_snack",
+      "month": "2026-01",
+      "note": "",
+      "createdAt": 1780970470994,
+      "updatedAt": 1780970470994
+    },
+    {
+      "id": "YU0KrLxUpa19",
+      "type": "expense",
+      "amount": 42.19,
+      "categoryId": "cat_other_exp",
+      "month": "2026-01",
+      "note": "",
+      "createdAt": 1780970470995,
+      "updatedAt": 1780970470995
+    },
+    {
+      "id": "2Sru7SKxKJ-y",
+      "type": "expense",
+      "amount": 20,
+      "categoryId": "cat_skincare",
+      "month": "2026-01",
+      "note": "",
+      "createdAt": 1780970470996,
+      "updatedAt": 1780970470996
+    },
+    {
+      "id": "qgA-7jlJnViq",
+      "type": "income",
+      "amount": 35329.44,
+      "categoryId": "cat_wyy_salary",
+      "month": "2026-03",
+      "note": "",
+      "createdAt": 1780970470997,
+      "updatedAt": 1780970470997
+    },
+    {
+      "id": "4SPSfhiEFPV9",
+      "type": "income",
+      "amount": 22175.08,
+      "categoryId": "cat_rll_salary",
+      "month": "2026-03",
+      "note": "",
+      "createdAt": 1780970470998,
+      "updatedAt": 1780970470998
+    },
+    {
+      "id": "uif87LnPLD5W",
+      "type": "income",
+      "amount": 3500,
+      "categoryId": "cat_rent_income",
+      "month": "2026-03",
+      "note": "",
+      "createdAt": 1780970470999,
+      "updatedAt": 1780970470999
+    },
+    {
+      "id": "U-7J7PhtX207",
+      "type": "income",
+      "amount": 895.21,
+      "categoryId": "cat_fund",
+      "month": "2026-03",
+      "note": "",
+      "createdAt": 1780970471000,
+      "updatedAt": 1780970471000
+    },
+    {
+      "id": "bLi1ScN6WOL0",
+      "type": "income",
+      "amount": 3012.95,
+      "categoryId": "cat_interest",
+      "month": "2026-03",
+      "note": "",
+      "createdAt": 1780970471001,
+      "updatedAt": 1780970471001
+    },
+    {
+      "id": "1SHLpLxsILsd",
+      "type": "expense",
+      "amount": 6800,
+      "categoryId": "cat_rent",
+      "month": "2026-03",
+      "note": "",
+      "createdAt": 1780970471002,
+      "updatedAt": 1780970471002
+    },
+    {
+      "id": "gxbr1NSqi0CD",
+      "type": "expense",
+      "amount": 5916.76,
+      "categoryId": "cat_electronics",
+      "month": "2026-03",
+      "note": "手机、摄像头",
+      "createdAt": 1780970471003,
+      "updatedAt": 1780970471003
+    },
+    {
+      "id": "mVM7rRZdyInS",
+      "type": "expense",
+      "amount": 3446,
+      "categoryId": "cat_travel",
+      "month": "2026-03",
+      "note": "",
+      "createdAt": 1780970471004,
+      "updatedAt": 1780970471004
+    },
+    {
+      "id": "Z7arTNlmtc6M",
+      "type": "expense",
+      "amount": 2892.12,
+      "categoryId": "cat_property",
+      "month": "2026-03",
+      "note": "",
+      "createdAt": 1780970471005,
+      "updatedAt": 1780970471005
+    },
+    {
+      "id": "laxfnnAheH4o",
+      "type": "expense",
+      "amount": 2851.63,
+      "categoryId": "cat_meals",
+      "month": "2026-03",
+      "note": "",
+      "createdAt": 1780970471006,
+      "updatedAt": 1780970471006
+    },
+    {
+      "id": "4gOJrbcQIpNJ",
+      "type": "expense",
+      "amount": 2472.79,
+      "categoryId": "cat_gift",
+      "month": "2026-03",
+      "note": "清明回家",
+      "createdAt": 1780970471007,
+      "updatedAt": 1780970471007
+    },
+    {
+      "id": "TdFHsWJRXdI5",
+      "type": "expense",
+      "amount": 2025.28,
+      "categoryId": "cat_clothing",
+      "month": "2026-03",
+      "note": "樊振东系列",
+      "createdAt": 1780970471008,
+      "updatedAt": 1780970471008
+    },
+    {
+      "id": "gelCP-dRkmkz",
+      "type": "expense",
+      "amount": 531.43,
+      "categoryId": "cat_transit",
+      "month": "2026-03",
+      "note": "",
+      "createdAt": 1780970471009,
+      "updatedAt": 1780970471009
+    },
+    {
+      "id": "3YnLVLEqp3nG",
+      "type": "expense",
+      "amount": 400,
+      "categoryId": "cat_redpacket",
+      "month": "2026-03",
+      "note": "卫昱阳妈妈过生日",
+      "createdAt": 1780970471010,
+      "updatedAt": 1780970471010
+    },
+    {
+      "id": "UniAtpHxDtjD",
+      "type": "expense",
+      "amount": 397.39,
+      "categoryId": "cat_utility",
+      "month": "2026-03",
+      "note": "",
+      "createdAt": 1780970471011,
+      "updatedAt": 1780970471011
+    },
+    {
+      "id": "kRdLvPqWuhO7",
+      "type": "expense",
+      "amount": 385.08,
+      "categoryId": "cat_snack",
+      "month": "2026-03",
+      "note": "",
+      "createdAt": 1780970471012,
+      "updatedAt": 1780970471012
+    },
+    {
+      "id": "vpMJIA1UYB5j",
+      "type": "expense",
+      "amount": 160,
+      "categoryId": "cat_sports",
+      "month": "2026-03",
+      "note": "",
+      "createdAt": 1780970471013,
+      "updatedAt": 1780970471013
+    },
+    {
+      "id": "Q4dsbmPs0HcU",
+      "type": "expense",
+      "amount": 107.77,
+      "categoryId": "cat_fun",
+      "month": "2026-03",
+      "note": "",
+      "createdAt": 1780970471014,
+      "updatedAt": 1780970471014
+    },
+    {
+      "id": "C6YSATV7VAua",
+      "type": "expense",
+      "amount": 94.21,
+      "categoryId": "cat_telecom",
+      "month": "2026-03",
+      "note": "",
+      "createdAt": 1780970471015,
+      "updatedAt": 1780970471015
+    },
+    {
+      "id": "eHAdL97BgBCN",
+      "type": "expense",
+      "amount": 65.49,
+      "categoryId": "cat_other_exp",
+      "month": "2026-03",
+      "note": "",
+      "createdAt": 1780970471016,
+      "updatedAt": 1780970471016
+    },
+    {
+      "id": "5CJ783yGsyKG",
+      "type": "expense",
+      "amount": 26.12,
+      "categoryId": "cat_daily",
+      "month": "2026-03",
+      "note": "",
+      "createdAt": 1780970471017,
+      "updatedAt": 1780970471017
+    },
+    {
+      "id": "Yq3WkL875GbK",
+      "type": "income",
+      "amount": 76663.48,
+      "categoryId": "cat_wyy_salary",
+      "month": "2026-04",
+      "note": "",
+      "createdAt": 1780970471018,
+      "updatedAt": 1780970471018
+    },
+    {
+      "id": "Xqd3RzBA6eQH",
+      "type": "income",
+      "amount": 12120.02,
+      "categoryId": "cat_rll_salary",
+      "month": "2026-04",
+      "note": "",
+      "createdAt": 1780970471019,
+      "updatedAt": 1780970471019
+    },
+    {
+      "id": "udGhYgXPMT0q",
+      "type": "income",
+      "amount": 3400,
+      "categoryId": "cat_rent_income",
+      "month": "2026-04",
+      "note": "",
+      "createdAt": 1780970471020,
+      "updatedAt": 1780970471020
+    },
+    {
+      "id": "jJznjaooEvDg",
+      "type": "income",
+      "amount": 2233.5,
+      "categoryId": "cat_fund",
+      "month": "2026-04",
+      "note": "",
+      "createdAt": 1780970471021,
+      "updatedAt": 1780970471021
+    },
+    {
+      "id": "sLk8wXZLXpvW",
+      "type": "income",
+      "amount": 3081.87,
+      "categoryId": "cat_interest",
+      "month": "2026-04",
+      "note": "",
+      "createdAt": 1780970471022,
+      "updatedAt": 1780970471022
+    },
+    {
+      "id": "pCm8Tx4cJ5vj",
+      "type": "expense",
+      "amount": 16938.48,
+      "categoryId": "cat_travel",
+      "month": "2026-04",
+      "note": "德国机票",
+      "createdAt": 1780970471023,
+      "updatedAt": 1780970471023
+    },
+    {
+      "id": "xe39CURKsHaE",
+      "type": "expense",
+      "amount": 6800,
+      "categoryId": "cat_rent",
+      "month": "2026-04",
+      "note": "",
+      "createdAt": 1780970471024,
+      "updatedAt": 1780970471024
+    },
+    {
+      "id": "eawY7EE00LDm",
+      "type": "expense",
+      "amount": 5206.86,
+      "categoryId": "cat_meals",
+      "month": "2026-04",
+      "note": "博钏自助餐",
+      "createdAt": 1780970471025,
+      "updatedAt": 1780970471025
+    },
+    {
+      "id": "zwLBEI7Mpm9p",
+      "type": "expense",
+      "amount": 3266.51,
+      "categoryId": "cat_health",
+      "month": "2026-04",
+      "note": "体检待报销",
+      "createdAt": 1780970471026,
+      "updatedAt": 1780970471026
+    },
+    {
+      "id": "5P1Y46fBEE2e",
+      "type": "expense",
+      "amount": 2284.79,
+      "categoryId": "cat_furniture",
+      "month": "2026-04",
+      "note": "扫地机器人",
+      "createdAt": 1780970471027,
+      "updatedAt": 1780970471027
+    },
+    {
+      "id": "7NPc_HeAYzCI",
+      "type": "expense",
+      "amount": 2052,
+      "categoryId": "cat_redpacket",
+      "month": "2026-04",
+      "note": "外婆、吴昊",
+      "createdAt": 1780970471028,
+      "updatedAt": 1780970471028
+    },
+    {
+      "id": "-3TBVaapYvig",
+      "type": "expense",
+      "amount": 2028.48,
+      "categoryId": "cat_transit",
+      "month": "2026-04",
+      "note": "高铁季票",
+      "createdAt": 1780970471029,
+      "updatedAt": 1780970471029
+    },
+    {
+      "id": "cmT-qVB67QPX",
+      "type": "expense",
+      "amount": 1414.35,
+      "categoryId": "cat_gift",
+      "month": "2026-04",
+      "note": "小熊饼干",
+      "createdAt": 1780970471030,
+      "updatedAt": 1780970471030
+    },
+    {
+      "id": "xNXBgyADgLG4",
+      "type": "expense",
+      "amount": 549,
+      "categoryId": "cat_daily",
+      "month": "2026-04",
+      "note": "樊振东奥妙",
+      "createdAt": 1780970471031,
+      "updatedAt": 1780970471031
+    },
+    {
+      "id": "QpUvJXK1MRLh",
+      "type": "expense",
+      "amount": 429.91,
+      "categoryId": "cat_clothing",
+      "month": "2026-04",
+      "note": "",
+      "createdAt": 1780970471032,
+      "updatedAt": 1780970471032
+    },
+    {
+      "id": "SAIgqQ4nZbnr",
+      "type": "expense",
+      "amount": 421.92,
+      "categoryId": "cat_utility",
+      "month": "2026-04",
+      "note": "",
+      "createdAt": 1780970471033,
+      "updatedAt": 1780970471033
+    },
+    {
+      "id": "VrAh9lgk_hZx",
+      "type": "expense",
+      "amount": 373.83,
+      "categoryId": "cat_fun",
+      "month": "2026-04",
+      "note": "",
+      "createdAt": 1780970471034,
+      "updatedAt": 1780970471034
+    },
+    {
+      "id": "Idtxfd9FdUtX",
+      "type": "expense",
+      "amount": 345.21,
+      "categoryId": "cat_electronics",
+      "month": "2026-04",
+      "note": "空气净化器",
+      "createdAt": 1780970471035,
+      "updatedAt": 1780970471035
+    },
+    {
+      "id": "C1fa4t1iwDs6",
+      "type": "expense",
+      "amount": 196.66,
+      "categoryId": "cat_other_exp",
+      "month": "2026-04",
+      "note": "港澳通行证、身份证",
+      "createdAt": 1780970471036,
+      "updatedAt": 1780970471036
+    },
+    {
+      "id": "qk0SY7pA-u9O",
+      "type": "expense",
+      "amount": 137.37,
+      "categoryId": "cat_telecom",
+      "month": "2026-04",
+      "note": "",
+      "createdAt": 1780970471037,
+      "updatedAt": 1780970471037
+    },
+    {
+      "id": "QjmtM52hSfE1",
+      "type": "expense",
+      "amount": 43,
+      "categoryId": "cat_snack",
+      "month": "2026-04",
+      "note": "",
+      "createdAt": 1780970471038,
+      "updatedAt": 1780970471038
+    },
+    {
+      "id": "iS6_a_eXtxtP",
+      "type": "expense",
+      "amount": 40,
+      "categoryId": "cat_sports",
+      "month": "2026-04",
+      "note": "",
+      "createdAt": 1780970471039,
+      "updatedAt": 1780970471039
+    },
+    {
+      "id": "dv-MQKYBOMp0",
+      "type": "expense",
+      "amount": 19.49,
+      "categoryId": "cat_skincare",
+      "month": "2026-04",
+      "note": "",
+      "createdAt": 1780970471040,
+      "updatedAt": 1780970471040
+    },
+    {
+      "id": "yTBo5ocgbYan",
+      "type": "expense",
+      "amount": 16.17,
+      "categoryId": "cat_study",
+      "month": "2026-04",
+      "note": "",
+      "createdAt": 1780970471041,
+      "updatedAt": 1780970471041
+    },
+    {
+      "id": "5I-QYyqqtNdg",
+      "type": "income",
+      "amount": 43603.01,
+      "categoryId": "cat_wyy_salary",
+      "month": "2026-05",
+      "note": "",
+      "createdAt": 1780970471042,
+      "updatedAt": 1780970471042
+    },
+    {
+      "id": "thYJ67yQIY-W",
+      "type": "income",
+      "amount": 11677.47,
+      "categoryId": "cat_rll_salary",
+      "month": "2026-05",
+      "note": "",
+      "createdAt": 1780970471043,
+      "updatedAt": 1780970471043
+    },
+    {
+      "id": "uzUhiQQDFyMx",
+      "type": "income",
+      "amount": 3400,
+      "categoryId": "cat_rent_income",
+      "month": "2026-05",
+      "note": "",
+      "createdAt": 1780970471044,
+      "updatedAt": 1780970471044
+    },
+    {
+      "id": "xT17Xh3z88jT",
+      "type": "income",
+      "amount": 9429.9,
+      "categoryId": "cat_fund",
+      "month": "2026-05",
+      "note": "",
+      "createdAt": 1780970471045,
+      "updatedAt": 1780970471045
+    },
+    {
+      "id": "5gHhmSz52vfb",
+      "type": "income",
+      "amount": 9471.2,
+      "categoryId": "cat_interest",
+      "month": "2026-05",
+      "note": "生日红包",
+      "createdAt": 1780970471046,
+      "updatedAt": 1780970471046
+    },
+    {
+      "id": "ar2OJOXIDnjQ",
+      "type": "expense",
+      "amount": 42934.24,
+      "categoryId": "cat_rent",
+      "month": "2026-05",
+      "note": "",
+      "createdAt": 1780970471047,
+      "updatedAt": 1780970471047
+    },
+    {
+      "id": "qoHQLoXryJUl",
+      "type": "expense",
+      "amount": 14850.68,
+      "categoryId": "cat_travel",
+      "month": "2026-05",
+      "note": "",
+      "createdAt": 1780970471048,
+      "updatedAt": 1780970471048
+    },
+    {
+      "id": "L6IPUakbq4Oa",
+      "type": "expense",
+      "amount": 5528.14,
+      "categoryId": "cat_gift",
+      "month": "2026-05",
+      "note": "升职请客，matepad，夏茜樊A",
+      "createdAt": 1780970471049,
+      "updatedAt": 1780970471049
+    },
+    {
+      "id": "DpTqQr4kivsY",
+      "type": "expense",
+      "amount": 3453.84,
+      "categoryId": "cat_sports",
+      "month": "2026-05",
+      "note": "乒乓球馆预付，赛博六",
+      "createdAt": 1780970471050,
+      "updatedAt": 1780970471050
+    },
+    {
+      "id": "iaNV1SsC-ovE",
+      "type": "expense",
+      "amount": 2698.62,
+      "categoryId": "cat_meals",
+      "month": "2026-05",
+      "note": "",
+      "createdAt": 1780970471051,
+      "updatedAt": 1780970471051
+    },
+    {
+      "id": "oDIhzAB6orAu",
+      "type": "expense",
+      "amount": 1278.79,
+      "categoryId": "cat_electronics",
+      "month": "2026-05",
+      "note": "耳机、扫地机器人",
+      "createdAt": 1780970471052,
+      "updatedAt": 1780970471052
+    },
+    {
+      "id": "K6kjOEmCsfVw",
+      "type": "expense",
+      "amount": 1199.65,
+      "categoryId": "cat_transit",
+      "month": "2026-05",
+      "note": "",
+      "createdAt": 1780970471053,
+      "updatedAt": 1780970471053
+    },
+    {
+      "id": "P9I-KHV1B7wJ",
+      "type": "expense",
+      "amount": 1176,
+      "categoryId": "cat_redpacket",
+      "month": "2026-05",
+      "note": "母亲节、卫昱阳爸爸生日",
+      "createdAt": 1780970471054,
+      "updatedAt": 1780970471054
+    },
+    {
+      "id": "k6SUsYmq6-Fc",
+      "type": "expense",
+      "amount": 1173.95,
+      "categoryId": "cat_furniture",
+      "month": "2026-05",
+      "note": "",
+      "createdAt": 1780970471055,
+      "updatedAt": 1780970471055
+    },
+    {
+      "id": "m6ynegCV_9JL",
+      "type": "expense",
+      "amount": 985.24,
+      "categoryId": "cat_daily",
+      "month": "2026-05",
+      "note": "牙刷头、心相印、香薰",
+      "createdAt": 1780970471056,
+      "updatedAt": 1780970471056
+    },
+    {
+      "id": "73cCLQSurro4",
+      "type": "expense",
+      "amount": 957.74,
+      "categoryId": "cat_octopus",
+      "month": "2026-05",
+      "note": "",
+      "createdAt": 1780970471057,
+      "updatedAt": 1780970471057
+    },
+    {
+      "id": "SnxIa6G27wub",
+      "type": "expense",
+      "amount": 660,
+      "categoryId": "cat_telecom",
+      "month": "2026-05",
+      "note": "宽带费",
+      "createdAt": 1780970471058,
+      "updatedAt": 1780970471058
+    },
+    {
+      "id": "qHfnd9OSwjbk",
+      "type": "expense",
+      "amount": 515.93,
+      "categoryId": "cat_utility",
+      "month": "2026-05",
+      "note": "",
+      "createdAt": 1780970471059,
+      "updatedAt": 1780970471059
+    },
+    {
+      "id": "aRYyksyWlkwu",
+      "type": "expense",
+      "amount": 452.18,
+      "categoryId": "cat_snack",
+      "month": "2026-05",
+      "note": "山姆水果",
+      "createdAt": 1780970471060,
+      "updatedAt": 1780970471060
+    },
+    {
+      "id": "AcxHNJ0oR77t",
+      "type": "expense",
+      "amount": 393.21,
+      "categoryId": "cat_clothing",
+      "month": "2026-05",
+      "note": "",
+      "createdAt": 1780970471061,
+      "updatedAt": 1780970471061
+    },
+    {
+      "id": "dVI2f8G0TSb8",
+      "type": "expense",
+      "amount": 198.28,
+      "categoryId": "cat_other_exp",
+      "month": "2026-05",
+      "note": "快递、理发",
+      "createdAt": 1780970471062,
+      "updatedAt": 1780970471062
+    },
+    {
+      "id": "Ewwk207izwiJ",
+      "type": "expense",
+      "amount": 73.87,
+      "categoryId": "cat_study",
+      "month": "2026-05",
+      "note": "Office续费",
+      "createdAt": 1780970471063,
+      "updatedAt": 1780970471063
+    },
+    {
+      "id": "KEhHLJ62-Qhi",
+      "type": "expense",
+      "amount": 69,
+      "categoryId": "cat_fun",
+      "month": "2026-05",
+      "note": "",
+      "createdAt": 1780970471064,
+      "updatedAt": 1780970471064
+    },
+    {
+      "id": "SK1XnDp8v1xw",
+      "type": "expense",
+      "amount": 21.13,
+      "categoryId": "cat_health",
+      "month": "2026-05",
+      "note": "",
+      "createdAt": 1780970471065,
+      "updatedAt": 1780970471065
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat_rent",
+      "name": "房租",
+      "icon": "Home",
+      "color": "#8B5CF6",
+      "type": "expense",
+      "isDefault": true,
+      "order": 0
+    },
+    {
+      "id": "cat_utility",
+      "name": "水电煤",
+      "icon": "Zap",
+      "color": "#F59E0B",
+      "type": "expense",
+      "isDefault": true,
+      "order": 1
+    },
+    {
+      "id": "cat_travel",
+      "name": "旅游",
+      "icon": "Plane",
+      "color": "#06B6D4",
+      "type": "expense",
+      "isDefault": true,
+      "order": 2
+    },
+    {
+      "id": "cat_health",
+      "name": "健康",
+      "icon": "HeartPulse",
+      "color": "#EF4444",
+      "type": "expense",
+      "isDefault": true,
+      "order": 3
+    },
+    {
+      "id": "cat_meals",
+      "name": "三餐",
+      "icon": "Utensils",
+      "color": "#F97316",
+      "type": "expense",
+      "isDefault": true,
+      "order": 4
+    },
+    {
+      "id": "cat_snack",
+      "name": "零食",
+      "icon": "Cookie",
+      "color": "#FB7185",
+      "type": "expense",
+      "isDefault": true,
+      "order": 5
+    },
+    {
+      "id": "cat_clothing",
+      "name": "服饰",
+      "icon": "Shirt",
+      "color": "#EC4899",
+      "type": "expense",
+      "isDefault": true,
+      "order": 6
+    },
+    {
+      "id": "cat_transit",
+      "name": "交通费",
+      "icon": "Bus",
+      "color": "#3B82F6",
+      "type": "expense",
+      "isDefault": true,
+      "order": 7
+    },
+    {
+      "id": "cat_telecom",
+      "name": "话费网费",
+      "icon": "Phone",
+      "color": "#0EA5E9",
+      "type": "expense",
+      "isDefault": true,
+      "order": 8
+    },
+    {
+      "id": "cat_daily",
+      "name": "日用品",
+      "icon": "ShoppingCart",
+      "color": "#10B981",
+      "type": "expense",
+      "isDefault": true,
+      "order": 9
+    },
+    {
+      "id": "cat_study",
+      "name": "学习用品",
+      "icon": "BookOpen",
+      "color": "#6366F1",
+      "type": "expense",
+      "isDefault": true,
+      "order": 10
+    },
+    {
+      "id": "cat_skincare",
+      "name": "护肤护理",
+      "icon": "Sparkles",
+      "color": "#D946EF",
+      "type": "expense",
+      "isDefault": true,
+      "order": 11
+    },
+    {
+      "id": "cat_electronics",
+      "name": "电器数码",
+      "icon": "Smartphone",
+      "color": "#14B8A6",
+      "type": "expense",
+      "isDefault": true,
+      "order": 12
+    },
+    {
+      "id": "cat_fun",
+      "name": "娱乐",
+      "icon": "Gamepad2",
+      "color": "#F59E0B",
+      "type": "expense",
+      "isDefault": true,
+      "order": 13
+    },
+    {
+      "id": "cat_sports",
+      "name": "运动",
+      "icon": "Dumbbell",
+      "color": "#22C55E",
+      "type": "expense",
+      "isDefault": true,
+      "order": 14
+    },
+    {
+      "id": "cat_gift",
+      "name": "请客送礼",
+      "icon": "Gift",
+      "color": "#F472B6",
+      "type": "expense",
+      "isDefault": true,
+      "order": 15
+    },
+    {
+      "id": "cat_charity",
+      "name": "慈善捐赠",
+      "icon": "HandHeart",
+      "color": "#10B981",
+      "type": "expense",
+      "isDefault": true,
+      "order": 16
+    },
+    {
+      "id": "cat_redpacket",
+      "name": "发红包",
+      "icon": "Package",
+      "color": "#DC2626",
+      "type": "expense",
+      "isDefault": true,
+      "order": 17
+    },
+    {
+      "id": "cat_octopus",
+      "name": "八达通",
+      "icon": "CreditCard",
+      "color": "#0EA5E9",
+      "type": "expense",
+      "isDefault": true,
+      "order": 18
+    },
+    {
+      "id": "cat_property",
+      "name": "物业费",
+      "icon": "Building2",
+      "color": "#64748B",
+      "type": "expense",
+      "isDefault": true,
+      "order": 19
+    },
+    {
+      "id": "cat_furniture",
+      "name": "家居家具",
+      "icon": "Armchair",
+      "color": "#A855F7",
+      "type": "expense",
+      "isDefault": true,
+      "order": 21
+    },
+    {
+      "id": "cat_other_exp",
+      "name": "其他",
+      "icon": "CircleDot",
+      "color": "#94A3B8",
+      "type": "expense",
+      "isDefault": true,
+      "order": 28
+    },
+    {
+      "id": "cat_wyy_salary",
+      "name": "WYY工资收入",
+      "icon": "Briefcase",
+      "color": "#10B981",
+      "type": "income",
+      "isDefault": true,
+      "order": 22
+    },
+    {
+      "id": "cat_rll_salary",
+      "name": "RLL工资收入",
+      "icon": "BriefcaseBusiness",
+      "color": "#0EA5E9",
+      "type": "income",
+      "isDefault": true,
+      "order": 23
+    },
+    {
+      "id": "cat_rent_income",
+      "name": "房租收入",
+      "icon": "Home",
+      "color": "#8B5CF6",
+      "type": "income",
+      "isDefault": true,
+      "order": 24
+    },
+    {
+      "id": "cat_fund",
+      "name": "公积金强积金",
+      "icon": "PiggyBank",
+      "color": "#F59E0B",
+      "type": "income",
+      "isDefault": true,
+      "order": 25
+    },
+    {
+      "id": "cat_interest",
+      "name": "利息等其他收入",
+      "icon": "TrendingUp",
+      "color": "#06B6D4",
+      "type": "income",
+      "isDefault": true,
+      "order": 26
+    },
+    {
+      "id": "GGvKpcb7p-J6",
+      "name": "快递",
+      "icon": "ShoppingBag",
+      "color": "#F97316",
+      "type": "expense",
+      "isDefault": false,
+      "order": 27
+    },
+    {
+      "id": "W8-X2-0muxsm",
+      "name": "理财",
+      "icon": "TrendingUp",
+      "color": "#EF4444",
+      "type": "expense",
+      "isDefault": false,
+      "order": 20
+    }
+  ],
+  "budgets": [],
+  "settings": {
+    "theme": "system",
+    "currency": "¥",
+    "language": "zh-CN",
+    "totalBudget": 26450
+  },
+  "assets": [
+    {
+      "id": "h3gcWnFWgeBR",
+      "name": "工商银行",
+      "type": "bank",
+      "currency": "CNY",
+      "ownerId": "rll",
+      "balance": 10000,
+      "note": "",
+      "archived": false,
+      "createdAt": 1789120635371,
+      "updatedAt": 1790740581191,
+      "riskLevel": "R1",
+      "meta": {
+        "snapshotDate": "2026-09-11",
+        "snapshotBalance": 10000,
+        "balanceSyncedAt": 1790835180159
+      }
+    },
+    {
+      "id": "2zKMgshFrNw7",
+      "name": "支付宝",
+      "type": "payment",
+      "currency": "CNY",
+      "ownerId": "rll",
+      "balance": 105479.26,
+      "note": "",
+      "archived": false,
+      "createdAt": 1789120661621,
+      "updatedAt": 1790740504258,
+      "riskLevel": "R1",
+      "meta": {
+        "snapshotDate": "2026-09-11",
+        "snapshotBalance": 105479.26,
+        "balanceSyncedAt": 1790835180159
+      }
+    },
+    {
+      "id": "FttH0KLZsrJ9",
+      "name": "微信",
+      "type": "payment",
+      "currency": "CNY",
+      "ownerId": "rll",
+      "balance": 12567.26,
+      "note": "",
+      "archived": false,
+      "createdAt": 1789120681205,
+      "updatedAt": 1790740512975,
+      "riskLevel": "R1",
+      "meta": {
+        "snapshotDate": "2026-09-11",
+        "snapshotBalance": 12567.26,
+        "balanceSyncedAt": 1790835180159
+      }
+    },
+    {
+      "id": "Tn8ezPjrXVZt",
+      "name": "公积金",
+      "type": "AbrXCpwPD3yB",
+      "currency": "CNY",
+      "ownerId": "rll",
+      "balance": 14676.08,
+      "note": "",
+      "archived": false,
+      "createdAt": 1789120708358,
+      "updatedAt": 1790740618657,
+      "meta": {
+        "snapshotDate": "2026-09-11",
+        "snapshotBalance": 14676.08,
+        "balanceSyncedAt": 1790835180159
+      },
+      "riskLevel": "R1"
+    },
+    {
+      "id": "x9TuvhSip1tD",
+      "name": "债券",
+      "type": "investment",
+      "currency": "CNY",
+      "ownerId": "rll",
+      "balance": 30605.37,
+      "note": "",
+      "archived": false,
+      "createdAt": 1789120728359,
+      "updatedAt": 1790740624741,
+      "riskLevel": "R2",
+      "meta": {
+        "snapshotDate": "2026-09-11",
+        "snapshotBalance": 30605.37,
+        "balanceSyncedAt": 1790835180159
+      }
+    },
+    {
+      "id": "VbVQM9UsvkVw",
+      "name": "基金",
+      "type": "investment",
+      "currency": "CNY",
+      "ownerId": "rll",
+      "balance": 2183.77,
+      "note": "",
+      "archived": false,
+      "createdAt": 1789120749126,
+      "updatedAt": 1790740633174,
+      "riskLevel": "R4",
+      "meta": {
+        "snapshotDate": "2026-09-11",
+        "snapshotBalance": 2183.77,
+        "balanceSyncedAt": 1790835180159
+      }
+    },
+    {
+      "id": "D6ejYIgrWqUK",
+      "name": "欧元",
+      "type": "cash",
+      "currency": "EUR",
+      "ownerId": "rll",
+      "balance": 90.2,
+      "note": "",
+      "archived": false,
+      "createdAt": 1789124506552,
+      "updatedAt": 1790740673010,
+      "meta": {
+        "snapshotDate": "2026-09-11",
+        "snapshotBalance": 90.2,
+        "balanceSyncedAt": 1790835180159
+      },
+      "riskLevel": "R0"
+    },
+    {
+      "id": "KPzHPq-yxbh2",
+      "name": "日元",
+      "type": "cash",
+      "currency": "JPY",
+      "ownerId": "rll",
+      "balance": 4125,
+      "note": "",
+      "archived": false,
+      "createdAt": 1789124540352,
+      "updatedAt": 1790740661941,
+      "meta": {
+        "snapshotDate": "2026-09-11",
+        "snapshotBalance": 4125,
+        "balanceSyncedAt": 1790835180159
+      },
+      "riskLevel": "R0"
+    },
+    {
+      "id": "QhKGsP8mbpyM",
+      "name": "澳元",
+      "type": "cash",
+      "currency": "AUD",
+      "ownerId": "rll",
+      "balance": 20,
+      "note": "",
+      "archived": false,
+      "createdAt": 1789124663918,
+      "updatedAt": 1790740683657,
+      "meta": {
+        "snapshotDate": "2026-09-11",
+        "snapshotBalance": 20,
+        "balanceSyncedAt": 1790835180159
+      },
+      "riskLevel": "R0"
+    },
+    {
+      "id": "XbGP-Oj0gbp6",
+      "name": "港币",
+      "type": "cash",
+      "currency": "HKD",
+      "ownerId": "rll",
+      "balance": 301.5,
+      "note": "",
+      "archived": false,
+      "createdAt": 1789124691718,
+      "updatedAt": 1790740668409,
+      "meta": {
+        "snapshotDate": "2026-09-11",
+        "snapshotBalance": 301.5,
+        "balanceSyncedAt": 1790835180159
+      },
+      "riskLevel": "R0"
+    },
+    {
+      "id": "7kVEHk_yvSMM",
+      "name": "汇丰澳洲",
+      "type": "bank",
+      "currency": "EUR",
+      "ownerId": "rll",
+      "balance": 40.04,
+      "note": "",
+      "archived": false,
+      "createdAt": 1789124721502,
+      "updatedAt": 1790740608260,
+      "meta": {
+        "snapshotDate": "2026-09-11",
+        "snapshotBalance": 40.04,
+        "balanceSyncedAt": 1790835180159
+      },
+      "riskLevel": "R0"
+    },
+    {
+      "id": "OFf_xAk-FrUv",
+      "name": "汇丰澳洲",
+      "type": "bank",
+      "currency": "JPY",
+      "ownerId": "rll",
+      "balance": 3233,
+      "note": "",
+      "archived": false,
+      "createdAt": 1789124748335,
+      "updatedAt": 1790740590791,
+      "meta": {
+        "snapshotDate": "2026-09-11",
+        "snapshotBalance": 3233,
+        "balanceSyncedAt": 1790835180159
+      },
+      "riskLevel": "R0"
+    },
+    {
+      "id": "96k9i1n2KEnl",
+      "name": "汇丰澳洲",
+      "type": "bank",
+      "currency": "AUD",
+      "ownerId": "rll",
+      "balance": 1367.39,
+      "note": "",
+      "archived": false,
+      "createdAt": 1789124774585,
+      "updatedAt": 1790740596377,
+      "meta": {
+        "snapshotDate": "2026-09-11",
+        "snapshotBalance": 1367.39,
+        "balanceSyncedAt": 1790835180159
+      },
+      "riskLevel": "R1"
+    },
+    {
+      "id": "_LQ8uSKfywwX",
+      "name": "人民币",
+      "type": "cash",
+      "currency": "CNY",
+      "ownerId": "rll",
+      "balance": 20.1,
+      "note": "",
+      "archived": false,
+      "createdAt": 1789125006311,
+      "updatedAt": 1790740678474,
+      "riskLevel": "R0",
+      "meta": {
+        "snapshotDate": 1789125006311,
+        "snapshotBalance": 20.1,
+        "balanceSyncedAt": 1790835180159
+      }
+    },
+    {
+      "id": "irG6NVjfAxVx",
+      "name": "HSBC",
+      "type": "bank",
+      "currency": "HKD",
+      "ownerId": "wyy",
+      "balance": 50.06,
+      "note": "",
+      "archived": false,
+      "createdAt": 1789221816211,
+      "updatedAt": 1790740602460,
+      "meta": {
+        "snapshotDate": "2026-09-12",
+        "snapshotBalance": 50.06,
+        "balanceSyncedAt": 1790835180159
+      },
+      "riskLevel": "R1"
+    },
+    {
+      "id": "ySlJk1w9vqys",
+      "name": "支付宝",
+      "type": "payment",
+      "currency": "CNY",
+      "ownerId": "wyy",
+      "balance": 271012.63,
+      "note": "",
+      "archived": false,
+      "createdAt": 1789221854166,
+      "updatedAt": 1790740489458,
+      "riskLevel": "R1",
+      "meta": {
+        "snapshotDate": "2026-09-12",
+        "snapshotBalance": 271012.63,
+        "balanceSyncedAt": 1790835180159
+      }
+    },
+    {
+      "id": "7nFY845ymKFG",
+      "name": "微信",
+      "type": "payment",
+      "currency": "CNY",
+      "ownerId": "wyy",
+      "balance": 15.89,
+      "note": "",
+      "archived": false,
+      "createdAt": 1789221891937,
+      "updatedAt": 1790740543791,
+      "riskLevel": "R1",
+      "meta": {
+        "snapshotDate": "2026-09-12",
+        "snapshotBalance": 15.89,
+        "balanceSyncedAt": 1790835180159
+      }
+    },
+    {
+      "id": "3hph3fgtNxwp",
+      "name": "招商银行",
+      "type": "bank",
+      "currency": "CNY",
+      "ownerId": "wyy",
+      "balance": 85879.44,
+      "note": "",
+      "archived": false,
+      "createdAt": 1789221918186,
+      "updatedAt": 1790740564824,
+      "riskLevel": "R1",
+      "meta": {
+        "snapshotDate": "2026-09-12",
+        "snapshotBalance": 85879.44,
+        "balanceSyncedAt": 1790835180159
+      }
+    },
+    {
+      "id": "0joP0-fkPjN8",
+      "name": "渣打银行",
+      "type": "bank",
+      "currency": "HKD",
+      "ownerId": "wyy",
+      "balance": 751888.96,
+      "note": "",
+      "archived": false,
+      "createdAt": 1789221945035,
+      "updatedAt": 1790740551191,
+      "riskLevel": "R1",
+      "meta": {
+        "snapshotDate": "2026-09-12",
+        "snapshotBalance": 751888.96,
+        "balanceSyncedAt": 1790835180159
+      }
+    },
+    {
+      "id": "wpJBmKhMO8v1",
+      "name": "Alipay HK",
+      "type": "payment",
+      "currency": "HKD",
+      "ownerId": "wyy",
+      "balance": 682442.33,
+      "note": "",
+      "archived": false,
+      "createdAt": 1789221978951,
+      "updatedAt": 1790740437058,
+      "riskLevel": "R1",
+      "meta": {
+        "snapshotDate": "2026-09-12",
+        "snapshotBalance": 682442.33,
+        "balanceSyncedAt": 1790835180159
+      }
+    },
+    {
+      "id": "F2tCBGYx-p9x",
+      "name": "WeChatPayHK",
+      "type": "payment",
+      "currency": "HKD",
+      "ownerId": "wyy",
+      "balance": 45.31,
+      "note": "",
+      "archived": false,
+      "createdAt": 1789222032821,
+      "updatedAt": 1790777085064,
+      "riskLevel": "R1",
+      "meta": {
+        "snapshotDate": "2026-09-30",
+        "snapshotBalance": 45.31,
+        "balanceSyncedAt": 1790835180159
+      }
+    },
+    {
+      "id": "ji9mXLnEhEf5",
+      "name": "小荷包",
+      "type": "payment",
+      "currency": "CNY",
+      "ownerId": "wyy",
+      "balance": 11721.6,
+      "note": "",
+      "archived": false,
+      "createdAt": 1789222050650,
+      "updatedAt": 1790740520211,
+      "riskLevel": "R1",
+      "meta": {
+        "snapshotDate": "2026-09-12",
+        "snapshotBalance": 11721.6,
+        "balanceSyncedAt": 1790835180159
+      }
+    },
+    {
+      "id": "4Wt8sR32h4wm",
+      "name": "Bybit",
+      "type": "other",
+      "currency": "USD",
+      "ownerId": "wyy",
+      "balance": 291.81,
+      "note": "",
+      "archived": false,
+      "createdAt": 1789222095521,
+      "updatedAt": 1790740697324,
+      "riskLevel": "R3",
+      "meta": {
+        "snapshotDate": "2026-09-12",
+        "snapshotBalance": 291.81,
+        "balanceSyncedAt": 1790835180159
+      }
+    },
+    {
+      "id": "fcPIhuyptVxj",
+      "name": "OKX",
+      "type": "other",
+      "currency": "USD",
+      "ownerId": "wyy",
+      "balance": 1990.14,
+      "note": "",
+      "archived": false,
+      "createdAt": 1789222117499,
+      "updatedAt": 1790740690591,
+      "riskLevel": "R3",
+      "meta": {
+        "snapshotDate": "2026-09-12",
+        "snapshotBalance": 1990.14,
+        "balanceSyncedAt": 1790835180159
+      }
+    },
+    {
+      "id": "FELkp1D7ISvA",
+      "name": "强积金",
+      "type": "AbrXCpwPD3yB",
+      "currency": "HKD",
+      "ownerId": "wyy",
+      "balance": 71188.4,
+      "note": "",
+      "archived": false,
+      "createdAt": 1789222150571,
+      "updatedAt": 1790740613841,
+      "riskLevel": "R1",
+      "meta": {
+        "snapshotDate": "2026-09-12",
+        "snapshotBalance": 71188.4,
+        "balanceSyncedAt": 1790835180159
+      }
+    },
+    {
+      "id": "vrTXkVwMkM9v",
+      "name": "泰铢",
+      "type": "cash",
+      "currency": "THB",
+      "ownerId": "rll",
+      "balance": 2016.5,
+      "note": "",
+      "riskLevel": "R0",
+      "archived": false,
+      "createdAt": 1790776662799,
+      "updatedAt": 1790776662799,
+      "meta": {
+        "balanceSyncedAt": 1790835180159
+      }
+    }
+  ],
+  "snapshots": [
+    {
+      "id": "qsaa6Xtk7dDK",
+      "accountId": "h3gcWnFWgeBR",
+      "date": "2026-09-11",
+      "balance": 10000,
+      "note": "",
+      "createdAt": 1789120635372,
+      "updatedAt": 1789120635372
+    },
+    {
+      "id": "GR-DYx7d0Rzk",
+      "accountId": "2zKMgshFrNw7",
+      "date": "2026-09-11",
+      "balance": 105479.26,
+      "note": "",
+      "createdAt": 1789120661621,
+      "updatedAt": 1789120661621
+    },
+    {
+      "id": "n_vnbRhLvf57",
+      "accountId": "FttH0KLZsrJ9",
+      "date": "2026-09-11",
+      "balance": 12567.26,
+      "note": "",
+      "createdAt": 1789120681205,
+      "updatedAt": 1789120681205
+    },
+    {
+      "id": "C4tnNEiIIeBu",
+      "accountId": "Tn8ezPjrXVZt",
+      "date": "2026-09-11",
+      "balance": 14676.08,
+      "note": "",
+      "createdAt": 1789120708359,
+      "updatedAt": 1789120708359
+    },
+    {
+      "id": "MRupf_kQ45IS",
+      "accountId": "x9TuvhSip1tD",
+      "date": "2026-09-11",
+      "balance": 30605.37,
+      "note": "",
+      "createdAt": 1789120728359,
+      "updatedAt": 1789120728359
+    },
+    {
+      "id": "CNX8uaSUQFLC",
+      "accountId": "VbVQM9UsvkVw",
+      "date": "2026-09-11",
+      "balance": 2183.77,
+      "note": "",
+      "createdAt": 1789120749127,
+      "updatedAt": 1789120749127
+    },
+    {
+      "id": "MS_Mbkho5TyX",
+      "accountId": "irG6NVjfAxVx",
+      "date": "2026-09-12",
+      "balance": 50.06,
+      "note": "",
+      "createdAt": 1789221816212,
+      "updatedAt": 1789221816212
+    },
+    {
+      "id": "FVPfq-mxuXiy",
+      "accountId": "ySlJk1w9vqys",
+      "date": "2026-09-12",
+      "balance": 271012.63,
+      "note": "",
+      "createdAt": 1789221854166,
+      "updatedAt": 1789221854166
+    },
+    {
+      "id": "8r2qZcxPouUf",
+      "accountId": "7nFY845ymKFG",
+      "date": "2026-09-12",
+      "balance": 15.89,
+      "note": "",
+      "createdAt": 1789221891937,
+      "updatedAt": 1789221891937
+    },
+    {
+      "id": "Ds0ShaJd3m8h",
+      "accountId": "3hph3fgtNxwp",
+      "date": "2026-09-12",
+      "balance": 85879.44,
+      "note": "",
+      "createdAt": 1789221918186,
+      "updatedAt": 1789221918186
+    },
+    {
+      "id": "ix9RXQYoaKmt",
+      "accountId": "0joP0-fkPjN8",
+      "date": "2026-09-12",
+      "balance": 751888.96,
+      "note": "",
+      "createdAt": 1789221945035,
+      "updatedAt": 1789221945035
+    },
+    {
+      "id": "kzplXWW1DzNW",
+      "accountId": "wpJBmKhMO8v1",
+      "date": "2026-09-12",
+      "balance": 682442.33,
+      "note": "",
+      "createdAt": 1789221978952,
+      "updatedAt": 1789221978952
+    },
+    {
+      "id": "i89IIl3BRIwQ",
+      "accountId": "ji9mXLnEhEf5",
+      "date": "2026-09-12",
+      "balance": 11721.6,
+      "note": "",
+      "createdAt": 1789222050650,
+      "updatedAt": 1789222050650
+    },
+    {
+      "id": "fWzMR6XgT4lD",
+      "accountId": "4Wt8sR32h4wm",
+      "date": "2026-09-12",
+      "balance": 291.81,
+      "note": "",
+      "createdAt": 1789222095521,
+      "updatedAt": 1789222095521
+    },
+    {
+      "id": "EGkrnjOp_-4P",
+      "accountId": "fcPIhuyptVxj",
+      "date": "2026-09-12",
+      "balance": 1990.14,
+      "note": "",
+      "createdAt": 1789222117499,
+      "updatedAt": 1789222117499
+    },
+    {
+      "id": "jq3fbLb1grgq",
+      "accountId": "FELkp1D7ISvA",
+      "date": "2026-09-12",
+      "balance": 71188.4,
+      "note": "",
+      "createdAt": 1789222150571,
+      "updatedAt": 1789222150571
+    },
+    {
+      "id": "M498vx78y4Qs",
+      "accountId": "OFf_xAk-FrUv",
+      "date": "2026-09-11",
+      "balance": 3233,
+      "note": "",
+      "createdAt": 1790740590791,
+      "updatedAt": 1790740590791
+    },
+    {
+      "id": "7UV2iUfkS3jI",
+      "accountId": "96k9i1n2KEnl",
+      "date": "2026-09-11",
+      "balance": 1367.39,
+      "note": "",
+      "createdAt": 1790740596377,
+      "updatedAt": 1790740596377
+    },
+    {
+      "id": "WzF1v4q9pMv-",
+      "accountId": "7kVEHk_yvSMM",
+      "date": "2026-09-11",
+      "balance": 40.04,
+      "note": "",
+      "createdAt": 1790740608261,
+      "updatedAt": 1790740608261
+    },
+    {
+      "id": "X_epYojNs99g",
+      "accountId": "KPzHPq-yxbh2",
+      "date": "2026-09-11",
+      "balance": 4125,
+      "note": "",
+      "createdAt": 1790740661941,
+      "updatedAt": 1790740661941
+    },
+    {
+      "id": "RAcNY_nQCNK6",
+      "accountId": "XbGP-Oj0gbp6",
+      "date": "2026-09-11",
+      "balance": 301.5,
+      "note": "",
+      "createdAt": 1790740668410,
+      "updatedAt": 1790740668410
+    },
+    {
+      "id": "3y_V-1XiC2ZG",
+      "accountId": "D6ejYIgrWqUK",
+      "date": "2026-09-11",
+      "balance": 90.2,
+      "note": "",
+      "createdAt": 1790740673010,
+      "updatedAt": 1790740673010
+    },
+    {
+      "id": "X_qwrTcDSOO3",
+      "accountId": "QhKGsP8mbpyM",
+      "date": "2026-09-11",
+      "balance": 20,
+      "note": "",
+      "createdAt": 1790740683657,
+      "updatedAt": 1790740683657
+    },
+    {
+      "id": "F9qkfIhN6rCP",
+      "accountId": "vrTXkVwMkM9v",
+      "date": "2026-09-30",
+      "balance": 2016.5,
+      "note": "",
+      "createdAt": 1790776662799,
+      "updatedAt": 1790776662799
+    },
+    {
+      "id": "JwBSN5Bruh21",
+      "accountId": "F2tCBGYx-p9x",
+      "date": "2026-09-30",
+      "balance": 230.5,
+      "note": "",
+      "createdAt": 1790777070964,
+      "updatedAt": 1790777070964
+    },
+    {
+      "id": "BvRK0xL0FwCt",
+      "accountId": "F2tCBGYx-p9x",
+      "date": "2026-09-30",
+      "balance": 45.31,
+      "note": "",
+      "createdAt": 1790777085064,
+      "updatedAt": 1790777085064
+    }
+  ],
+  "pools": [
+    {
+      "id": "pool_1",
+      "name": "日常消费金",
+      "description": "日常吃喝、交通、水电等日常开销的准备金",
+      "currency": "CNY",
+      "targetAmount": 0,
+      "ownerMode": "family",
+      "archived": false,
+      "sortOrder": 0,
+      "createdAt": 1789120574065,
+      "updatedAt": 1789120574065
+    },
+    {
+      "id": "pool_2",
+      "name": "家庭安全金",
+      "description": "应对失业、医疗等意外情况的应急资金",
+      "currency": "CNY",
+      "targetAmount": 300000,
+      "ownerMode": "family",
+      "archived": false,
+      "sortOrder": 1,
+      "createdAt": 1789120574065,
+      "updatedAt": 1789224003604
+    },
+    {
+      "id": "pool_3",
+      "name": "三年目标金",
+      "description": "三年内计划使用的大额资金目标",
+      "currency": "CNY",
+      "targetAmount": 600000,
+      "ownerMode": "family",
+      "archived": false,
+      "sortOrder": 2,
+      "createdAt": 1789120574065,
+      "updatedAt": 1789223993891
+    },
+    {
+      "id": "pool_4",
+      "name": "长期财富",
+      "description": "长期持有、用于增值的财富",
+      "currency": "CNY",
+      "targetAmount": 0,
+      "ownerMode": "family",
+      "archived": false,
+      "sortOrder": 3,
+      "createdAt": 1789120574065,
+      "updatedAt": 1789120574065
+    },
+    {
+      "id": "pool_5",
+      "name": "旅游基金",
+      "description": "旅游专项资金",
+      "currency": "CNY",
+      "targetAmount": 50000,
+      "ownerMode": "family",
+      "archived": false,
+      "sortOrder": 4,
+      "createdAt": 1789120574065,
+      "updatedAt": 1789224707296
+    },
+    {
+      "id": "uU4vavvXKVJD",
+      "name": "五年迁移金",
+      "description": "",
+      "currency": "CNY",
+      "targetAmount": 2000000,
+      "ownerMode": "family",
+      "archived": false,
+      "sortOrder": 5,
+      "createdAt": 1789223975822,
+      "updatedAt": 1789223975822
+    }
+  ],
+  "allocations": [
+    {
+      "id": "QhKGsP8mbpyM-pool_5",
+      "accountId": "QhKGsP8mbpyM",
+      "poolId": "pool_5",
+      "amount": 20,
+      "currency": "AUD",
+      "note": "",
+      "createdAt": 1789133947465,
+      "updatedAt": 1789133947465
+    },
+    {
+      "id": "96k9i1n2KEnl-pool_5",
+      "accountId": "96k9i1n2KEnl",
+      "poolId": "pool_5",
+      "amount": 1367.39,
+      "currency": "AUD",
+      "note": "",
+      "createdAt": 1789133968401,
+      "updatedAt": 1789133968401
+    },
+    {
+      "id": "FttH0KLZsrJ9-pool_1",
+      "accountId": "FttH0KLZsrJ9",
+      "poolId": "pool_1",
+      "amount": 10521.19,
+      "currency": "CNY",
+      "note": "",
+      "createdAt": 1789134023546,
+      "updatedAt": 1790776336119
+    },
+    {
+      "id": "_LQ8uSKfywwX-pool_1",
+      "accountId": "_LQ8uSKfywwX",
+      "poolId": "pool_1",
+      "amount": 20.1,
+      "currency": "CNY",
+      "note": "",
+      "createdAt": 1789134232661,
+      "updatedAt": 1789134232661
+    },
+    {
+      "id": "x9TuvhSip1tD-pool_3",
+      "accountId": "x9TuvhSip1tD",
+      "poolId": "pool_3",
+      "amount": 34636.53,
+      "currency": "CNY",
+      "note": "",
+      "createdAt": 1789134255080,
+      "updatedAt": 1791449425862
+    },
+    {
+      "id": "VbVQM9UsvkVw-pool_4",
+      "accountId": "VbVQM9UsvkVw",
+      "poolId": "pool_4",
+      "amount": 2073.44,
+      "currency": "CNY",
+      "note": "",
+      "createdAt": 1789134266777,
+      "updatedAt": 1790776517299
+    },
+    {
+      "id": "Tn8ezPjrXVZt-pool_2",
+      "accountId": "Tn8ezPjrXVZt",
+      "poolId": "pool_2",
+      "amount": 16596.08,
+      "currency": "CNY",
+      "note": "",
+      "createdAt": 1789134282177,
+      "updatedAt": 1790776422400
+    },
+    {
+      "id": "D6ejYIgrWqUK-pool_5",
+      "accountId": "D6ejYIgrWqUK",
+      "poolId": "pool_5",
+      "amount": 90.2,
+      "currency": "EUR",
+      "note": "",
+      "createdAt": 1789134290160,
+      "updatedAt": 1789134290160
+    },
+    {
+      "id": "7kVEHk_yvSMM-pool_5",
+      "accountId": "7kVEHk_yvSMM",
+      "poolId": "pool_5",
+      "amount": 40.04,
+      "currency": "EUR",
+      "note": "",
+      "createdAt": 1789134300359,
+      "updatedAt": 1789134300359
+    },
+    {
+      "id": "XbGP-Oj0gbp6-pool_5",
+      "accountId": "XbGP-Oj0gbp6",
+      "poolId": "pool_5",
+      "amount": 301.5,
+      "currency": "HKD",
+      "note": "",
+      "createdAt": 1789134316046,
+      "updatedAt": 1789134316046
+    },
+    {
+      "id": "OFf_xAk-FrUv-pool_5",
+      "accountId": "OFf_xAk-FrUv",
+      "poolId": "pool_5",
+      "amount": 3233,
+      "currency": "JPY",
+      "note": "",
+      "createdAt": 1789134332026,
+      "updatedAt": 1789134332026
+    },
+    {
+      "id": "ji9mXLnEhEf5-pool_5",
+      "accountId": "ji9mXLnEhEf5",
+      "poolId": "pool_5",
+      "amount": 11721.6,
+      "currency": "CNY",
+      "note": "",
+      "createdAt": 1789223129162,
+      "updatedAt": 1789223129162
+    },
+    {
+      "id": "ySlJk1w9vqys-pool_2",
+      "accountId": "ySlJk1w9vqys",
+      "poolId": "pool_2",
+      "amount": 150000,
+      "currency": "CNY",
+      "note": "",
+      "createdAt": 1789223159608,
+      "updatedAt": 1789223159608
+    },
+    {
+      "id": "ySlJk1w9vqys-pool_3",
+      "accountId": "ySlJk1w9vqys",
+      "poolId": "pool_3",
+      "amount": 115916.77,
+      "currency": "CNY",
+      "note": "",
+      "createdAt": 1789223159609,
+      "updatedAt": 1790772353369
+    },
+    {
+      "id": "3hph3fgtNxwp-pool_1",
+      "accountId": "3hph3fgtNxwp",
+      "poolId": "pool_1",
+      "amount": 40000,
+      "currency": "CNY",
+      "note": "",
+      "createdAt": 1789223726098,
+      "updatedAt": 1789223726098
+    },
+    {
+      "id": "3hph3fgtNxwp-pool_3",
+      "accountId": "3hph3fgtNxwp",
+      "poolId": "pool_3",
+      "amount": 45410.67,
+      "currency": "CNY",
+      "note": "",
+      "createdAt": 1789223726099,
+      "updatedAt": 1790772731604
+    },
+    {
+      "id": "7nFY845ymKFG-pool_1",
+      "accountId": "7nFY845ymKFG",
+      "poolId": "pool_1",
+      "amount": 53.7,
+      "currency": "CNY",
+      "note": "",
+      "createdAt": 1789223888473,
+      "updatedAt": 1790772511968
+    },
+    {
+      "id": "F2tCBGYx-p9x-pool_1",
+      "accountId": "F2tCBGYx-p9x",
+      "poolId": "pool_1",
+      "amount": 45.31,
+      "currency": "HKD",
+      "note": "",
+      "createdAt": 1789224158569,
+      "updatedAt": 1790772548685
+    },
+    {
+      "id": "0joP0-fkPjN8-uU4vavvXKVJD",
+      "accountId": "0joP0-fkPjN8",
+      "poolId": "uU4vavvXKVJD",
+      "amount": 801008.58,
+      "currency": "HKD",
+      "note": "",
+      "createdAt": 1789224244885,
+      "updatedAt": 1790772600203
+    },
+    {
+      "id": "irG6NVjfAxVx-pool_1",
+      "accountId": "irG6NVjfAxVx",
+      "poolId": "pool_1",
+      "amount": 267.06,
+      "currency": "HKD",
+      "note": "",
+      "createdAt": 1789224255272,
+      "updatedAt": 1790772765650
+    },
+    {
+      "id": "FELkp1D7ISvA-pool_4",
+      "accountId": "FELkp1D7ISvA",
+      "poolId": "pool_4",
+      "amount": 73700.52,
+      "currency": "HKD",
+      "note": "",
+      "createdAt": 1789224271651,
+      "updatedAt": 1790772814150
+    },
+    {
+      "id": "fcPIhuyptVxj-pool_4",
+      "accountId": "fcPIhuyptVxj",
+      "poolId": "pool_4",
+      "amount": 1990.14,
+      "currency": "USD",
+      "note": "",
+      "createdAt": 1789224282034,
+      "updatedAt": 1789224282034
+    },
+    {
+      "id": "4Wt8sR32h4wm-pool_4",
+      "accountId": "4Wt8sR32h4wm",
+      "poolId": "pool_4",
+      "amount": 328.89,
+      "currency": "USD",
+      "note": "",
+      "createdAt": 1789224291851,
+      "updatedAt": 1790772849400
+    },
+    {
+      "id": "wpJBmKhMO8v1-pool_3",
+      "accountId": "wpJBmKhMO8v1",
+      "poolId": "pool_3",
+      "amount": 173757.41,
+      "currency": "HKD",
+      "note": "",
+      "createdAt": 1789224418400,
+      "updatedAt": 1790772284588
+    },
+    {
+      "id": "wpJBmKhMO8v1-uU4vavvXKVJD",
+      "accountId": "wpJBmKhMO8v1",
+      "poolId": "uU4vavvXKVJD",
+      "amount": 500000,
+      "currency": "HKD",
+      "note": "",
+      "createdAt": 1789224418401,
+      "updatedAt": 1789224418401
+    },
+    {
+      "id": "h3gcWnFWgeBR-pool_1",
+      "accountId": "h3gcWnFWgeBR",
+      "poolId": "pool_1",
+      "amount": 9728.71,
+      "currency": "CNY",
+      "note": "",
+      "createdAt": 1789352336417,
+      "updatedAt": 1790776368350
+    },
+    {
+      "id": "KPzHPq-yxbh2-pool_5",
+      "accountId": "KPzHPq-yxbh2",
+      "poolId": "pool_5",
+      "amount": 4125,
+      "currency": "JPY",
+      "note": "",
+      "createdAt": 1790740655458,
+      "updatedAt": 1790740655458
+    },
+    {
+      "id": "2zKMgshFrNw7-pool_2",
+      "accountId": "2zKMgshFrNw7",
+      "poolId": "pool_2",
+      "amount": 107244.61,
+      "currency": "CNY",
+      "note": "",
+      "createdAt": 1790777005264,
+      "updatedAt": 1791448476680
+    },
+    {
+      "id": "2zKMgshFrNw7-pool_5",
+      "accountId": "2zKMgshFrNw7",
+      "poolId": "pool_5",
+      "amount": 1000,
+      "currency": "CNY",
+      "note": "",
+      "createdAt": 1790777005266,
+      "updatedAt": 1791448476681
+    }
+  ],
+  "currencies": [
+    {
+      "id": "CNY",
+      "code": "CNY",
+      "name": "人民币",
+      "symbol": "¥",
+      "decimals": 2,
+      "archived": false,
+      "sortOrder": 0,
+      "createdAt": 1789122043154,
+      "updatedAt": 1789122043154
+    },
+    {
+      "id": "HKD",
+      "code": "HKD",
+      "name": "港币",
+      "symbol": "HK$",
+      "decimals": 2,
+      "archived": false,
+      "sortOrder": 1,
+      "createdAt": 1789122043154,
+      "updatedAt": 1789530328758,
+      "rateToCny": 0.86
+    },
+    {
+      "id": "USD",
+      "code": "USD",
+      "name": "美元",
+      "symbol": "$",
+      "decimals": 2,
+      "archived": false,
+      "sortOrder": 2,
+      "createdAt": 1789122043154,
+      "updatedAt": 1789530346169,
+      "rateToCny": 6.71
+    },
+    {
+      "id": "EUR",
+      "code": "EUR",
+      "name": "欧元",
+      "symbol": "€",
+      "decimals": 2,
+      "archived": false,
+      "sortOrder": 3,
+      "createdAt": 1789122043154,
+      "updatedAt": 1789530358535,
+      "rateToCny": 7.74
+    },
+    {
+      "id": "JPY",
+      "code": "JPY",
+      "name": "日元",
+      "symbol": "¥",
+      "decimals": 0,
+      "archived": false,
+      "sortOrder": 4,
+      "createdAt": 1789122043154,
+      "updatedAt": 1789530369839,
+      "rateToCny": 0.04
+    },
+    {
+      "id": "BQlIpeeTdZAg",
+      "code": "AUD",
+      "name": "澳元",
+      "symbol": "AU $",
+      "decimals": 2,
+      "archived": false,
+      "sortOrder": 5,
+      "createdAt": 1789124337389,
+      "updatedAt": 1789530379572,
+      "rateToCny": 4.78
+    },
+    {
+      "id": "g0Lbc5mxlOIF",
+      "code": "THB",
+      "name": "泰铢",
+      "symbol": "",
+      "decimals": 2,
+      "rateToCny": 0.21,
+      "archived": false,
+      "sortOrder": 6,
+      "createdAt": 1790776619650,
+      "updatedAt": 1790776619650
+    }
+  ],
+  "assetAccountTypes": [
+    {
+      "id": "payment",
+      "name": "支付账户",
+      "description": "支付宝、微信等",
+      "archived": false,
+      "sortOrder": 0,
+      "createdAt": 1789122043154,
+      "updatedAt": 1789222438546
+    },
+    {
+      "id": "bank",
+      "name": "银行账户",
+      "description": "银行卡、储蓄账户等",
+      "archived": false,
+      "sortOrder": 1,
+      "createdAt": 1789122043154,
+      "updatedAt": 1789222438546
+    },
+    {
+      "id": "AbrXCpwPD3yB",
+      "name": "公积金",
+      "description": "",
+      "archived": false,
+      "sortOrder": 2,
+      "createdAt": 1789124425338,
+      "updatedAt": 1789222438546
+    },
+    {
+      "id": "investment",
+      "name": "投资账户",
+      "description": "股票、基金等",
+      "archived": false,
+      "sortOrder": 3,
+      "createdAt": 1789122043154,
+      "updatedAt": 1789222438546
+    },
+    {
+      "id": "cash",
+      "name": "现金",
+      "description": "纸币、硬币",
+      "archived": false,
+      "sortOrder": 4,
+      "createdAt": 1789122043154,
+      "updatedAt": 1789222438546
+    },
+    {
+      "id": "other",
+      "name": "其他",
+      "description": "数字钱包等",
+      "archived": false,
+      "sortOrder": 5,
+      "createdAt": 1789122043154,
+      "updatedAt": 1789222438546
+    },
+    {
+      "id": "credit",
+      "name": "信用账户",
+      "description": "信用卡、花呗等",
+      "archived": false,
+      "sortOrder": 6,
+      "createdAt": 1789122043154,
+      "updatedAt": 1789222438546
+    }
+  ]
+}
