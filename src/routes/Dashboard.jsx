@@ -38,6 +38,7 @@ import usePrivacyStore, { maskAmount } from '@/store/usePrivacyStore'
 import { currencyTotals, totalsByOwnerInCny } from '@/lib/assets'
 import { poolSummaries } from '@/lib/pools'
 import { currencyByCode, formatCurrencyInteger, formatCurrencyValue, currencyRateToCny } from '@/lib/currencies'
+import { poolColorOf } from '@/components/assets/icons'
 
 const TAX_CATEGORY_NAMES = new Set(['税务', '缴税', '税费', '个人所得税', '薪俸税'])
 
@@ -329,11 +330,13 @@ export const Dashboard = () => {
             <div className="flex-1 flex flex-col justify-between gap-3">
               {poolList.map((s) => {
                 const pct = s.target > 0 ? Math.min(100, (s.totalCny / s.target) * 100) : 0
+                const pColor = poolColorOf(s.pool, pools)
                 return (
                   <div key={s.pool.id} className="space-y-1.5 py-0.5">
                     <div className="flex items-center justify-between text-xs sm:text-sm gap-2">
-                      <span className="font-medium text-slate-800 dark:text-slate-100 truncate">
-                        {s.pool.name}
+                      <span className="inline-flex items-center gap-1.5 font-medium text-slate-800 dark:text-slate-100 truncate">
+                        <span className="w-2 h-2 rounded-full shrink-0" style={{ backgroundColor: pColor }} />
+                        <span className="truncate">{s.pool.name}</span>
                       </span>
                       <span className="tabular-nums text-xs shrink-0 text-slate-500">
                         <strong className="text-slate-900 dark:text-white font-semibold">
@@ -348,20 +351,21 @@ export const Dashboard = () => {
                       <div className="flex items-center gap-2">
                         <div className="flex-1 h-2 rounded-full bg-stone-100 dark:bg-slate-800 overflow-hidden">
                           <div
-                            className={`h-full rounded-full transition-all duration-500 ${
-                              pct >= 100 ? 'bg-income' : 'bg-brand-600'
-                            }`}
-                            style={{ width: `${pct}%` }}
+                            className="h-full rounded-full transition-all duration-500"
+                            style={{ width: `${pct}%`, backgroundColor: pColor }}
                           />
                         </div>
                         <span className="text-[11px] font-medium tabular-nums text-slate-500 w-10 text-right inline-flex items-center justify-end gap-0.5">
-                          <Target className="w-3 h-3 text-brand-600 hidden sm:inline" />
+                          <Target className="w-3 h-3 hidden sm:inline" style={{ color: pColor }} />
                           {Math.round((s.totalCny / s.target) * 100)}%
                         </span>
                       </div>
                     ) : (
                       <div className="h-1.5 rounded-full bg-stone-100 dark:bg-slate-800 overflow-hidden">
-                        <div className="h-full w-full rounded-full bg-teal-500/45" />
+                        <div
+                          className="h-full w-full rounded-full opacity-55"
+                          style={{ backgroundColor: pColor }}
+                        />
                       </div>
                     )}
                   </div>
