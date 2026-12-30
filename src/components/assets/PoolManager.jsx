@@ -11,7 +11,7 @@ import MoreMenu from '@/components/ui/MoreMenu'
 import ProgressBar from '@/components/ui/ProgressBar'
 import { Empty } from '@/components/ui/Empty'
 import { PoolDetailModal } from './PoolDetailModal'
-import { poolIconOf } from './icons'
+import { poolIconOf, poolColorOf } from './icons'
 import usePoolStore from '@/store/usePoolStore'
 import useAllocationStore from '@/store/useAllocationStore'
 import useAssetStore from '@/store/useAssetStore'
@@ -136,14 +136,11 @@ export const PoolManager = ({ embedded = false }) => {
             <Button size="sm" leftIcon={<Plus className="w-4 h-4" />} onClick={() => setForm({ mode: 'create', pool: null })}>新增</Button>
           }
         />
-        <p className="text-xs text-slate-400 mb-2 leading-relaxed">
-          资产池回答“钱是干什么的”。所有下方金额 = 各账户的资金分配之和（AssetAllocation），不会进入收入/支出统计。
-        </p>
-
         <div className="grid grid-cols-1 gap-2">
           {list.map((pool) => {
             const s = summaryByPool.get(pool.id)
             const PoolIcon = poolIconOf(pool)
+            const pColor = poolColorOf(pool, pools)
             return (
               <div
                 key={pool.id}
@@ -152,7 +149,10 @@ export const PoolManager = ({ embedded = false }) => {
                 }`}
               >
                 <div className="flex items-center gap-2.5">
-                  <span className="w-7 h-7 shrink-0 rounded-lg bg-brand-50 text-brand-600 flex items-center justify-center">
+                  <span
+                    className="w-7 h-7 shrink-0 rounded-lg flex items-center justify-center"
+                    style={{ backgroundColor: `${pColor}1f`, color: pColor }}
+                  >
                     <PoolIcon className="w-[18px] h-[18px]" />
                   </span>
                   <button

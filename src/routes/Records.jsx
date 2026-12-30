@@ -117,7 +117,7 @@ export const Records = () => {
             记一笔
           </Button>
         </div>
-        <div className="grid grid-cols-3 lg:grid-cols-12 gap-1.5 sm:gap-2 items-center">
+        <div className="grid grid-cols-[minmax(0,1fr)_minmax(0,1fr)_minmax(0,1.45fr)] lg:grid-cols-12 gap-1.5 sm:gap-2 items-center">
           <div className="grid grid-cols-3 gap-1 p-1 rounded-xl bg-stone-100 dark:bg-slate-800 col-span-3 lg:col-span-3">
             {['all', 'expense', 'income'].map((t) => (
               <button

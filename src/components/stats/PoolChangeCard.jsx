@@ -261,17 +261,20 @@ const NetChangeDivergingList = ({ data, hidden, expandable = false }) => {
                   {item.detail.map((d) => {
                     const dv = Number(d.value) || 0
                     return (
-                      <div key={d.id ?? d.name} className="flex items-center justify-between gap-3 text-xs">
-                        <span className="flex items-center gap-1.5 text-stone-600 dark:text-slate-300 min-w-0">
-                          <span className="truncate">{d.name}</span>
-                          {d.ownerId && d.ownerId !== 'unassigned' && (
-                            <span className={`shrink-0 text-[9px] font-semibold px-1 py-px rounded ${OWNER_TINTS[d.ownerId] || 'bg-slate-100 text-slate-500'}`}>
+                      <div
+                        key={d.id ?? d.name}
+                        className="grid grid-cols-[minmax(0,1fr)_38px_84px] items-center gap-2 text-xs"
+                      >
+                        <span className="text-stone-600 dark:text-slate-300 truncate">{d.name}</span>
+                        <span className="flex justify-center">
+                          {d.ownerId && d.ownerId !== 'unassigned' ? (
+                            <span className={`text-[9px] font-semibold px-1.5 py-px rounded leading-4 whitespace-nowrap ${OWNER_TINTS[d.ownerId] || 'bg-slate-100 text-slate-500'}`}>
                               {USER_LABEL(d.ownerId)}
                             </span>
-                          )}
+                          ) : null}
                         </span>
                         <span
-                          className="tabular-nums font-medium shrink-0"
+                          className="tabular-nums font-medium text-right whitespace-nowrap"
                           style={{ color: dv >= 0 ? POS_COLOR : NEG_COLOR }}
                         >
                           {hidden ? '••••' : formatMoney(dv, { sign: true })}

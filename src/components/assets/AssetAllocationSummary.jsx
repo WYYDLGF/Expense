@@ -212,7 +212,7 @@ export const AssetAllocationSummary = ({ ownerFilter = 'family' }) => {
                 </p>
               )}
               <p className="text-[11px] text-slate-400 mt-2">
-                金额均按当前汇率折合人民币；占比 = 该等级金额 ÷ 家庭总资产。
+                金额均按当前汇率折合人民币。
               </p>
             </>
           )}

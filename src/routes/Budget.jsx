@@ -306,7 +306,7 @@ export default function Budget() {
                     key={r.key}
                     type="button"
                     onClick={() => setOpenKey(r.key)}
-                    className="w-full py-2 grid grid-cols-[minmax(0,1fr)_42px_auto_48px] items-center gap-2 text-left hover:bg-stone-50/80 dark:hover:bg-slate-800/40 px-1 rounded-lg transition"
+                    className="w-full py-2 grid grid-cols-[minmax(0,1fr)_42px_78px_46px] items-center gap-2 text-left hover:bg-stone-50/80 dark:hover:bg-slate-800/40 px-1 rounded-lg transition"
                   >
                     <span className="text-xs font-medium text-stone-700 dark:text-slate-200 truncate">{r.name}</span>
                     <span className="flex justify-center">

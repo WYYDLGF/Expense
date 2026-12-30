@@ -36,3 +36,21 @@ export function poolIconOf(pool) {
   if (/旅游|出行|旅行/.test(text)) return Plane
   return Wallet
 }
+
+/** 资产池统一协调色盘（与统计图表保持一致） */
+export const POOL_COLOR_PALETTE = [
+  '#5d9b67', '#d17a62', '#5c9489', '#d09446', '#7b8fa1',
+  '#8ab890', '#a97b6d', '#6d8f72', '#c28c6e', '#93a89a',
+]
+
+/** 根据资产池在列表中的排序位置返回稳定区分色 */
+export function poolColorOf(poolOrId, allPools = []) {
+  const id = typeof poolOrId === 'string' ? poolOrId : poolOrId?.id
+  if (!id) return '#8ab890'
+  const sorted = [...(allPools || [])].sort((a, b) => (a.sortOrder ?? 0) - (b.sortOrder ?? 0))
+  const idx = sorted.findIndex((p) => p.id === id)
+  if (idx >= 0) return POOL_COLOR_PALETTE[idx % POOL_COLOR_PALETTE.length]
+  let hash = 0
+  for (let i = 0; i < id.length; i += 1) hash = (hash * 31 + id.charCodeAt(i)) >>> 0
+  return POOL_COLOR_PALETTE[hash % POOL_COLOR_PALETTE.length]
+}
