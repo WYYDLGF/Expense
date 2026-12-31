@@ -34,7 +34,7 @@ export function parseQianjiRows(rows, categories, accounts, mappings = {}) {
     'expense|体检':'健康','expense|保健':'健康','expense|卫浴':'家居家具',
     'expense|基金':'理财','expense|债券':'理财','expense|其它':'其他',
     'expense|话费网费':'话费网费',
-    'income|收红包':'利息等其他收入','income|利息':'利息等其他收入','income|政策补贴':'利息等其他收入','income|其它':'利息等其他收入',
+    'income|收红包':'利息等其他收入','income|利息':'利息等其他收入','income|政策补贴':'政策补贴','income|其它':'利息等其他收入',
     'income|公积金':'公积金强积金',
   }
   const accountAliases = { SC:'渣打银行', '香港强积金':'强积金' }
