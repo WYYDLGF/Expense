@@ -87,6 +87,7 @@ export const AssetChanges = () => {
     setSort('created_desc')
   }
   const [confirmDel, setConfirmDel] = useState(null)
+  const [forceDel, setForceDel] = useState(null)
   const [form, setForm] = useState(null)
   const [transferModal, setTransferModal] = useState(null)
 
@@ -618,17 +619,28 @@ export const AssetChanges = () => {
             const res = target.isTransfer ? removeTransfer(target.id) : removeRecord(target.id)
             setConfirmDel(null)
             if (!res?.ok) {
-              const force = window.confirm(
-                `${res?.error || '无法自动回滚资产池分配'}。\n\n是否仅删除该条记录（不自动调整资产池分配）？删除后你可以手动核对「资产与用途」里的分配金额。`
-              )
-              if (force) {
-                if (target.isTransfer) removeTransfer(target.id, { skipPoolSync: true })
-                else removeRecord(target.id, { skipPoolSync: true })
-              }
+              setForceDel({
+                ...target,
+                error: res?.error || '无法自动回滚资产池分配',
+              })
             }
           }}
           title="删除记录"
           message={confirmDel?.isTransfer ? '删除这笔转账？将同时撤销两条账户的记录与池分配变动。' : '删除这条资产变动记录？'}
+        />
+
+        <ConfirmDialog
+          open={!!forceDel}
+          onClose={() => setForceDel(null)}
+          onConfirm={() => {
+            const target = forceDel
+            setForceDel(null)
+            if (target.isTransfer) removeTransfer(target.id, { skipPoolSync: true })
+            else removeRecord(target.id, { skipPoolSync: true })
+          }}
+          title="自动回滚资产池失败"
+          confirmText="仅删除记录"
+          message={`${forceDel?.error || '无法自动回滚资产池分配'}。是否仅删除该条记录（不自动调整资产池分配）？删除后你可以手动核对「资产与用途」里的分配金额。`}
         />
 
         {form && (
