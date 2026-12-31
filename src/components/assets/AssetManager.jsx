@@ -95,6 +95,18 @@ export default function AssetManager({ ownerFilter = 'family' }) {
     return cx.localeCompare(cy)
   })
 
+  // 根据当前列表最长账户名紧凑计算名称列宽，让所属人列靠近账户名且整列对齐
+  const estimateNameWidth = (name, archived) => {
+    let px = 0
+    for (const ch of String(name || '')) {
+      px += /[^\x00-\xff]/.test(ch) ? 14.2 : 8.2
+    }
+    return Math.ceil(px + (archived ? 44 : 4))
+  }
+  const nameColWidth = orderedList.length
+    ? Math.max(58, Math.min(132, ...orderedList.map((a) => estimateNameWidth(a.name, a.archived))))
+    : 88
+
   return (
     <div className="space-y-2">
       {/* 列表标题栏 */}
@@ -175,12 +187,12 @@ export default function AssetManager({ ownerFilter = 'family' }) {
                 className="rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-3 py-2.5 space-y-1.5"
               >
                 {/* 主行：icon + 固定宽度名称列 + 紧邻固定归属列 + 右对齐余额 */}
-                <div className="flex items-center gap-2 sm:gap-2.5">
+                <div className="flex items-center gap-1.5 sm:gap-2">
                   <span className={`w-7 h-7 shrink-0 rounded-lg flex items-center justify-center ${typeTint}`}>
                     <TypeIcon className="w-[18px] h-[18px]" />
                   </span>
-                  <div className="w-[106px] sm:w-[152px] md:w-[172px] shrink-0 min-w-0">
-                    <p className="flex items-center gap-1.5 text-sm font-semibold text-slate-900 dark:text-slate-100 truncate">
+                  <div className="shrink-0 min-w-0" style={{ width: `${nameColWidth}px` }}>
+                    <p className="flex items-center gap-1 text-sm font-semibold text-slate-900 dark:text-slate-100 truncate">
                       <span className="truncate">{a.name}</span>
                       {a.archived && (
                         <span className="text-[10px] px-1.5 py-px rounded bg-slate-100 dark:bg-slate-700 text-slate-400 shrink-0">
@@ -189,7 +201,7 @@ export default function AssetManager({ ownerFilter = 'family' }) {
                       )}
                     </p>
                   </div>
-                  <span className="w-11 shrink-0 flex justify-center">
+                  <span className="w-10 shrink-0 flex justify-start">
                     {a.ownerId && a.ownerId !== 'unassigned' ? (
                       <span className={`text-[10px] font-semibold px-1.5 py-px rounded-md leading-4 tracking-wide whitespace-nowrap ${OWNER_TINTS[a.ownerId] || 'bg-slate-100 text-slate-500'}`}>
                         {USER_LABEL(a.ownerId)}

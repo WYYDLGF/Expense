@@ -72,14 +72,30 @@ export const ExcelImportDialog = ({ open, onClose }) => {
       const fresh = valid.filter((t) => !t.sourceId || !known.has(t.sourceId))
       const ordinary = fresh.filter((t) => t.type !== 'transfer').map((t) => ({ ...t, amount:t.rawType === '退款' ? -Math.abs(t.amount) : t.amount }))
       addTransactions(ordinary)
+      const allTransfers = valid.filter((t) => t.type === 'transfer' && t.accountId && t.toAccountId && (t.date || t.month))
+      const transferSourceIds = new Set(allTransfers.map((t) => t.sourceId).filter(Boolean))
       const transferGroups = new Map()
-      fresh.filter((t) => t.type === 'transfer' && t.accountId && t.toAccountId && (t.date || t.month)).forEach((t) => {
+      allTransfers.forEach((t) => {
         const month = String(t.date || t.month).slice(0, 7)
         const key = `${t.accountId}|${t.toAccountId}|${month}`
         const g = transferGroups.get(key) || { fromAccountId: t.accountId, toAccountId: t.toAccountId, month, amount: 0 }
         g.amount = Math.round((g.amount + Math.abs(Number(t.amount) || 0)) * 100) / 100
         transferGroups.set(key, g)
       })
+      if (transferGroups.size) {
+        const state = useAssetChangeStore.getState()
+        const monthlySourceIds = new Set(
+          [...transferGroups.values()].map((g) => `qianji-transfer:${g.fromAccountId}:${g.toAccountId}:${g.month}`)
+        )
+        const transferIdsToRemove = new Set()
+        state.records.forEach((r) => {
+          if (!r.transferId) return
+          if (r.sourceId && (monthlySourceIds.has(r.sourceId) || transferSourceIds.has(r.sourceId))) {
+            transferIdsToRemove.add(r.transferId)
+          }
+        })
+        transferIdsToRemove.forEach((tid) => useAssetChangeStore.getState().removeTransfer(tid))
+      }
       transferGroups.forEach((g) => {
         if (g.amount < 0.01) return
         const from = accounts.find((a) => a.id === g.fromAccountId)
@@ -90,10 +106,6 @@ export const ExcelImportDialog = ({ open, onClose }) => {
         const lastDay = new Date(Number(g.month.slice(0, 4)), Number(g.month.slice(5, 7)), 0).getDate()
         const date = `${g.month}-${String(lastDay).padStart(2, '0')}`
         const sourceId = `qianji-transfer:${g.fromAccountId}:${g.toAccountId}:${g.month}`
-        const existingTransfer = useAssetChangeStore.getState().records.find((r) => r.sourceId === sourceId && r.transferId)
-        if (existingTransfer) {
-          useAssetChangeStore.getState().removeTransfer(existingTransfer.transferId)
-        }
         addAssetTransfer({
           fromAccountId: g.fromAccountId,
           toAccountId: g.toAccountId,
