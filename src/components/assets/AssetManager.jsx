@@ -28,6 +28,7 @@ import AssetFormModal from './AssetFormModal'
 import AllocationModal from './AllocationModal'
 import PoolDetailModal from './PoolDetailModal'
 import TransferModal from './TransferModal'
+import AssetChangeModal from './AssetChangeModal'
 
 function accountCurrencyDef(account, currencies) {
   return (
@@ -60,6 +61,7 @@ export default function AssetManager({ ownerFilter = 'family' }) {
   const [allocationAsset, setAllocationAsset] = useState(null)
   const [detailPool, setDetailPool] = useState(null)
   const [transferModal, setTransferModal] = useState(null)
+  const [changeModal, setChangeModal] = useState(null)
   const [showArchived, setShowArchived] = useState(false)
   const [deleteTarget, setDeleteTarget] = useState(null)
 
@@ -340,6 +342,11 @@ export default function AssetManager({ ownerFilter = 'family' }) {
         onClose={() => setTransferModal(null)}
         transferId={transferModal?.transferId}
         defaultFromAccountId={transferModal?.accountId}
+      />
+      <AssetChangeModal
+        open={!!changeModal}
+        onClose={() => setChangeModal(null)}
+        initialAccountId={changeModal?.accountId}
       />
       <ConfirmDialog
         open={!!deleteTarget}
