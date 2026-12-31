@@ -353,16 +353,18 @@ const useAssetChangeStore = create(
         return { ok: true, record: rec }
       },
 
-      removeRecord: (id) => {
+      removeRecord: (id, { skipPoolSync = false } = {}) => {
         const current = get().records.find((r) => r.id === id)
         if (!current) return { ok: false, error: '记录不存在' }
         if (current.transferId) {
           return { ok: false, error: '该记录属于账户间转账，请在转账列表里删除整个转账' }
         }
-        const ops = allocOpsOf(current).map(([poolId, amt]) => [poolId, round2(-amt)])
         const remaining = get().records.filter((r) => r.id !== id)
-        const res = applyAllocOps(current.accountId, ops, current.currency, remaining)
-        if (!res.ok) return { ok: false, error: res.message }
+        if (!skipPoolSync) {
+          const ops = allocOpsOf(current).map(([poolId, amt]) => [poolId, round2(-amt)])
+          const res = applyAllocOps(current.accountId, ops, current.currency, remaining)
+          if (!res.ok) return { ok: false, error: res.message }
+        }
         set({ records: remaining })
         return { ok: true }
       },
@@ -401,12 +403,14 @@ const useAssetChangeStore = create(
         return { ok: true, record: built.outRec }
       },
 
-      removeTransfer: (transferId) => {
+      removeTransfer: (transferId, { skipPoolSync = false } = {}) => {
         const legs = get().records.filter((r) => r.transferId === transferId)
         if (!legs.length) return { ok: false, error: '转账记录不存在' }
         const remaining = get().records.filter((r) => r.transferId !== transferId)
-        const res = applyMultiAccountOps(accountNetOps(legs, []), remaining)
-        if (!res.ok) return { ok: false, error: res.message }
+        if (!skipPoolSync) {
+          const res = applyMultiAccountOps(accountNetOps(legs, []), remaining)
+          if (!res.ok) return { ok: false, error: res.message }
+        }
         set({ records: remaining })
         return { ok: true }
       },

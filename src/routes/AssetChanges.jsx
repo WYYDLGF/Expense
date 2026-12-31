@@ -614,12 +614,18 @@ export const AssetChanges = () => {
           open={!!confirmDel}
           onClose={() => setConfirmDel(null)}
           onConfirm={() => {
-            if (confirmDel.isTransfer) {
-              removeTransfer(confirmDel.id)
-            } else {
-              removeRecord(confirmDel.id)
-            }
+            const target = confirmDel
+            const res = target.isTransfer ? removeTransfer(target.id) : removeRecord(target.id)
             setConfirmDel(null)
+            if (!res?.ok) {
+              const force = window.confirm(
+                `${res?.error || '无法自动回滚资产池分配'}。\n\n是否仅删除该条记录（不自动调整资产池分配）？删除后你可以手动核对「资产与用途」里的分配金额。`
+              )
+              if (force) {
+                if (target.isTransfer) removeTransfer(target.id, { skipPoolSync: true })
+                else removeRecord(target.id, { skipPoolSync: true })
+              }
+            }
           }}
           title="删除记录"
           message={confirmDel?.isTransfer ? '删除这笔转账？将同时撤销两条账户的记录与池分配变动。' : '删除这条资产变动记录？'}
