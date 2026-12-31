@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, useRef, useLayoutEffect } from 'react'
 import { Plus, Wallet, ArrowLeftRight } from 'lucide-react'
 import useAssetStore from '@/store/useAssetStore'
 import useSnapshotStore from '@/store/useSnapshotStore'
@@ -95,30 +95,25 @@ export default function AssetManager({ ownerFilter = 'family' }) {
     return cx.localeCompare(cy)
   })
 
-  // 用 Canvas 精确测量账户名实际渲染宽度（不截断中英文/大写字母），让所属人列紧贴最长名称且整列对齐
-  const measureNameWidth = (name, archived) => {
-    const text = String(name || '')
-    let px = 0
-    if (typeof document !== 'undefined') {
-      const ctx = measureNameWidth._ctx || (measureNameWidth._ctx = document.createElement('canvas').getContext('2d'))
-      if (ctx) {
-        ctx.font = '600 14px ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif'
-        px = ctx.measureText(text).width
-      }
+  // 直接测量真实 DOM 中每个账户名节点的渲染宽度，确保中英文绝不截断且所属人列紧贴对齐
+  const listContainerRef = useRef(null)
+  const [nameColWidth, setNameColWidth] = useState(null)
+  const nameSignature = orderedList.map((a) => `${a.id}:${a.name}:${a.archived ? 1 : 0}`).join('|')
+
+  useLayoutEffect(() => {
+    const container = listContainerRef.current
+    if (!container) return
+    const nodes = container.querySelectorAll('[data-account-name-col]')
+    let maxW = 0
+    nodes.forEach((el) => {
+      const w = el.scrollWidth
+      if (w > maxW) maxW = w
+    })
+    if (maxW > 0) {
+      const next = Math.ceil(maxW) + 2
+      setNameColWidth((prev) => (prev === next ? prev : next))
     }
-    if (!px) {
-      for (const ch of text) {
-        if (/[^\x00-\xff]/.test(ch)) px += 15
-        else if (/[MW]/.test(ch)) px += 13
-        else if (/[A-Z]/.test(ch)) px += 10.5
-        else px += 8.5
-      }
-    }
-    return Math.ceil(px + (archived ? 52 : 12))
-  }
-  const nameColWidth = orderedList.length
-    ? Math.max(64, Math.min(280, ...orderedList.map((a) => measureNameWidth(a.name, a.archived))))
-    : 88
+  }, [nameSignature])
 
   return (
     <div className="space-y-2">
@@ -153,7 +148,7 @@ export default function AssetManager({ ownerFilter = 'family' }) {
           </div>
         </Card>
       ) : (
-        <div className="space-y-4">
+        <div ref={listContainerRef} className="space-y-4">
           {(() => {
             const groups = []
             const byKey = new Map()
@@ -204,9 +199,9 @@ export default function AssetManager({ ownerFilter = 'family' }) {
                   <span className={`w-7 h-7 shrink-0 rounded-lg flex items-center justify-center ${typeTint}`}>
                     <TypeIcon className="w-[18px] h-[18px]" />
                   </span>
-                  <div className="shrink-0 min-w-0" style={{ width: `${nameColWidth}px` }}>
-                    <p className="flex items-center gap-1 text-sm font-semibold text-slate-900 dark:text-slate-100 truncate">
-                      <span className="truncate">{a.name}</span>
+                  <div className="shrink-0" style={nameColWidth ? { width: `${nameColWidth}px` } : undefined}>
+                    <p data-account-name-col className="inline-flex items-center gap-1 text-sm font-semibold text-slate-900 dark:text-slate-100 whitespace-nowrap">
+                      <span>{a.name}</span>
                       {a.archived && (
                         <span className="text-[10px] px-1.5 py-px rounded bg-slate-100 dark:bg-slate-700 text-slate-400 shrink-0">
                           已归档
