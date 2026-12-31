@@ -95,16 +95,29 @@ export default function AssetManager({ ownerFilter = 'family' }) {
     return cx.localeCompare(cy)
   })
 
-  // 根据当前列表最长账户名计算列宽（不截断名称），同时让所属人列尽可能靠近且整列对齐
-  const estimateNameWidth = (name, archived) => {
+  // 用 Canvas 精确测量账户名实际渲染宽度（不截断中英文/大写字母），让所属人列紧贴最长名称且整列对齐
+  const measureNameWidth = (name, archived) => {
+    const text = String(name || '')
     let px = 0
-    for (const ch of String(name || '')) {
-      px += /[^\x00-\xff]/.test(ch) ? 14.6 : 8.6
+    if (typeof document !== 'undefined') {
+      const ctx = measureNameWidth._ctx || (measureNameWidth._ctx = document.createElement('canvas').getContext('2d'))
+      if (ctx) {
+        ctx.font = '600 14px ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif'
+        px = ctx.measureText(text).width
+      }
     }
-    return Math.ceil(px + (archived ? 48 : 8))
+    if (!px) {
+      for (const ch of text) {
+        if (/[^\x00-\xff]/.test(ch)) px += 15
+        else if (/[MW]/.test(ch)) px += 13
+        else if (/[A-Z]/.test(ch)) px += 10.5
+        else px += 8.5
+      }
+    }
+    return Math.ceil(px + (archived ? 52 : 12))
   }
   const nameColWidth = orderedList.length
-    ? Math.max(58, Math.min(280, ...orderedList.map((a) => estimateNameWidth(a.name, a.archived))))
+    ? Math.max(64, Math.min(280, ...orderedList.map((a) => measureNameWidth(a.name, a.archived))))
     : 88
 
   return (
