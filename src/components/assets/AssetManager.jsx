@@ -95,16 +95,16 @@ export default function AssetManager({ ownerFilter = 'family' }) {
     return cx.localeCompare(cy)
   })
 
-  // 根据当前列表最长账户名紧凑计算名称列宽，让所属人列靠近账户名且整列对齐
+  // 根据当前列表最长账户名计算列宽（不截断名称），同时让所属人列尽可能靠近且整列对齐
   const estimateNameWidth = (name, archived) => {
     let px = 0
     for (const ch of String(name || '')) {
-      px += /[^\x00-\xff]/.test(ch) ? 14.2 : 8.2
+      px += /[^\x00-\xff]/.test(ch) ? 14.6 : 8.6
     }
-    return Math.ceil(px + (archived ? 44 : 4))
+    return Math.ceil(px + (archived ? 48 : 8))
   }
   const nameColWidth = orderedList.length
-    ? Math.max(58, Math.min(132, ...orderedList.map((a) => estimateNameWidth(a.name, a.archived))))
+    ? Math.max(58, Math.min(280, ...orderedList.map((a) => estimateNameWidth(a.name, a.archived))))
     : 88
 
   return (
