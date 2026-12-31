@@ -8,6 +8,7 @@ import Empty from '@/components/ui/Empty'
 import Select from '@/components/ui/Select'
 import ConfirmDialog from '@/components/ui/ConfirmDialog'
 import TransferModal from '@/components/assets/TransferModal'
+import AccountPicker from '@/components/assets/AccountPicker'
 import { AmountInput, computeAmount } from '@/components/transaction/AmountInput'
 import useAssetChangeStore from '@/store/useAssetChangeStore'
 import useAssetStore from '@/store/useAssetStore'
@@ -636,7 +637,7 @@ export const AssetChanges = () => {
               <div className="p-4 space-y-4 max-h-[70vh] overflow-auto">
                 <div>
                   <label className="text-xs text-stone-500 dark:text-slate-400 mb-1 block">账户</label>
-                  <Select value={form.accountId} onChange={(v) => setF({ accountId: v })} placeholder="选择账户" options={actives.map((a) => ({ value: a.id, label: `${a.name} · ${a.currency || 'CNY'}${a.ownerId ? ` · ${a.ownerId.toUpperCase()}` : ''}` }))} />
+                  <AccountPicker accounts={actives} value={form.accountId} onChange={(v) => setF({ accountId: v })} placeholder="选择账户" />
                 </div>
                 {linkedAccount && (
                   <div className="rounded-xl bg-stone-50 dark:bg-slate-700/40 border border-stone-200/60 dark:border-slate-600/50 px-3 py-2 space-y-0.5 text-xs">

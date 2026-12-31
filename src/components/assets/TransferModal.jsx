@@ -1,10 +1,11 @@
 import { useEffect, useMemo, useState } from 'react'
-import { ArrowLeftRight, ChevronDown, Trash2, Plus, X } from 'lucide-react'
+import { ArrowLeftRight, Trash2, Plus, X } from 'lucide-react'
 import clsx from 'clsx'
 import Modal from '@/components/ui/Modal'
 import Button from '@/components/ui/Button'
 import Input from '@/components/ui/Input'
 import Select from '@/components/ui/Select'
+import AccountPicker from './AccountPicker'
 import { computeAmount } from '@/components/transaction/AmountInput'
 import { activeAccounts, getAccountCurrentBalance } from '@/lib/assets'
 import { currencyByCode, formatCurrencyValue, currencyRateToCny } from '@/lib/currencies'
@@ -30,7 +31,7 @@ const normalizePoolSpec = (rows, sign) => {
     map.set(poolId, round2((map.get(poolId) || 0) + magnitude))
   })
   const list = [...map.entries()].map(([poolId, magnitude]) => ({ poolId, amount: round2(sign * magnitude) }))
-  return list.length ? list : undefined
+  return list
 }
 
 const currencyDef = (account, currencies, fallback = 'CNY') =>
@@ -39,70 +40,6 @@ const currencyDef = (account, currencies, fallback = 'CNY') =>
     symbol: account?.currency || fallback,
     decimals: 2,
   }
-
-/** 账户选择框：选中后框内直接显示账户名 · 币种 · 归属，避免与其它全局选择器混淆 */
-const AccountPicker = ({ accounts = [], value, onChange, placeholder = '请选择' }) => {
-  const [open, setOpen] = useState(false)
-  const sel = accounts.find((a) => a.id === value)
-  return (
-    <div className="relative">
-      <button
-        type="button"
-        onClick={() => setOpen((o) => !o)}
-        className={clsx('input-base flex items-center justify-between text-left', !sel && 'text-slate-400 dark:text-slate-500')}
-      >
-        {sel ? (
-          <span className="flex items-center gap-1.5 min-w-0">
-            <span className="truncate text-slate-900 dark:text-slate-100">{sel.name}</span>
-            <span className="text-xs text-slate-400 shrink-0">{sel.currency || 'CNY'}</span>
-            {sel.ownerId && sel.ownerId !== 'unassigned' && (
-              <span className="text-[10px] px-1 py-px rounded-md bg-slate-100 dark:bg-slate-700 text-slate-500 dark:text-slate-300 shrink-0">
-                {sel.ownerId.toUpperCase()}
-              </span>
-            )}
-          </span>
-        ) : (
-          placeholder
-        )}
-        <ChevronDown className="w-4 h-4 text-slate-400 shrink-0" />
-      </button>
-      {open && (
-        <>
-          <div className="fixed inset-0 z-10" onClick={() => setOpen(false)} />
-          <div className="absolute z-20 mt-1 w-full max-h-52 overflow-auto card !p-1">
-            {accounts.length === 0 ? (
-              <div className="px-3 py-2 text-sm text-slate-400">无可选择账户</div>
-            ) : (
-              accounts.map((a) => (
-                <button
-                  key={a.id}
-                  type="button"
-                  onClick={() => {
-                    onChange?.(a.id)
-                    setOpen(false)
-                  }}
-                  className={clsx(
-                    'w-full text-left px-3 py-2 rounded-lg text-sm transition flex items-center gap-1.5',
-                    'hover:bg-slate-100 dark:hover:bg-slate-700',
-                    value === a.id && 'bg-brand-50 dark:bg-brand-500/10 text-brand-600 dark:text-brand-100'
-                  )}
-                >
-                  <span className="truncate">{a.name}</span>
-                  <span className="text-xs text-slate-400 shrink-0">{a.currency || 'CNY'}</span>
-                  {a.ownerId && a.ownerId !== 'unassigned' && (
-                    <span className="text-[10px] px-1 py-px rounded bg-slate-100 dark:bg-slate-700 text-slate-500 dark:text-slate-300 shrink-0">
-                      {a.ownerId.toUpperCase()}
-                    </span>
-                  )}
-                </button>
-              ))
-            )}
-          </div>
-        </>
-      )}
-    </div>
-  )
-}
 
 /**
  * 账户间转账：源账户按既有池分配占比扣减，目标账户镜像到同一批池（池合计总额不变）。
@@ -143,6 +80,7 @@ export const TransferModal = ({ open, onClose, transferId, defaultFromAccountId 
       rate: String(outLeg && inLeg ? round2(Math.abs(Number(inLeg.amount)) / outAmt) : 1),
       date: outLeg?.date || TODAY(),
       note: outLeg?.note || '',
+      poolMode: outPools.length ? 'manual' : (transferId ? 'manual' : 'auto'),
       poolSpec: outPools.length ? outPools.map((p) => ({ poolId: p.poolId, amount: String(Math.abs(Number(p.amount) || 0)) })) : [],
       error: '',
     })
@@ -208,7 +146,8 @@ export const TransferModal = ({ open, onClose, transferId, defaultFromAccountId 
   const projection = (() => {
     if (!form.fromAccountId || !form.toAccountId) return null
     if (!validAmount || effectiveRate <= 0) return null
-    const useAutoWeights = !form.poolSpec || form.poolSpec.length === 0
+    const isManual = form.poolMode === 'manual'
+    const cleanSpec = isManual ? normalizePoolSpec(form.poolSpec, -1) : undefined
     return buildTransferProjection({
       fromAccountId: form.fromAccountId,
       toAccountId: form.toAccountId,
@@ -216,7 +155,7 @@ export const TransferModal = ({ open, onClose, transferId, defaultFromAccountId 
       rate: effectiveRate,
       allocations,
       sourcePoolIds,
-      poolSpec: useAutoWeights ? undefined : form.poolSpec,
+      poolSpec: cleanSpec,
     })
   })()
 
@@ -236,8 +175,8 @@ export const TransferModal = ({ open, onClose, transferId, defaultFromAccountId 
     if (!validAmount) return setF({ error: '请输入正确的转账金额' })
     if (effectiveRate <= 0) return setF({ error: '请输入正确的汇率' })
     if (!form.date) return setF({ error: '请选择日期' })
-    const poolSpecNorm = normalizePoolSpec(form.poolSpec, -1)
-    if (poolSpecNorm) {
+    const poolSpecNorm = form.poolMode === 'manual' ? normalizePoolSpec(form.poolSpec, -1) : undefined
+    if (poolSpecNorm && poolSpecNorm.length) {
       const sum = poolSpecNorm.reduce((s, p) => s + Math.abs(p.amount), 0)
       if (round2(sum) > round2(amountNum) + 0.005) {
         return setF({ error: `分配到资产池的金额合计（${round2(sum)}）不能超过转出金额（${round2(amountNum)}）` })
@@ -301,8 +240,8 @@ export const TransferModal = ({ open, onClose, transferId, defaultFromAccountId 
             <label className="text-xs text-slate-500 dark:text-slate-400 mb-1 block">用途（资产池）</label>
             <div className="space-y-2">
               <Select
-                value={form.poolSpec && form.poolSpec.length ? 'manual' : 'auto'}
-                onChange={(v) => setF({ poolSpec: v === 'manual' ? [{ poolId: '', amount: '' }] : [] })}
+                value={form.poolMode || 'auto'}
+                onChange={(v) => setF({ poolMode: v, poolSpec: v === 'manual' ? (form.poolSpec?.length ? form.poolSpec : [{ poolId: '', amount: '' }]) : [] })}
                 options={[
                   { value: 'auto', label: '自动按账户占比（源账户现有分配权重）' },
                   { value: 'manual', label: '手动指定池分配' },
@@ -324,7 +263,7 @@ export const TransferModal = ({ open, onClose, transferId, defaultFromAccountId 
                           )}
                         />
                       </div>
-                      <div className="relative w-28 shrink-0">
+                      <div className="relative w-36 shrink-0">
                         <span className="absolute left-2.5 top-1/2 -translate-y-1/2 text-slate-400 text-xs pointer-events-none">
                           {fromAcc.currency || 'CNY'}
                         </span>
@@ -333,7 +272,7 @@ export const TransferModal = ({ open, onClose, transferId, defaultFromAccountId 
                           inputMode="decimal"
                           min="0"
                           step="0.01"
-                          className="pl-7 tabular-nums"
+                          className="pl-12 tabular-nums"
                           value={row.amount}
                           onChange={(e) => setF({ poolSpec: form.poolSpec.map((r, i) => (i === idx ? { ...r, amount: e.target.value } : r)) })}
                           placeholder="0"
@@ -380,7 +319,7 @@ export const TransferModal = ({ open, onClose, transferId, defaultFromAccountId 
               inputMode="decimal"
               min="0"
               step="0.01"
-              className="pl-8 tabular-nums"
+              className="pl-12 tabular-nums"
               value={form.amount}
               onChange={(e) => setF({ amount: e.target.value })}
               placeholder="0.00"
@@ -456,7 +395,11 @@ export const TransferModal = ({ open, onClose, transferId, defaultFromAccountId 
             )}
             {projection && (
               <div className="pt-1.5 border-t border-slate-200/70 dark:border-slate-600/60">
-                {projection.fromPoolWeights.length === 0 ? (
+                {form.poolMode === 'manual' && projection.outPools.length === 0 ? (
+                  <p className="text-[11px] text-slate-400">
+                    已选择不关联资产池，本笔转账不影响任何资产池分配。
+                  </p>
+                ) : projection.fromPoolWeights.length === 0 && projection.outPools.length === 0 ? (
                   <p className="text-[11px] text-slate-400">
                     转出方账户尚未做资金分配，本笔转账不涉及资产池。
                   </p>

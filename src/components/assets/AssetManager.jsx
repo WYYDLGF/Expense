@@ -179,7 +179,7 @@ export default function AssetManager({ ownerFilter = 'family' }) {
                   <span className={`w-7 h-7 shrink-0 rounded-lg flex items-center justify-center ${typeTint}`}>
                     <TypeIcon className="w-[18px] h-[18px]" />
                   </span>
-                  <div className="w-[120px] sm:w-[210px] md:w-[250px] shrink-0 min-w-0">
+                  <div className="w-[106px] sm:w-[152px] md:w-[172px] shrink-0 min-w-0">
                     <p className="flex items-center gap-1.5 text-sm font-semibold text-slate-900 dark:text-slate-100 truncate">
                       <span className="truncate">{a.name}</span>
                       {a.archived && (

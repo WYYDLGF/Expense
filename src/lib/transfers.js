@@ -83,7 +83,7 @@ export const buildTransferProjection = ({
 }) => {
   const { outAmount, inAmount } = transferAmounts(amount, rate)
   let outPools, inPools, weights
-  if (poolSpec && poolSpec.length) {
+  if (Array.isArray(poolSpec)) {
     ;({ outPools, inPools } = transferPoolSplitsFromSpec(poolSpec, outAmount, inAmount))
     weights = []
   } else {

@@ -72,11 +72,38 @@ export const ExcelImportDialog = ({ open, onClose }) => {
       const fresh = valid.filter((t) => !t.sourceId || !known.has(t.sourceId))
       const ordinary = fresh.filter((t) => t.type !== 'transfer').map((t) => ({ ...t, amount:t.rawType === '退款' ? -Math.abs(t.amount) : t.amount }))
       addTransactions(ordinary)
-      fresh.filter((t) => t.type === 'transfer' && t.accountId && t.toAccountId).forEach((t) => {
-        const from=accounts.find(a=>a.id===t.accountId), to=accounts.find(a=>a.id===t.toAccountId)
-        const fromRate=currencyRateToCny(currencies,from?.currency||t.currency), toRate=currencyRateToCny(currencies,to?.currency||t.currency)
-        const rate=fromRate>0&&toRate>0?fromRate/toRate:1
-        addAssetTransfer({fromAccountId:t.accountId,toAccountId:t.toAccountId,amount:t.amount,rate,date:t.date,note:t.note||'钱迹导入转账',sourceId:t.sourceId})
+      const transferGroups = new Map()
+      fresh.filter((t) => t.type === 'transfer' && t.accountId && t.toAccountId && (t.date || t.month)).forEach((t) => {
+        const month = String(t.date || t.month).slice(0, 7)
+        const key = `${t.accountId}|${t.toAccountId}|${month}`
+        const g = transferGroups.get(key) || { fromAccountId: t.accountId, toAccountId: t.toAccountId, month, amount: 0 }
+        g.amount = Math.round((g.amount + Math.abs(Number(t.amount) || 0)) * 100) / 100
+        transferGroups.set(key, g)
+      })
+      transferGroups.forEach((g) => {
+        if (g.amount < 0.01) return
+        const from = accounts.find((a) => a.id === g.fromAccountId)
+        const to = accounts.find((a) => a.id === g.toAccountId)
+        const fromRate = currencyRateToCny(currencies, from?.currency || 'CNY')
+        const toRate = currencyRateToCny(currencies, to?.currency || 'CNY')
+        const rate = fromRate > 0 && toRate > 0 ? fromRate / toRate : 1
+        const lastDay = new Date(Number(g.month.slice(0, 4)), Number(g.month.slice(5, 7)), 0).getDate()
+        const date = `${g.month}-${String(lastDay).padStart(2, '0')}`
+        const sourceId = `qianji-transfer:${g.fromAccountId}:${g.toAccountId}:${g.month}`
+        const existingTransfer = useAssetChangeStore.getState().records.find((r) => r.sourceId === sourceId && r.transferId)
+        if (existingTransfer) {
+          useAssetChangeStore.getState().removeTransfer(existingTransfer.transferId)
+        }
+        addAssetTransfer({
+          fromAccountId: g.fromAccountId,
+          toAccountId: g.toAccountId,
+          amount: g.amount,
+          rate,
+          date,
+          note: `钱迹月度转账汇总 · ${g.month}`,
+          sourceId,
+          poolSpec: [],
+        })
       })
       const keyOf = (t) => `${t.accountId}|${String(t.date || t.month || '').slice(0, 7)}|${String(t.currency || accounts.find(a=>a.id===t.accountId)?.currency || 'CNY').toUpperCase()}`
       const touched = new Set(valid.filter(t=>t.type!=='transfer'&&t.accountId&&(t.date||t.month)).map(keyOf))
