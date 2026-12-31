@@ -43,8 +43,13 @@ export function parseQianjiRows(rows, categories, accounts, mappings = {}) {
   for (let i = headerIdx + 1; i < rows.length; i++) {
     const r = rows[i] || []; if (r.every((x) => String(x || '').trim() === '')) continue
     const rowNum = i + 1, typeLabel = String(get(r,'类型') || '').trim(), rawCategory = String(get(r,'分类') || '').trim()
-    if (typeLabel === '报销记录') continue
-    const type = typeLabel === '支出' || typeLabel === '退款' ? 'expense' : typeLabel === '收入' ? 'income' : typeLabel === '转账' ? 'transfer' : ''
+    const type =
+      typeLabel === '支出' || typeLabel === '退款' ? 'expense'
+      : typeLabel === '收入' ? 'income'
+      : typeLabel === '转账' ? 'transfer'
+      : typeLabel === '报销' ? 'reimburse_out'
+      : typeLabel === '报销记录' ? 'reimburse_in'
+      : ''
     if (!type) { errors.push({ row: rowNum, reason: `不支持的类型：${typeLabel}` }); continue }
     const book = String(get(r,'账本') || '')
     const relatedBill = String(get(r,'关联账单') || '').trim()
@@ -57,14 +62,15 @@ export function parseQianjiRows(rows, categories, accounts, mappings = {}) {
     const refundOriginal = typeLabel === '退款' ? sourceRowsById.get(relatedBill) : null
     const mappedCategoryName = refundOriginal ? String(get(refundOriginal,'分类') || rawCategory) : rawCategory
     let targetName = categoryMap[`${type}|${mappedCategoryName}`]
-    if (!targetName && type !== 'transfer' && categories.some((c) => c.type === type && c.name === mappedCategoryName)) targetName = mappedCategoryName
+    const skipCategory = type === 'transfer' || type === 'reimburse_out' || type === 'reimburse_in'
+    if (!targetName && !skipCategory && categories.some((c) => c.type === type && c.name === mappedCategoryName)) targetName = mappedCategoryName
     if (targetName === '__skip__') continue
-    if (type === 'transfer') targetName = ''
+    if (skipCategory) targetName = ''
     if (type === 'income' && rawCategory === '工资') targetName = ownerForPayroll(String(get(r,'记账者') || ''))
     if ((rawCategory === '住宿' || rawCategory === '签证') && book !== 'Travel') targetName = categoryMap[`${type}|${rawCategory}`]
-    if (type !== 'transfer' && !targetName) { const key = `${type}|${mappedCategoryName}`; unknownCategories.set(key, (unknownCategories.get(key)||0)+1); continue }
-    const cat = type === 'transfer' ? null : categories.find((c) => c.type === type && c.name === targetName)
-    if (type !== 'transfer' && !cat) { errors.push({ row: rowNum, reason: `目标分类不存在或类型不匹配：${targetName}（${typeLabel}/${mappedCategoryName}）` }); continue }
+    if (!skipCategory && !targetName) { const key = `${type}|${mappedCategoryName}`; unknownCategories.set(key, (unknownCategories.get(key)||0)+1); continue }
+    const cat = skipCategory ? null : categories.find((c) => c.type === type && c.name === targetName)
+    if (!skipCategory && !cat) { errors.push({ row: rowNum, reason: `目标分类不存在或类型不匹配：${targetName}（${typeLabel}/${mappedCategoryName}）` }); continue }
     const currency = String(get(r,'币种') || 'CNY').toUpperCase()
     const amount = Number(get(r,'金额'))
     if (!(amount > 0) || !Number.isFinite(amount)) { errors.push({ row: rowNum, reason:'金额无效' }); continue }

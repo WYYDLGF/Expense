@@ -70,7 +70,8 @@ export const ExcelImportDialog = ({ open, onClose }) => {
     if (qianji) {
       const known = new Set([...useTransactionStore.getState().transactions.map((t) => t.sourceId), ...useAssetChangeStore.getState().records.map((r) => r.sourceId)].filter(Boolean))
       const fresh = valid.filter((t) => !t.sourceId || !known.has(t.sourceId))
-      const ordinary = fresh.filter((t) => t.type !== 'transfer').map((t) => ({ ...t, amount:t.rawType === '退款' ? -Math.abs(t.amount) : t.amount }))
+      const isReimburse = (t) => t.type === 'reimburse_out' || t.type === 'reimburse_in'
+      const ordinary = fresh.filter((t) => t.type !== 'transfer' && !isReimburse(t)).map((t) => ({ ...t, amount:t.rawType === '退款' ? -Math.abs(t.amount) : t.amount }))
       addTransactions(ordinary)
       const allTransfers = valid.filter((t) => t.type === 'transfer' && t.accountId && t.toAccountId && (t.date || t.month))
       const transferSourceIds = new Set(allTransfers.map((t) => t.sourceId).filter(Boolean))
@@ -118,9 +119,9 @@ export const ExcelImportDialog = ({ open, onClose }) => {
         })
       })
       const keyOf = (t) => `${t.accountId}|${String(t.date || t.month || '').slice(0, 7)}|${String(t.currency || accounts.find(a=>a.id===t.accountId)?.currency || 'CNY').toUpperCase()}`
-      const touched = new Set(valid.filter(t=>t.type!=='transfer'&&t.accountId&&(t.date||t.month)).map(keyOf))
+      const touched = new Set(valid.filter(t=>t.type!=='transfer'&&!isReimburse(t)&&t.accountId&&(t.date||t.month)).map(keyOf))
       if (touched.size) {
-        const allImported = useTransactionStore.getState().transactions.filter(t=>t.sourceId&&t.type!=='transfer'&&t.accountId&&(t.date||t.month))
+        const allImported = useTransactionStore.getState().transactions.filter(t=>t.sourceId&&t.type!=='transfer'&&!isReimburse(t)&&t.accountId&&(t.date||t.month))
         const groups = new Map()
         allImported.forEach(t=>{
           const key=keyOf(t);if(!touched.has(key))return
@@ -145,6 +146,42 @@ export const ExcelImportDialog = ({ open, onClose }) => {
           return {id:sourceId,accountId,date:`${month}-${String(lastDay).padStart(2,'0')}`,currency,type:amount>0?'deposit':'withdraw',amount,note:`钱迹月度净额 · ${month}`,sourceId}
         })
         setAssetChangeRecords([...summaries,...kept])
+      }
+      const reimburseRows = valid.filter((t) => isReimburse(t) && t.accountId && (t.date || t.month))
+      if (reimburseRows.length) {
+        const rGroups = new Map()
+        reimburseRows.forEach((t) => {
+          const key = keyOf(t)
+          const month = String(t.date || t.month).slice(0, 7)
+          const currency = String(t.currency || accounts.find((a) => a.id === t.accountId)?.currency || 'CNY').toUpperCase()
+          const delta = t.type === 'reimburse_in' ? Math.abs(Number(t.amount) || 0) : -Math.abs(Number(t.amount) || 0)
+          const g = rGroups.get(key) || { accountId: t.accountId, month, currency, delta: 0 }
+          g.delta = Math.round((g.delta + delta) * 100) / 100
+          rGroups.set(key, g)
+        })
+        const touchedReimburseIds = new Set(
+          [...rGroups.values()].map((g) => `qianji-reimburse:${g.accountId}:${g.month}:${g.currency}`)
+        )
+        const current = useAssetChangeStore.getState().records
+        const kept = current.filter((r) => !touchedReimburseIds.has(r.sourceId))
+        const rSummaries = [...rGroups.values()]
+          .filter((g) => Math.abs(g.delta) >= 0.01)
+          .map((g) => {
+            const lastDay = new Date(Number(g.month.slice(0, 4)), Number(g.month.slice(5, 7)), 0).getDate()
+            const amount = Math.round(g.delta * 100) / 100
+            const sourceId = `qianji-reimburse:${g.accountId}:${g.month}:${g.currency}`
+            return {
+              id: sourceId,
+              accountId: g.accountId,
+              date: `${g.month}-${String(lastDay).padStart(2, '0')}`,
+              currency: g.currency,
+              type: amount > 0 ? 'deposit' : 'withdraw',
+              amount,
+              note: `钱迹月度报销净额 · ${g.month}`,
+              sourceId,
+            }
+          })
+        setAssetChangeRecords([...rSummaries, ...kept])
       }
       localStorage.setItem('expense-app:qianji-mappings', JSON.stringify(mappings))
       setValid(fresh)
@@ -241,12 +278,12 @@ export const ExcelImportDialog = ({ open, onClose }) => {
                       <tr key={i} className="border-t border-slate-100 dark:border-slate-700/60">
                         <td className="px-2 py-1.5">{t.month}</td>
                         <td className="px-2 py-1.5">
-                          <span className={t.type === 'income' ? 'text-income' : 'text-expense'}>
-                            {t.type === 'income' ? '收入' : '支出'}
+                          <span className={t.type === 'income' || t.type === 'reimburse_in' ? 'text-income' : t.type === 'transfer' ? 'text-slate-500' : 'text-expense'}>
+                            {t.type === 'income' ? '收入' : t.type === 'transfer' ? '转账' : t.type === 'reimburse_out' ? '报销垫付' : t.type === 'reimburse_in' ? '报销回款' : '支出'}
                           </span>
                         </td>
                         <td className="px-2 py-1.5 truncate max-w-[100px]">
-                          {catMap.get(t.categoryId)?.name}
+                          {t.type === 'transfer' ? '账户转账' : t.type === 'reimburse_out' || t.type === 'reimburse_in' ? '仅计入余额' : catMap.get(t.categoryId)?.name}
                         </td>
                         <td className="px-2 py-1.5 text-right tabular-nums">
                           {formatMoney(t.amount)}
