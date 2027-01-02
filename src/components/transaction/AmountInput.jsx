@@ -7,7 +7,7 @@ import clsx from 'clsx'
  * 金额输入框：支持数学表达式 + 实时预览
  * 提交时返回已计算好的数值（不保存原始表达式）
  */
-export const AmountInput = ({ value, onChange, onValidChange, autoFocus }) => {
+export const AmountInput = ({ value, onChange, onValidChange, autoFocus, symbol = '¥' }) => {
   const result = useMemo(() => evalExpr(value), [value])
 
   const showPreview = value && hasOperator(value)
@@ -15,13 +15,15 @@ export const AmountInput = ({ value, onChange, onValidChange, autoFocus }) => {
   const previewText = !value
     ? ''
     : previewValid
-    ? `= ${formatMoney(result.value)}`
+    ? `= ${symbol === '¥' ? formatMoney(result.value) : `${symbol}${Number(result.value).toLocaleString('zh-CN', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`}`
     : `= ${result.error || '无效'}`
 
   return (
     <div>
       <div className="relative">
-        <span className="absolute left-3 top-1/2 -translate-y-1/2 text-2xl text-slate-400">¥</span>
+        <span className="absolute left-3 top-1/2 -translate-y-1/2 text-xl sm:text-2xl text-slate-400 pointer-events-none select-none whitespace-nowrap">
+          {symbol || '¥'}
+        </span>
         <input
           inputMode="decimal"
           autoFocus={autoFocus}
@@ -33,7 +35,10 @@ export const AmountInput = ({ value, onChange, onValidChange, autoFocus }) => {
             onValidChange?.(r.ok ? r.value : null)
           }}
           placeholder="0.00"
-          className="w-full pl-9 pr-3 py-3 text-2xl font-semibold tabular-nums rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-brand-500/40 focus:border-brand-500"
+          className={clsx(
+            'w-full pr-3 py-3 text-2xl font-semibold tabular-nums rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-brand-500/40 focus:border-brand-500',
+            String(symbol || '¥').length <= 1 ? 'pl-9' : String(symbol || '¥').length === 2 ? 'pl-14' : String(symbol || '¥').length === 3 ? 'pl-16' : 'pl-20'
+          )}
         />
       </div>
       {showPreview && (

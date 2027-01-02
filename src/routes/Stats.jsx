@@ -17,6 +17,7 @@ import { PoolChangeCard } from '@/components/stats/PoolChangeCard'
 import ErrorBoundary from '@/components/ui/ErrorBoundary'
 import { formatMoney } from '@/lib/format'
 import useCurrencyStore from '@/store/useCurrencyStore'
+import useTransactionStore from '@/store/useTransactionStore'
 import usePrivacyStore, { maskAmount } from '@/store/usePrivacyStore'
 import { currencyByCode, currencyRateToCny, formatCurrencyInteger } from '@/lib/currencies'
 
@@ -316,7 +317,7 @@ const AllView = () => {
 
 /* ==================== 年份切换器 ==================== */
 const YearSwitcher = ({ value, onChange }) => {
-  const transactions = useMonthlyStats().monthTx
+  const transactions = useTransactionStore((s) => s.transactions)
   const years = useMemo(() => {
     const all = new Set(transactions.map((t) => t.month?.slice(0, 4)).filter(Boolean))
     all.add(String(dayjs().year()))

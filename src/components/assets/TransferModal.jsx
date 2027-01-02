@@ -198,10 +198,12 @@ export const TransferModal = ({ open, onClose, transferId, defaultFromAccountId 
 
   const remove = () => {
     if (!transferId) return
-    if (!window.confirm('删除这笔账户间转账？将同时撤销两条账户的记录与池分配变动。')) return
     const res = removeTransfer(transferId)
-    if (!res.ok) window.alert(res.error || '删除失败，请重试')
-    else onClose()
+    if (res?.ok) {
+      onClose()
+      return
+    }
+    setF({ error: `${res?.error || '无法自动回滚资产池分配'}（如需跳过资产池联动强制删除，请在「资产变动」列表点垃圾桶图标）` })
   }
 
   return (

@@ -404,7 +404,7 @@ export const AssetChangeModal = ({ open, onClose, initialAccountId }) => {
               <label className="text-xs text-slate-500 dark:text-slate-400 mb-1 block">
               变动后余额{linkedCur ? `（${linkedCur.code}）` : ''}
               </label>
-            <AmountInput value={form.balanceAfter} onChange={(v) => {
+            <AmountInput symbol={linkedAccountCurDef?.symbol || '¥'} value={form.balanceAfter} onChange={(v) => {
               const target = computeAmount(v)
               const base = form.mode === 'edit' ? linkedBalance - Number(form.saving?.amount || 0) : linkedBalance
               const delta = target == null ? 0 : target - base
@@ -630,9 +630,13 @@ export const AssetChangeModal = ({ open, onClose, initialAccountId }) => {
                         </button>
                         <button
                           onClick={() => {
-                            if (!window.confirm('删除这笔账户间转账？将同时撤销两条账户的记录与池分配变动。')) return
                             const res = removeTransfer(r.id)
-                            if (!res.ok) window.alert(res.error || '删除失败，请重试')
+                            if (!res?.ok) {
+                              const force = window.confirm(
+                                `${res?.error || '无法自动回滚资产池分配'}。\n\n是否仅删除该条记录（不自动调整资产池分配）？`
+                              )
+                              if (force) removeTransfer(r.id, { skipPoolSync: true })
+                            }
                           }}
                           className="p-1.5 rounded-md hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-500 hover:text-expense"
                           aria-label="删除转账"

@@ -701,7 +701,7 @@ export const AssetChanges = () => {
                   <label className="text-xs text-stone-500 dark:text-slate-400 mb-1 block">
                     变动后余额{linkedCur ? `（${linkedCur.code}）` : ''}
                   </label>
-                  <AmountInput value={form.balanceAfter} onChange={(v) => {
+                  <AmountInput symbol={linkedAccountCurDef?.symbol || '¥'} value={form.balanceAfter} onChange={(v) => {
                     const target = computeAmount(v)
                     const base = form.mode === 'edit' ? linkedBalance - Number(form.saving?.amount || 0) : linkedBalance
                     const delta = target == null ? 0 : target - base
