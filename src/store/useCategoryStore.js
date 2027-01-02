@@ -82,17 +82,19 @@ const useCategoryStore = create(
         const categories = get().categories
         const cat = categories.find((c) => c.id === id)
         if (!cat) return
-        const sameType = categories.filter((c) => c.type === cat.type)
+        const sameType = categories
+          .filter((c) => c.type === cat.type)
+          .sort((a, b) => (a.order ?? Number.MAX_SAFE_INTEGER) - (b.order ?? Number.MAX_SAFE_INTEGER))
         const idx = sameType.findIndex((c) => c.id === id)
         const target = idx + direction
         if (idx < 0 || target < 0 || target >= sameType.length) return
-        const targetCat = sameType[target]
+        const reordered = [...sameType]
+        ;[reordered[idx], reordered[target]] = [reordered[target], reordered[idx]]
+        const orderById = new Map(reordered.map((c, i) => [c.id, i]))
         set({
-          categories: categories.map((c) => {
-            if (c.id === id) return { ...c, order: targetCat.order }
-            if (c.id === targetCat.id) return { ...c, order: cat.order }
-            return c
-          }),
+          categories: categories.map((c) =>
+            orderById.has(c.id) ? { ...c, order: orderById.get(c.id) } : c
+          ),
         })
       },
 
